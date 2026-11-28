@@ -1,11 +1,133 @@
 {
   "version": 1,
-  "throughDate": "2026-11-27",
+  "throughDate": "2026-11-28",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-11-28T00:02:20.545Z",
-  "lastChangedAt": "2026-11-28T00:02:20.545Z",
-  "dataHash": "40158da701edd8ec481d39120a8ba1aa299f56639d15c227624fa9779ed0a779",
+  "lastCheckedAt": "2026-11-28T22:29:24.925Z",
+  "lastChangedAt": "2026-11-28T22:29:24.925Z",
+  "dataHash": "e8915deedd7dee8706299699269c2fc4eec8f0ff16e84b813bc5a52d3586cd9e",
   "articles": [
+    {
+      "id": "article-394f6fd6098c8ab6",
+      "title": "賣車給無照毒駕！試車逆向撞1死1失明 車主父子判賠287萬",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5654982",
+      "source": "LTN",
+      "publishedAt": "2026-11-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-4deeadded948"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_conflict",
+        "unresolved_family_reference:父親",
+        "deaths_conflicting",
+        "injuries_not_reported",
+        "injuries_unknown"
+      ],
+      "bodyHash": "ad0d76e1708bc49b9ad2feee586fbaa6637410a368125c415ef46cb9bdbd19d7",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-4deeadded948",
+          "possibleEventIds": [],
+          "issues": [
+            "unresolved_family_reference:父親",
+            "deaths_conflicting",
+            "injuries_not_reported",
+            "deaths_conflict",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-607efe403b9d4678",
+      "title": "汐止車站前毒駕狂毆前女友致骨折 狠男遭逮搜出喪屍煙彈",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655941",
+      "source": "LTN",
+      "publishedAt": "2026-11-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-7c918cc242df"
+      ],
+      "city": "新北市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "e12ba96736023ff93fbe8f22638f19c7fce7f755600b34e7aa758f873d12e903",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-7c918cc242df",
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_lower_bound",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-955f0914d9245793",
+      "title": "酒後國6逆向奔馳再肆意迴轉 國道警攔下阻意外",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5654964",
+      "source": "LTN",
+      "publishedAt": "2026-11-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-34b0514c1a71"
+      ],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "b2d90906176c4f7a5ae7285b355c78d67b7eb587407e605a0fbfe1ae491c023b",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-34b0514c1a71",
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-4248ebf51c431114",
       "title": "張善政否認挺毒品除罪",
@@ -22744,6 +22866,157 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-34b0514c1a71",
+      "match": {
+        "date": "2026-11-26",
+        "city": null,
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "李",
+            "age": 52,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5654964",
+          "eventId": "event-1",
+          "bodyHash": "b2d90906176c4f7a5ae7285b355c78d67b7eb587407e605a0fbfe1ae491c023b",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5654964:event-1:b2d90906176c4f7a5ae7285b355c78d67b7eb587407e605a0fbfe1ae491c023b:local-events-v3",
+          "checkedAt": "2026-11-28T22:29:24.925Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5654964",
+          "eventId": "event-1",
+          "bodyHash": "b2d90906176c4f7a5ae7285b355c78d67b7eb587407e605a0fbfe1ae491c023b",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-4deeadded948",
+      "match": {
+        "date": "2021-11-21",
+        "city": "高雄市",
+        "road": "大寮區鳳屏一路",
+        "actorKeys": [
+          {
+            "surname": "何",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5654982",
+          "eventId": "event-1",
+          "bodyHash": "ad0d76e1708bc49b9ad2feee586fbaa6637410a368125c415ef46cb9bdbd19d7",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5654982:event-1:ad0d76e1708bc49b9ad2feee586fbaa6637410a368125c415ef46cb9bdbd19d7:local-events-v3",
+          "checkedAt": "2026-11-28T22:29:24.925Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5654982",
+          "eventId": "event-1",
+          "bodyHash": "ad0d76e1708bc49b9ad2feee586fbaa6637410a368125c415ef46cb9bdbd19d7",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": [
+            "deaths_conflict"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "deaths",
+          "retained": null,
+          "incoming": null,
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5654982",
+          "eventId": "event-1",
+          "bodyHash": "ad0d76e1708bc49b9ad2feee586fbaa6637410a368125c415ef46cb9bdbd19d7",
+          "version": "local-events-v3",
+          "evidence": [
+            {
+              "sentenceId": "title",
+              "field": "title",
+              "start": 0,
+              "end": 29,
+              "quote": "賣車給無照毒駕！試車逆向撞1死1失明 車主父子判賠287萬"
+            },
+            {
+              "sentenceId": "p2s1",
+              "field": "body",
+              "start": 117,
+              "end": 285,
+              "quote": "判決指出，2021年11月21日下午5點多，無照的何男吸食海洛因、安非他命、搖頭丸及K他命等多種毒品後無照開車上路，在大寮區鳳屏一路往東行駛，行經92巷口時逆向駛入對向車道，與迎面而來的許男駕駛車輛對撞，造成許男胸部挫傷併肋骨骨折與血胸、肝臟撕裂傷、左鎖骨與右眼眶骨骨折，以及右側外傷性視神經病變致右眼失明，許男的黃姓友人則因傷重慘死。"
+            },
+            {
+              "sentenceId": "p1s1",
+              "field": "body",
+              "start": 0,
+              "end": 116,
+              "quote": "何姓男子無照上路還毒駕，逆向將黃姓男子撞死及許男撞到右眼失明，被判9年徒刑定讞，許男提告求償680萬餘元，法官認定何男、實際管領車輛的杜姓男子及掛名車主均有過失，扣除已領取的強制險與犯罪被害補償金後，判處3人須連帶賠償287萬餘元。"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        "deaths_conflict"
+      ]
+    },
+    {
+      "id": "ltn-7c918cc242df",
+      "match": {
+        "date": "2026-11-27",
+        "city": "新北市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "江",
+            "age": 52,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5655941",
+          "eventId": "event-1",
+          "bodyHash": "e12ba96736023ff93fbe8f22638f19c7fce7f755600b34e7aa758f873d12e903",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5655941:event-1:e12ba96736023ff93fbe8f22638f19c7fce7f755600b34e7aa758f873d12e903:local-events-v3",
+          "checkedAt": "2026-11-28T22:29:24.925Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5655941",
+          "eventId": "event-1",
+          "bodyHash": "e12ba96736023ff93fbe8f22638f19c7fce7f755600b34e7aa758f873d12e903",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -22751,7 +23024,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-11-27",
+        "to": "2026-11-28",
         "keywords": [
           "拒測",
           "毒駕",
@@ -22759,14 +23032,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-11-28T00:02:20.545Z"
+        "checkedAt": "2026-11-28T22:29:24.925Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-11-26",
-      "occurredFrom": "2023-02-07",
-      "occurredTo": "2026-11-25"
+      "publishedTo": "2026-11-27",
+      "occurredFrom": "2021-11-21",
+      "occurredTo": "2026-11-27"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -24410,7 +24683,7 @@
       ]
     }
   },
-  "coverageHash": "b53a8ba3fbf55444e9a340e64735c348e67166b003130e251d16c0d8a9a78ec9",
+  "coverageHash": "9667ea12065ca30b667d79647731d0cbdc8900e651d81fc4dfdbe169a0acd50b",
   "api": {
     "date": "2026-11-28",
     "runRequests": 0,
@@ -24427,8 +24700,8 @@
     "toMonth": "2026-08",
     "sourceUpdatedAt": "2026-10-27",
     "notice": "112-114年、115年1-8月查詢結果為初估值",
-    "checkedAt": "2026-11-28T00:02:20.545Z",
-    "fetchedAt": "2026-11-28T00:02:20.545Z",
+    "checkedAt": "2026-11-28T22:29:24.925Z",
+    "fetchedAt": "2026-11-28T22:29:24.925Z",
     "status": "current",
     "rows": [
       {

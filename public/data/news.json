@@ -2,6 +2,76 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-394f6fd6098c8ab6",
+      "title": "賣車給無照毒駕！試車逆向撞1死1失明 車主父子判賠287萬",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5654982",
+      "source": "LTN",
+      "publishedAt": "2026-11-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-4deeadded948"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_conflict",
+        "unresolved_family_reference:父親",
+        "deaths_conflicting",
+        "injuries_not_reported",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-607efe403b9d4678",
+      "title": "汐止車站前毒駕狂毆前女友致骨折 狠男遭逮搜出喪屍煙彈",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5655941",
+      "source": "LTN",
+      "publishedAt": "2026-11-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-7c918cc242df"
+      ],
+      "city": "新北市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-955f0914d9245793",
+      "title": "酒後國6逆向奔馳再肆意迴轉 國道警攔下阻意外",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5654964",
+      "source": "LTN",
+      "publishedAt": "2026-11-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-34b0514c1a71"
+      ],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
       "id": "article-4248ebf51c431114",
       "title": "張善政否認挺毒品除罪",
       "url": "https://news.ltn.com.tw/news/politics/paper/1779951",
