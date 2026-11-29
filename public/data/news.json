@@ -2,6 +2,48 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-4a84463b482395db",
+      "title": "黃牌重機與左轉休旅車相撞 騎士噴飛亡",
+      "url": "https://news.ltn.com.tw/news/society/paper/1780306",
+      "source": "LTN",
+      "publishedAt": "2026-11-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-97ce79681547432c",
+      "title": "撞擊瞬間如爆炸！台中大重機猛撞休旅車 53歲騎士噴飛慘死",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5656267",
+      "source": "LTN",
+      "publishedAt": "2026-11-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-394f6fd6098c8ab6",
       "title": "賣車給無照毒駕！試車逆向撞1死1失明 車主父子判賠287萬",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5654982",

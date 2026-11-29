@@ -1,11 +1,85 @@
 {
   "version": 1,
-  "throughDate": "2026-11-28",
+  "throughDate": "2026-11-29",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-11-28T22:29:24.925Z",
-  "lastChangedAt": "2026-11-28T22:29:24.925Z",
-  "dataHash": "e8915deedd7dee8706299699269c2fc4eec8f0ff16e84b813bc5a52d3586cd9e",
+  "lastCheckedAt": "2026-11-29T22:40:05.278Z",
+  "lastChangedAt": "2026-11-29T22:40:05.278Z",
+  "dataHash": "6a83db7cfe8409abd0f11046e4f1ba6bdfe94d3e1597a2e161a68f6123779d1e",
   "articles": [
+    {
+      "id": "article-4a84463b482395db",
+      "title": "黃牌重機與左轉休旅車相撞 騎士噴飛亡",
+      "url": "https://news.ltn.com.tw/news/society/paper/1780306",
+      "source": "LTN",
+      "publishedAt": "2026-11-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "e4b524d6c6a91141f1415c1ad88499d52e587d0973ed218236e8b9a85d786e35",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "impairment_driver_link_not_checked",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-97ce79681547432c",
+      "title": "撞擊瞬間如爆炸！台中大重機猛撞休旅車 53歲騎士噴飛慘死",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5656267",
+      "source": "LTN",
+      "publishedAt": "2026-11-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "cda60c56d354428fa01168e12029401efdeb518899b22198323e3c7e00760a13",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "impairment_driver_link_not_checked",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-394f6fd6098c8ab6",
       "title": "賣車給無照毒駕！試車逆向撞1死1失明 車主父子判賠287萬",
@@ -23024,7 +23098,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-11-28",
+        "to": "2026-11-29",
         "keywords": [
           "拒測",
           "毒駕",
@@ -23032,12 +23106,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-11-28T22:29:24.925Z"
+        "checkedAt": "2026-11-29T22:40:05.278Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-11-27",
+      "publishedTo": "2026-11-29",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-11-27"
     },
@@ -24683,9 +24757,9 @@
       ]
     }
   },
-  "coverageHash": "9667ea12065ca30b667d79647731d0cbdc8900e651d81fc4dfdbe169a0acd50b",
+  "coverageHash": "3a9eef0d18b7b9a9cc610ebe1091a3df6162d067895aac0a7e14184ff910e5e6",
   "api": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -24700,8 +24774,8 @@
     "toMonth": "2026-08",
     "sourceUpdatedAt": "2026-10-27",
     "notice": "112-114年、115年1-8月查詢結果為初估值",
-    "checkedAt": "2026-11-28T22:29:24.925Z",
-    "fetchedAt": "2026-11-28T22:29:24.925Z",
+    "checkedAt": "2026-11-29T22:40:05.278Z",
+    "fetchedAt": "2026-11-29T22:40:05.278Z",
     "status": "current",
     "rows": [
       {
