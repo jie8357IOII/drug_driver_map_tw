@@ -1,11 +1,128 @@
 {
   "version": 1,
-  "throughDate": "2026-11-29",
+  "throughDate": "2026-11-30",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-11-29T22:40:05.278Z",
-  "lastChangedAt": "2026-11-29T22:40:05.278Z",
-  "dataHash": "6a83db7cfe8409abd0f11046e4f1ba6bdfe94d3e1597a2e161a68f6123779d1e",
+  "lastCheckedAt": "2026-12-01T06:51:38.740Z",
+  "lastChangedAt": "2026-12-01T06:51:38.740Z",
+  "dataHash": "a54917f8d12bbc3355335e2eb1ca4fd361eb2e0a241a07fde0c9ce76c23a24aa",
   "articles": [
+    {
+      "id": "article-404add786f369845",
+      "title": "中和自小客莫名停路中遇警盤查 駕駛散發異味竟是毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658149",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-c047d9b82cc1"
+      ],
+      "city": "新北市",
+      "issues": [
+        "unresolved_family_reference:妻子",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "d2924f57aec6ae4739f71b54e261f6b77e03c5cbac29f71a290a4a4e15c982a4",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-c047d9b82cc1",
+          "possibleEventIds": [],
+          "issues": [
+            "unresolved_family_reference:妻子",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-dcb3e1c754e04753",
+      "title": "高雄男開車綠燈停路口不動 後方警察逮捕原因曝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5657943",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-e3c702d6c095"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_denial_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "4ccbc566757a50255a87a4fc37fa07167e97b2b56dbb17f139a86cfe09992adb",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-e3c702d6c095",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_denial_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-ebc96df4d8965409",
+      "title": "男子毒駕撞6汽機車及民宅 警方依法送辦並建請羈押",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658055",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "test_target_unresolved",
+        "follow_up_requires_existing_event_link",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "0c376a0ad60a024800b6c113e301918eaa684189a4bb77b08cad267df35f4fcd",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "test_target_unresolved",
+            "follow_up_requires_existing_event_link",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-4a84463b482395db",
       "title": "黃牌重機與左轉休旅車相撞 騎士噴飛亡",
@@ -38,6 +155,45 @@
             "test_target_unresolved",
             "impairment_driver_link_not_checked",
             "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-98f231e4cc1d9c82",
+      "title": "毒駕害己！女疑吃安眠藥駕賓士上路撞車翻覆受傷",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5657113",
+      "source": "LTN",
+      "publishedAt": "2026-11-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-e6ef06cbd674"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "test_target_unresolved",
+        "deaths_unknown"
+      ],
+      "bodyHash": "201c84fb293eb969a82ec6a2cf485070fb71ca8b687693799149541b2c308861",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-e6ef06cbd674",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "alcohol_measurement_incomplete",
+            "test_target_unresolved",
+            "deaths_unknown"
           ]
         }
       ],
@@ -23091,6 +23247,124 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-e6ef06cbd674",
+      "match": {
+        "date": "2026-11-28",
+        "city": "高雄市",
+        "road": "青年路",
+        "actorKeys": [
+          {
+            "surname": "許",
+            "age": 46,
+            "gender": "female",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657113",
+          "eventId": "event-1",
+          "bodyHash": "201c84fb293eb969a82ec6a2cf485070fb71ca8b687693799149541b2c308861",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5657113:event-1:201c84fb293eb969a82ec6a2cf485070fb71ca8b687693799149541b2c308861:local-events-v3",
+          "checkedAt": "2026-12-01T06:51:38.740Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657113",
+          "eventId": "event-1",
+          "bodyHash": "201c84fb293eb969a82ec6a2cf485070fb71ca8b687693799149541b2c308861",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-e3c702d6c095",
+      "match": {
+        "date": "2026-11-28",
+        "city": "高雄市",
+        "road": "前鎮區一心一路與和平二路口",
+        "actorKeys": [
+          {
+            "surname": "顏",
+            "age": 26,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657943",
+          "eventId": "event-1",
+          "bodyHash": "4ccbc566757a50255a87a4fc37fa07167e97b2b56dbb17f139a86cfe09992adb",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5657943:event-1:4ccbc566757a50255a87a4fc37fa07167e97b2b56dbb17f139a86cfe09992adb:local-events-v3",
+          "checkedAt": "2026-12-01T06:51:38.740Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5657943",
+          "eventId": "event-1",
+          "bodyHash": "4ccbc566757a50255a87a4fc37fa07167e97b2b56dbb17f139a86cfe09992adb",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-c047d9b82cc1",
+      "match": {
+        "date": "2026-11-29",
+        "city": "新北市",
+        "road": "中和區福美路",
+        "actorKeys": [
+          {
+            "surname": "蔡",
+            "age": 44,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658149",
+          "eventId": "event-1",
+          "bodyHash": "d2924f57aec6ae4739f71b54e261f6b77e03c5cbac29f71a290a4a4e15c982a4",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5658149:event-1:d2924f57aec6ae4739f71b54e261f6b77e03c5cbac29f71a290a4a4e15c982a4:local-events-v3",
+          "checkedAt": "2026-12-01T06:51:38.740Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658149",
+          "eventId": "event-1",
+          "bodyHash": "d2924f57aec6ae4739f71b54e261f6b77e03c5cbac29f71a290a4a4e15c982a4",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -23098,7 +23372,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-11-29",
+        "to": "2026-11-30",
         "keywords": [
           "拒測",
           "毒駕",
@@ -23106,14 +23380,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-11-29T22:40:05.278Z"
+        "checkedAt": "2026-12-01T06:51:38.740Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-11-29",
+      "publishedTo": "2026-11-30",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-11-27"
+      "occurredTo": "2026-11-29"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -24757,9 +25031,9 @@
       ]
     }
   },
-  "coverageHash": "3a9eef0d18b7b9a9cc610ebe1091a3df6162d067895aac0a7e14184ff910e5e6",
+  "coverageHash": "2765d0fd8d5668ccffe3001cd702d838d40b84c5270a97f85a62e7da9faefb3d",
   "api": {
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -24771,11 +25045,11 @@
     "sourceUrl": "https://roadsafety.tw/AccAgeI26CauseOrder?type=肇因分析",
     "scope": "第一當事者事故肇因，分車種、全國、全年齡",
     "fromMonth": "2023-01",
-    "toMonth": "2026-08",
-    "sourceUpdatedAt": "2026-10-27",
-    "notice": "112-114年、115年1-8月查詢結果為初估值",
-    "checkedAt": "2026-11-29T22:40:05.278Z",
-    "fetchedAt": "2026-11-29T22:40:05.278Z",
+    "toMonth": "2026-09",
+    "sourceUpdatedAt": "2026-11-30",
+    "notice": "112-114年、115年1-9月查詢結果為初估值",
+    "checkedAt": "2026-12-01T06:51:38.740Z",
+    "fetchedAt": "2026-12-01T06:51:38.740Z",
     "status": "current",
     "rows": [
       {
@@ -24913,46 +25187,46 @@
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-08",
+        "toMonth": "2026-09",
         "vehicleType": 0,
         "vehicle": "機車",
-        "alcoholCases": 1278,
-        "drugCases": 89,
+        "alcoholCases": 1471,
+        "drugCases": 98,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=0",
-        "sourceSha256": "2cf071835c720b89c03edf83038b88ee1df6ed60553e0a1bb443ccd0acff2415"
+        "sourceSha256": "65646c59e03058e2056bee6843aa46bf5890abc0e82f990622c63127c91b48ea"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-08",
+        "toMonth": "2026-09",
         "vehicleType": 1,
         "vehicle": "小型車",
-        "alcoholCases": 583,
-        "drugCases": 191,
+        "alcoholCases": 651,
+        "drugCases": 214,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=1",
-        "sourceSha256": "9c8909c0829ea4c30283179da9d366d0d8b8cb6351b01233128a769262fd9088"
+        "sourceSha256": "48cb03950316a94f3b96abae96d45b37379cecd46c14102c7da7e33efe500a4a"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-08",
+        "toMonth": "2026-09",
         "vehicleType": 4,
         "vehicle": "大型車",
-        "alcoholCases": 7,
-        "drugCases": 9,
+        "alcoholCases": 8,
+        "drugCases": 10,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=4",
-        "sourceSha256": "b488be4ece35806f5cc60e643d0fba2812e08b15aefbf588a19c52ef93d59f78"
+        "sourceSha256": "d801f4287dedb1b6f524dc66a9b25a919ab93083339cafb02e23f187d042df35"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-08",
+        "toMonth": "2026-09",
         "vehicleType": 2,
         "vehicle": "自行車(含電自、電輔)",
-        "alcoholCases": 286,
+        "alcoholCases": 337,
         "drugCases": 2,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=2",
-        "sourceSha256": "2290cfbbb3823eb95dc4f78c6aeba0d2b3cdcda1c7209e7fb2745e02ba6fbd60"
+        "sourceSha256": "6716c76118b55e290b0d5b4ded4c44e0a6a6f7a62b26429fdd15964df91c0e9c"
       }
     ]
   }

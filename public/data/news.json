@@ -2,6 +2,73 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-404add786f369845",
+      "title": "中和自小客莫名停路中遇警盤查 駕駛散發異味竟是毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658149",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-c047d9b82cc1"
+      ],
+      "city": "新北市",
+      "issues": [
+        "unresolved_family_reference:妻子",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-dcb3e1c754e04753",
+      "title": "高雄男開車綠燈停路口不動 後方警察逮捕原因曝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5657943",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-e3c702d6c095"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_denial_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-ebc96df4d8965409",
+      "title": "男子毒駕撞6汽機車及民宅 警方依法送辦並建請羈押",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658055",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "test_target_unresolved",
+        "follow_up_requires_existing_event_link",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-4a84463b482395db",
       "title": "黃牌重機與左轉休旅車相撞 騎士噴飛亡",
       "url": "https://news.ltn.com.tw/news/society/paper/1780306",
@@ -20,6 +87,29 @@
         "impairment_driver_link_not_checked",
         "injuries_unknown",
         "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-98f231e4cc1d9c82",
+      "title": "毒駕害己！女疑吃安眠藥駕賓士上路撞車翻覆受傷",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5657113",
+      "source": "LTN",
+      "publishedAt": "2026-11-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-e6ef06cbd674"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "test_target_unresolved",
+        "deaths_unknown"
       ]
     },
     {
