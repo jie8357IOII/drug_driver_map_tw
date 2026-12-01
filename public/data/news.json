@@ -25,6 +25,117 @@
       ]
     },
     {
+      "id": "article-418b490f965a8399",
+      "title": "前3季道路安全統計出爐 高齡者死亡比去年增29人",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5658559",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "statistics",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-540a31c7c2058144",
+      "title": "綠燈停路中還滿臉通紅！67歲男渾身酒氣拒測 下場噴18萬又扣車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658671",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-5ee968416c5c795c",
+      "title": "含酒精提神飲料增酒癮風險 醫：逾7成勞工忽略風險",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5658380",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": []
+    },
+    {
+      "id": "article-83d731e8d1e9904e",
+      "title": "北市女松江路連撞16機車「12輛是Gogoro」 網友虧「有得賠了」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658500",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-d5dc65288f08"
+      ],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-927c4b5456e2e7be",
+      "title": "拒捕傷警 原來毒駕又持毒",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658364",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-8da74842d1b5"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-c098d27308b11b3c",
+      "title": "越籍女騎士追撞停紅燈「海神」 她無照又酒駕下場曝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658450",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
       "id": "article-dcb3e1c754e04753",
       "title": "高雄男開車綠燈停路口不動 後方警察逮捕原因曝",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5657943",

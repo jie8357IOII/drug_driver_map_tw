@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "throughDate": "2026-11-30",
+  "throughDate": "2026-12-01",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-01T06:51:38.740Z",
-  "lastChangedAt": "2026-12-01T06:51:38.740Z",
-  "dataHash": "a54917f8d12bbc3355335e2eb1ca4fd361eb2e0a241a07fde0c9ce76c23a24aa",
+  "lastCheckedAt": "2026-12-01T16:13:55.543Z",
+  "lastChangedAt": "2026-12-01T16:13:55.543Z",
+  "dataHash": "8d5f4122a363ccb4c0003a833cbb7276ac0fb8a2ac7982233d6f2157cc48499c",
   "articles": [
     {
       "id": "article-404add786f369845",
@@ -39,6 +39,213 @@
             "unresolved_family_reference:妻子",
             "deaths_not_reported",
             "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-418b490f965a8399",
+      "title": "前3季道路安全統計出爐 高齡者死亡比去年增29人",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5658559",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "statistics",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "b58ab1a5f46aba8c1d4786ff86e7458c569ba9bda7d813d1ab3b079a38981080",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-540a31c7c2058144",
+      "title": "綠燈停路中還滿臉通紅！67歲男渾身酒氣拒測 下場噴18萬又扣車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658671",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "3d53127dfa542068f0ce213cedb2cb02d314e83bb807ea8184f829dffa2e72b7",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-5ee968416c5c795c",
+      "title": "含酒精提神飲料增酒癮風險 醫：逾7成勞工忽略風險",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5658380",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [],
+      "bodyHash": "93c3e12152538f5fb9bad4e6de4521d5f2c11b5963b0a5217f9da3daf8c6c396",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-83d731e8d1e9904e",
+      "title": "北市女松江路連撞16機車「12輛是Gogoro」 網友虧「有得賠了」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658500",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-d5dc65288f08"
+      ],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "84b422892bb61e9f9b036f8b444ce76a7d0aae8bb275f215d2fb7fdf2426365a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-d5dc65288f08",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-927c4b5456e2e7be",
+      "title": "拒捕傷警 原來毒駕又持毒",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658364",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-8da74842d1b5"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "69186cecc82c84cd226b62fa5761214b932f128e76a23ca0515eacb5d67c7f23",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-8da74842d1b5",
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-c098d27308b11b3c",
+      "title": "越籍女騎士追撞停紅燈「海神」 她無照又酒駕下場曝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5658450",
+      "source": "LTN",
+      "publishedAt": "2026-11-30",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "e73eb7a3d4ee9946a4412a4462eb593677bc9832191f447be28f291279e53777",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_lower_bound",
+            "alcohol_measurement_incomplete",
+            "impairment_driver_link_not_checked",
             "deaths_unknown",
             "injuries_unknown"
           ]
@@ -23365,6 +23572,84 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-8da74842d1b5",
+      "match": {
+        "date": "2026-11-30",
+        "city": "高雄市",
+        "road": "林園南路",
+        "actorKeys": [
+          {
+            "surname": "吳",
+            "age": 58,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658364",
+          "eventId": "event-1",
+          "bodyHash": "69186cecc82c84cd226b62fa5761214b932f128e76a23ca0515eacb5d67c7f23",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5658364:event-1:69186cecc82c84cd226b62fa5761214b932f128e76a23ca0515eacb5d67c7f23:local-events-v3",
+          "checkedAt": "2026-12-01T16:13:55.543Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658364",
+          "eventId": "event-1",
+          "bodyHash": "69186cecc82c84cd226b62fa5761214b932f128e76a23ca0515eacb5d67c7f23",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-d5dc65288f08",
+      "match": {
+        "date": "2026-11-30",
+        "city": "臺北市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "張",
+            "age": 40,
+            "gender": "female",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658500",
+          "eventId": "event-1",
+          "bodyHash": "84b422892bb61e9f9b036f8b444ce76a7d0aae8bb275f215d2fb7fdf2426365a",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5658500:event-1:84b422892bb61e9f9b036f8b444ce76a7d0aae8bb275f215d2fb7fdf2426365a:local-events-v3",
+          "checkedAt": "2026-12-01T16:13:55.543Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5658500",
+          "eventId": "event-1",
+          "bodyHash": "84b422892bb61e9f9b036f8b444ce76a7d0aae8bb275f215d2fb7fdf2426365a",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -23372,7 +23657,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-11-30",
+        "to": "2026-12-01",
         "keywords": [
           "拒測",
           "毒駕",
@@ -23380,14 +23665,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-01T06:51:38.740Z"
+        "checkedAt": "2026-12-01T16:13:55.543Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
       "publishedTo": "2026-11-30",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-11-29"
+      "occurredTo": "2026-11-30"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -25031,7 +25316,7 @@
       ]
     }
   },
-  "coverageHash": "2765d0fd8d5668ccffe3001cd702d838d40b84c5270a97f85a62e7da9faefb3d",
+  "coverageHash": "a35f4c61d2dea12e7d3ce3e217d645677901d71430c022ef1f37f73b18093037",
   "api": {
     "date": "2026-12-01",
     "runRequests": 0,
@@ -25048,8 +25333,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-01T06:51:38.740Z",
-    "fetchedAt": "2026-12-01T06:51:38.740Z",
+    "checkedAt": "2026-12-01T16:13:55.543Z",
+    "fetchedAt": "2026-12-01T16:13:55.543Z",
     "status": "current",
     "rows": [
       {
