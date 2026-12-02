@@ -2,6 +2,28 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-9dc18d6ca5b64e0c",
+      "title": "假投資騙250萬！車手微風廣場門口取款 警包抄再搜出喪屍菸彈",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5660064",
+      "source": "LTN",
+      "publishedAt": "2026-12-02",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-a6bb8d2f5efe"
+      ],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
       "id": "article-110726d63c0ce470",
       "title": "含酒精提神飲料可提神？錯誤認知 醫︰影響粗大與精細動作",
       "url": "https://health.ltn.com.tw/article/paper/1780558",

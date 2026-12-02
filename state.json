@@ -1,11 +1,49 @@
 {
   "version": 1,
-  "throughDate": "2026-12-01",
+  "throughDate": "2026-12-02",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-02T13:51:18.168Z",
-  "lastChangedAt": "2026-12-02T13:51:18.168Z",
-  "dataHash": "95cfc764ee325f7a2536bda17c3ed9ce3e05d5d364ab819a5cac5667ad3fc283",
+  "lastCheckedAt": "2026-12-02T21:41:33.673Z",
+  "lastChangedAt": "2026-12-02T21:41:33.673Z",
+  "dataHash": "98628a9b9e7e05f9ff29b4d7e13333c5e5ea529013e6269b6b16ffb284cf6e56",
   "articles": [
+    {
+      "id": "article-9dc18d6ca5b64e0c",
+      "title": "假投資騙250萬！車手微風廣場門口取款 警包抄再搜出喪屍菸彈",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5660064",
+      "source": "LTN",
+      "publishedAt": "2026-12-02",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-a6bb8d2f5efe"
+      ],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "292428e44063c9f54b4746a949f0a152b9e0c621453548f5b5a67f3a274687e0",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-a6bb8d2f5efe",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-110726d63c0ce470",
       "title": "含酒精提神飲料可提神？錯誤認知 醫︰影響粗大與精細動作",
@@ -24054,6 +24092,50 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-a6bb8d2f5efe",
+      "match": {
+        "date": "2026-12-01",
+        "city": "臺北市",
+        "road": "復興南路一段",
+        "actorKeys": [
+          {
+            "surname": "洪",
+            "age": 35,
+            "gender": "female",
+            "vehicleTypes": []
+          },
+          {
+            "surname": "陳",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5660064",
+          "eventId": "event-1",
+          "bodyHash": "292428e44063c9f54b4746a949f0a152b9e0c621453548f5b5a67f3a274687e0",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5660064:event-1:292428e44063c9f54b4746a949f0a152b9e0c621453548f5b5a67f3a274687e0:local-events-v3",
+          "checkedAt": "2026-12-02T21:41:33.673Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5660064",
+          "eventId": "event-1",
+          "bodyHash": "292428e44063c9f54b4746a949f0a152b9e0c621453548f5b5a67f3a274687e0",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -24061,7 +24143,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-01",
+        "to": "2026-12-02",
         "keywords": [
           "拒測",
           "毒駕",
@@ -24069,12 +24151,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-02T13:51:18.168Z"
+        "checkedAt": "2026-12-02T21:41:33.673Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-01",
+      "publishedTo": "2026-12-02",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-01"
     },
@@ -25720,7 +25802,7 @@
       ]
     }
   },
-  "coverageHash": "c34ca2fc33aea88ca670d2c00a787c741f0262f98ee558965da9b6971d648647",
+  "coverageHash": "c129cb80087aa496c64206da9130f648abf6872685ac4d26a36e80ef865489a3",
   "api": {
     "date": "2026-12-02",
     "runRequests": 0,
@@ -25737,8 +25819,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-02T13:51:18.168Z",
-    "fetchedAt": "2026-12-02T13:51:18.168Z",
+    "checkedAt": "2026-12-02T21:41:33.673Z",
+    "fetchedAt": "2026-12-02T21:41:33.673Z",
     "status": "current",
     "rows": [
       {
