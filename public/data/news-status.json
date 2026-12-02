@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "lastCheckedAt": "2026-12-01T16:13:55.543Z",
-  "lastChangedAt": "2026-12-01T16:13:55.543Z",
+  "lastCheckedAt": "2026-12-02T13:51:18.168Z",
+  "lastChangedAt": "2026-12-02T13:51:18.168Z",
   "lastPublishedAt": null,
   "sourceCoverage": [
     "LTN"
   ],
   "status": "success",
-  "pendingCount": 343,
+  "pendingCount": 350,
   "coverage": {
     "searches": [
       {
@@ -21,14 +21,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-01T16:13:55.543Z"
+        "checkedAt": "2026-12-02T13:51:18.168Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-11-30",
+      "publishedTo": "2026-12-01",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-11-30"
+      "occurredTo": "2026-12-01"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -1682,8 +1682,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-01T16:13:55.543Z",
-    "fetchedAt": "2026-12-01T16:13:55.543Z",
+    "checkedAt": "2026-12-02T13:51:18.168Z",
+    "fetchedAt": "2026-12-02T13:51:18.168Z",
     "status": "current",
     "rows": [
       {

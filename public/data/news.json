@@ -2,6 +2,182 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-110726d63c0ce470",
+      "title": "含酒精提神飲料可提神？錯誤認知 醫︰影響粗大與精細動作",
+      "url": "https://health.ltn.com.tw/article/paper/1780558",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": []
+    },
+    {
+      "id": "article-44cfd8d97f963d5f",
+      "title": "高雄男當街轟仇家3槍 交保後又酒駕撞店",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659107",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "follow_up_requires_existing_event_link",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-63886e1a946d14aa",
+      "title": "苗58線農用車追撞翻覆！57歲男子受困喪命 肇事駕駛酒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659424",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "苗栗縣",
+      "issues": [
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-738342c5bd90b12e",
+      "title": "高雄女吵架帶辣椒水防身 反遭男友奪走還被斧頭砍斷手臂",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659182",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-010d0a903471"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-7ca480d07bd418c8",
+      "title": "離譜！開砂石車竟毒駕上工 台1線撞噴8車宛如打保齡球",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659407",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-e438d288d8cb"
+      ],
+      "city": "屏東縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-7f3ca653cc19b232",
+      "title": "前氣象預報員陳建安涉毒駕下場曝 不滿媒體報導提告全敗",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659507",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-d7e329e98068b469",
+      "title": "宿醉騎微電車上班被攔查 他渾身酒味竟是第3次酒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659254",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-eefd6bae19e9d6b1",
+      "title": "又是毒駕！新北永和闖紅燈撞飛3騎士 駕駛驗出3種毒品反應",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5659936",
+      "source": "LTN",
+      "publishedAt": "2026-12-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-404add786f369845",
       "title": "中和自小客莫名停路中遇警盤查 駕駛散發異味竟是毒駕",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5658149",
