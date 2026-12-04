@@ -2,6 +2,69 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-3b1ef741a5f1ec28",
+      "title": "又是酒駕！台中休旅車撞路邊特斯拉 四輪朝天「烏龜翻」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5661724",
+      "source": "LTN",
+      "publishedAt": "2026-12-03",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-e0b605f68758"
+      ],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "deaths_unknown"
+      ]
+    },
+    {
+      "id": "article-62812534b675b067",
+      "title": "桃園男逆向撞分隔島還一路漏油 毒品快篩陽性送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5661827",
+      "source": "LTN",
+      "publishedAt": "2026-12-03",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-d0942868b2de"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-99d73e6b4226eadc",
+      "title": "酒駕肇事還想落跑 越南籍駕駛遭警民合力逮回",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5661490",
+      "source": "LTN",
+      "publishedAt": "2026-12-03",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-89ee8194a1d9"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown"
+      ]
+    },
+    {
       "id": "article-b22d85b5d1191ee3",
       "title": "高雄世運主場館外驚傳毒駕 大貨車衝撞海軍左營基地圍籬翻覆",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5661352",
