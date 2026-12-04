@@ -1,11 +1,139 @@
 {
   "version": 1,
-  "throughDate": "2026-12-02",
+  "throughDate": "2026-12-03",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-02T21:41:33.673Z",
-  "lastChangedAt": "2026-12-02T21:41:33.673Z",
-  "dataHash": "98628a9b9e7e05f9ff29b4d7e13333c5e5ea529013e6269b6b16ffb284cf6e56",
+  "lastCheckedAt": "2026-12-04T01:12:29.577Z",
+  "lastChangedAt": "2026-12-04T01:12:29.577Z",
+  "dataHash": "ad0a85aa0e310aa7907ab25b047679e420c47e92899dcd9035dbb008a8a516f8",
   "articles": [
+    {
+      "id": "article-b22d85b5d1191ee3",
+      "title": "高雄世運主場館外驚傳毒駕 大貨車衝撞海軍左營基地圍籬翻覆",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5661352",
+      "source": "LTN",
+      "publishedAt": "2026-12-03",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "5e7fa2f4c4b185946275b2aa0e89651acf453aed7562f1b93c75a9b17ed99636",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-4808745c0495290e",
+      "title": "不滿超車鬼切致發生碰撞？ 清水警要查是否危險駕駛",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5660254",
+      "source": "LTN",
+      "publishedAt": "2026-12-02",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "conflicting_alcohol_evidence",
+        "impairment_driver_link_not_checked",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "4284f3566ff882ce39f9a9cbd3e90ff8da77fbd7d1906e371874da4f10bcdcd9",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "conflicting_alcohol_evidence",
+            "impairment_driver_link_not_checked"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-50f486e208425673",
+      "title": "重罰新制上路1個月 屏縣已查獲51件毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5660220",
+      "source": "LTN",
+      "publishedAt": "2026-12-02",
+      "kind": "other",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "multiple_events_unresolved"
+      ],
+      "bodyHash": "b5f39473da219c475f43b962e482c5b05dbea2f74c4a9a418a8f3c671b90f773",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-5ec70a66161bd64b",
+      "title": "所長涉性侵還被疑酒駕 新北警：他案發時搭計程車未酒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5660687",
+      "source": "LTN",
+      "publishedAt": "2026-12-02",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [],
+      "bodyHash": "79c180f559312989c60083b444055d1b73023835863b762e7adaf4f9804d98e5",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-9dc18d6ca5b64e0c",
       "title": "假投資騙250萬！車手微風廣場門口取款 警包抄再搜出喪屍菸彈",
@@ -39,6 +167,90 @@
             "injuries_not_reported",
             "deaths_unknown",
             "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-d060a1dc82b35713",
+      "title": "好心載友上班載到「豬隊友」！工地安全帽一戴 台中男毒駕曝光慘了",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5660485",
+      "source": "LTN",
+      "publishedAt": "2026-12-02",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "b8660efc92b16b9bc6bcb69403ea24b3930dfcab25cabeae1120e82984839bb0",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-dbe55f7df15e673d",
+      "title": "毒駕男闖紅燈連撞3騎士 警追查再逮通緝藥頭、藥腳",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5660732",
+      "source": "LTN",
+      "publishedAt": "2026-12-02",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_conflicting",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_conflict",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "29b46614566a277c7d01fae0ad88bb8e2eb29c34d0fd802acb420716e9bf4b50",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_conflicting",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_conflict"
           ]
         }
       ],
@@ -24143,7 +24355,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-02",
+        "to": "2026-12-03",
         "keywords": [
           "拒測",
           "毒駕",
@@ -24151,12 +24363,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-02T21:41:33.673Z"
+        "checkedAt": "2026-12-04T01:12:29.577Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-02",
+      "publishedTo": "2026-12-03",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-01"
     },
@@ -25802,9 +26014,9 @@
       ]
     }
   },
-  "coverageHash": "c129cb80087aa496c64206da9130f648abf6872685ac4d26a36e80ef865489a3",
+  "coverageHash": "24ab0f16cb2fd0b5c1d240c352b079e97c4e7c171aa8a53509dc3054a673f1ec",
   "api": {
-    "date": "2026-12-02",
+    "date": "2026-12-04",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -25819,8 +26031,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-02T21:41:33.673Z",
-    "fetchedAt": "2026-12-02T21:41:33.673Z",
+    "checkedAt": "2026-12-04T01:12:29.577Z",
+    "fetchedAt": "2026-12-04T01:12:29.577Z",
     "status": "current",
     "rows": [
       {
