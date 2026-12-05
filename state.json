@@ -1,11 +1,83 @@
 {
   "version": 1,
-  "throughDate": "2026-12-04",
+  "throughDate": "2026-12-05",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-04T23:14:54.278Z",
-  "lastChangedAt": "2026-12-04T23:14:54.278Z",
-  "dataHash": "bb5d6d313f0460500b24f95d8208203a98476428e73a39e3c4c7dab2114f4180",
+  "lastCheckedAt": "2026-12-05T22:41:45.334Z",
+  "lastChangedAt": "2026-12-05T22:41:45.334Z",
+  "dataHash": "9ad58052112878c09a1b9db01cfb4c7247816aa6d7032fc40b75502d547648c9",
   "articles": [
+    {
+      "id": "article-71ea10808d81ba01",
+      "title": "吸食依托咪酯毒駕撞死人 新北地院國民法官判他10年徒刑",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663337",
+      "source": "LTN",
+      "publishedAt": "2026-12-04",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-89a0a230c267"
+      ],
+      "city": null,
+      "issues": [
+        "injuries_not_reported",
+        "injuries_unknown"
+      ],
+      "bodyHash": "fea94ea68232f8d286df3e3f6e6fa415e3423134c20084b041582c2a9b213018",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-89a0a230c267",
+          "possibleEventIds": [],
+          "issues": [
+            "injuries_not_reported",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-d41a2ef1d19ee90e",
+      "title": "騎車搖晃拒檢百般竄逃 被警壓制原來毒駕又藏喪屍煙彈",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5662849",
+      "source": "LTN",
+      "publishedAt": "2026-12-04",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-363c49e836d7"
+      ],
+      "city": "基隆市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "568fd64b2b0f6a8b8d6a7229ddfd19d4ca4eb4f2aee3da54bde0883f6de58802",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-363c49e836d7",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-3b1ef741a5f1ec28",
       "title": "又是酒駕！台中休旅車撞路邊特斯拉 四輪朝天「烏龜翻」",
@@ -24576,6 +24648,88 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-363c49e836d7",
+      "match": {
+        "date": "2026-12-04",
+        "city": "基隆市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "蕭",
+            "age": 50,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5662849",
+          "eventId": "event-1",
+          "bodyHash": "568fd64b2b0f6a8b8d6a7229ddfd19d4ca4eb4f2aee3da54bde0883f6de58802",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5662849:event-1:568fd64b2b0f6a8b8d6a7229ddfd19d4ca4eb4f2aee3da54bde0883f6de58802:local-events-v3",
+          "checkedAt": "2026-12-05T22:41:45.334Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5662849",
+          "eventId": "event-1",
+          "bodyHash": "568fd64b2b0f6a8b8d6a7229ddfd19d4ca4eb4f2aee3da54bde0883f6de58802",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-89a0a230c267",
+      "match": {
+        "date": "2026-12-04",
+        "city": null,
+        "road": "1月10日駕車上路",
+        "actorKeys": [
+          {
+            "surname": "李",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": []
+          },
+          {
+            "surname": "林",
+            "age": null,
+            "gender": null,
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663337",
+          "eventId": "event-1",
+          "bodyHash": "fea94ea68232f8d286df3e3f6e6fa415e3423134c20084b041582c2a9b213018",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5663337:event-1:fea94ea68232f8d286df3e3f6e6fa415e3423134c20084b041582c2a9b213018:local-events-v3",
+          "checkedAt": "2026-12-05T22:41:45.334Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5663337",
+          "eventId": "event-1",
+          "bodyHash": "fea94ea68232f8d286df3e3f6e6fa415e3423134c20084b041582c2a9b213018",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -24583,7 +24737,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-04",
+        "to": "2026-12-05",
         "keywords": [
           "拒測",
           "毒駕",
@@ -24591,14 +24745,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-04T23:14:54.278Z"
+        "checkedAt": "2026-12-05T22:41:45.334Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-03",
+      "publishedTo": "2026-12-04",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-03"
+      "occurredTo": "2026-12-04"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -26242,9 +26396,9 @@
       ]
     }
   },
-  "coverageHash": "f1b84a903f1aac947285ea45caea5ff731541153909a1729a1eb2596b9e1e80f",
+  "coverageHash": "bbc390879042ca25f1366ea7807a33ade776050ef0cb38a4b3415f2726b5a2e1",
   "api": {
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -26259,8 +26413,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-04T23:14:54.278Z",
-    "fetchedAt": "2026-12-04T23:14:54.278Z",
+    "checkedAt": "2026-12-05T22:41:45.334Z",
+    "fetchedAt": "2026-12-05T22:41:45.334Z",
     "status": "current",
     "rows": [
       {

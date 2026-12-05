@@ -2,6 +2,48 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-71ea10808d81ba01",
+      "title": "吸食依托咪酯毒駕撞死人 新北地院國民法官判他10年徒刑",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663337",
+      "source": "LTN",
+      "publishedAt": "2026-12-04",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-89a0a230c267"
+      ],
+      "city": null,
+      "issues": [
+        "injuries_not_reported",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-d41a2ef1d19ee90e",
+      "title": "騎車搖晃拒檢百般竄逃 被警壓制原來毒駕又藏喪屍煙彈",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5662849",
+      "source": "LTN",
+      "publishedAt": "2026-12-04",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-363c49e836d7"
+      ],
+      "city": "基隆市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
       "id": "article-3b1ef741a5f1ec28",
       "title": "又是酒駕！台中休旅車撞路邊特斯拉 四輪朝天「烏龜翻」",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5661724",
