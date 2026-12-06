@@ -38160,5 +38160,832 @@
         "injuries_unknown"
       ]
     }
+  },
+  {
+    "id": "ltn-c94f9d6770ae",
+    "title": "酒測值0.95！台中酒駕男逆向撞機車 超商女店員遭拖行40公尺慘死",
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5663694",
+    "source": "LTN",
+    "publishedAt": "2026-12-05",
+    "occurredAt": "2026-12-05",
+    "city": "臺中市",
+    "eventType": "collision",
+    "impairmentTypes": [
+      "alcohol"
+    ],
+    "deaths": 1,
+    "injuries": null,
+    "summary": "台中市西屯區今（5）日凌晨發生酒駕死亡車禍，29歲李姓男子酒後駕駛休旅車逆向行駛，撞上剛從超商下班的47歲賴姓女騎士，還將機車拖行近40公尺，最後撞上商家鐵捲門才停下，賴女送醫仍因傷重不治，李男酒測值高達0.95毫克，全案詢後移送台中地檢察署偵辦，並建請將肇事駕駛羈押。 這起悲劇發生在凌晨3時許，台中市警第六分局接獲通報，西屯區大鵬路與長安路口發生嚴重車禍，",
+    "confidence": "machine_checked",
+    "extractedDetails": {
+      "driver": {
+        "age": 47,
+        "ageGroup": "45-54",
+        "gender": "female",
+        "vehicleTypes": [],
+        "allMentionedVehicleTypes": [
+          "汽車",
+          "機車"
+        ],
+        "primaryVehicleType": null,
+        "primaryVehicleLabel": null,
+        "vehicleExtractionMethod": "actor_linked_article_text"
+      },
+      "drug": {
+        "keywords": [],
+        "testMethods": [],
+        "status": "not_supported",
+        "findings": [],
+        "scheduleClassifications": [],
+        "scheduleLabels": [],
+        "scheduleNeedsReview": true
+      },
+      "alcohol": {
+        "status": "reported_positive_or_use",
+        "findings": [
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_consumption",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": 0.95,
+            "unit": null,
+            "rawUnit": "毫克",
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_consumption",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [
+              "person-2"
+            ],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "呼氣酒精檢測"
+            ],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": "breath",
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": 0.95,
+            "unit": null,
+            "rawUnit": "毫克",
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "status": "reported",
+            "timeScope": "current"
+          }
+        ]
+      },
+      "crash": {
+        "scenarioTypes": [
+          "逆向",
+          "自摔/失控",
+          "碰撞"
+        ]
+      },
+      "victim": {
+        "activities": [],
+        "vulnerableGroups": []
+      },
+      "context": {
+        "placeTypes": [
+          "一般道路/路口"
+        ]
+      }
+    },
+    "dataQuality": {
+      "verificationStatus": "machine_checked",
+      "eventCountValid": true,
+      "includeInStats": true,
+      "mapEligible": true,
+      "needsHumanReview": true,
+      "fieldStatus": {
+        "deaths": "checked",
+        "injuries": "unknown"
+      },
+      "countBasis": {
+        "deaths": "identified_people",
+        "injuries": "not_reported"
+      },
+      "sourceBodyHash": "376b061995d9619a4f622294df7439ca6df9babd0e09e7fada66797baab8d5b0",
+      "understandingVersion": "local-events-v3",
+      "evidence": {
+        "occurredAt": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 135,
+            "quote": "台中市西屯區今（5）日凌晨發生酒駕死亡車禍，29歲李姓男子酒後駕駛休旅車逆向行駛，撞上剛從超商下班的47歲賴姓女騎士，還將機車拖行近40公尺，最後撞上商家鐵捲門才停下，賴女送醫仍因傷重不治，李男酒測值高達0.95毫克，全案詢後移送台中地檢察署偵辦，並建請將肇事駕駛羈押。"
+          }
+        ],
+        "city": [
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 136,
+            "end": 274,
+            "quote": "這起悲劇發生在凌晨3時許，台中市警第六分局接獲通報，西屯區大鵬路與長安路口發生嚴重車禍，立即派員趕赴現場，經查，李男駕駛黑色休旅車行經該路口時，疑因酒後失控，竟逆向衝撞正常行駛的賴姓女騎士，猛烈撞擊後，機車捲車底拖行近40公尺，休旅車則一路失控，直到撞上路旁商家鐵捲門才停下。"
+          }
+        ],
+        "traffic": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 135,
+            "quote": "台中市西屯區今（5）日凌晨發生酒駕死亡車禍，29歲李姓男子酒後駕駛休旅車逆向行駛，撞上剛從超商下班的47歲賴姓女騎士，還將機車拖行近40公尺，最後撞上商家鐵捲門才停下，賴女送醫仍因傷重不治，李男酒測值高達0.95毫克，全案詢後移送台中地檢察署偵辦，並建請將肇事駕駛羈押。"
+          },
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 136,
+            "end": 274,
+            "quote": "這起悲劇發生在凌晨3時許，台中市警第六分局接獲通報，西屯區大鵬路與長安路口發生嚴重車禍，立即派員趕赴現場，經查，李男駕駛黑色休旅車行經該路口時，疑因酒後失控，竟逆向衝撞正常行駛的賴姓女騎士，猛烈撞擊後，機車捲車底拖行近40公尺，休旅車則一路失控，直到撞上路旁商家鐵捲門才停下。"
+          },
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 275,
+            "end": 367,
+            "quote": "現場撞擊力道猛烈，車體與機車嚴重損毀，女騎士傷勢慘重，緊急送醫搶救仍回天乏術，據了解，賴女當時才結束超商工作，準備騎車返家，未料途中遭酒駕車輛逆向撞擊，生命就此戛然而止，令人不勝唏噓。"
+          },
+          {
+            "sentenceId": "title",
+            "field": "title",
+            "start": 0,
+            "end": 33,
+            "quote": "酒測值0.95！台中酒駕男逆向撞機車 超商女店員遭拖行40公尺慘死"
+          }
+        ],
+        "driver": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 135,
+            "quote": "台中市西屯區今（5）日凌晨發生酒駕死亡車禍，29歲李姓男子酒後駕駛休旅車逆向行駛，撞上剛從超商下班的47歲賴姓女騎士，還將機車拖行近40公尺，最後撞上商家鐵捲門才停下，賴女送醫仍因傷重不治，李男酒測值高達0.95毫克，全案詢後移送台中地檢察署偵辦，並建請將肇事駕駛羈押。"
+          },
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 136,
+            "end": 274,
+            "quote": "這起悲劇發生在凌晨3時許，台中市警第六分局接獲通報，西屯區大鵬路與長安路口發生嚴重車禍，立即派員趕赴現場，經查，李男駕駛黑色休旅車行經該路口時，疑因酒後失控，竟逆向衝撞正常行駛的賴姓女騎士，猛烈撞擊後，機車捲車底拖行近40公尺，休旅車則一路失控，直到撞上路旁商家鐵捲門才停下。"
+          },
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 275,
+            "end": 367,
+            "quote": "現場撞擊力道猛烈，車體與機車嚴重損毀，女騎士傷勢慘重，緊急送醫搶救仍回天乏術，據了解，賴女當時才結束超商工作，準備騎車返家，未料途中遭酒駕車輛逆向撞擊，生命就此戛然而止，令人不勝唏噓。"
+          }
+        ],
+        "alcoholDriving": [
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 275,
+            "end": 367,
+            "quote": "現場撞擊力道猛烈，車體與機車嚴重損毀，女騎士傷勢慘重，緊急送醫搶救仍回天乏術，據了解，賴女當時才結束超商工作，準備騎車返家，未料途中遭酒駕車輛逆向撞擊，生命就此戛然而止，令人不勝唏噓。"
+          }
+        ],
+        "deaths": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 135,
+            "quote": "台中市西屯區今（5）日凌晨發生酒駕死亡車禍，29歲李姓男子酒後駕駛休旅車逆向行駛，撞上剛從超商下班的47歲賴姓女騎士，還將機車拖行近40公尺，最後撞上商家鐵捲門才停下，賴女送醫仍因傷重不治，李男酒測值高達0.95毫克，全案詢後移送台中地檢察署偵辦，並建請將肇事駕駛羈押。"
+          }
+        ],
+        "injuries": []
+      },
+      "publicationChecks": {
+        "concreteDriving": true,
+        "driverLinked": true,
+        "dateChecked": true,
+        "identityConsistent": true,
+        "driverActorIds": [
+          "person-2"
+        ],
+        "impairmentTypes": [
+          "alcohol"
+        ]
+      },
+      "flags": [
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "injuries_unknown"
+      ]
+    }
+  },
+  {
+    "id": "ltn-bd1e8df3da55",
+    "title": "台中連爆酒駕！西屯奪命車禍2小時後 中區賓士追撞車頭撞爛",
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5663735",
+    "source": "LTN",
+    "publishedAt": "2026-12-05",
+    "occurredAt": "2026-12-05",
+    "city": "臺中市",
+    "eventType": "collision",
+    "impairmentTypes": [
+      "alcohol"
+    ],
+    "deaths": null,
+    "injuries": 1,
+    "summary": "台中市今天（5日）接連發生酒駕事故，西屯區凌晨3時才傳出酒駕撞死超商下班女騎士悲劇，不到2小時，中區又發生酒駕追撞車禍，24歲鄒姓男子駕駛黑色賓士，行經路口時，追撞準備左轉的租賃廂型車，車頭幾乎全毀，警方查出鄒男酒測超標，依公共危險罪嫌移送台中地檢署偵辦。 第一分局清晨5時接獲報案，指台灣大道一段與興中街口發生交通事故，經初步調查，鄒男駕駛賓士車沿台灣大道內",
+    "confidence": "machine_checked",
+    "extractedDetails": {
+      "driver": {
+        "age": 24,
+        "ageGroup": "18-24",
+        "gender": "male",
+        "vehicleTypes": [
+          "汽車"
+        ],
+        "allMentionedVehicleTypes": [
+          "汽車"
+        ],
+        "primaryVehicleType": "汽車",
+        "primaryVehicleLabel": "賓士車",
+        "vehicleExtractionMethod": "actor_linked_article_text"
+      },
+      "drug": {
+        "keywords": [],
+        "testMethods": [],
+        "status": "not_supported",
+        "findings": [],
+        "scheduleClassifications": [],
+        "scheduleLabels": [],
+        "scheduleNeedsReview": true
+      },
+      "alcohol": {
+        "status": "reported_positive_or_use",
+        "findings": [
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "positive",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "positive",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [
+              "person-2"
+            ],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "ruled_out",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "status": "reported",
+            "timeScope": "current"
+          }
+        ]
+      },
+      "crash": {
+        "scenarioTypes": [
+          "碰撞"
+        ]
+      },
+      "victim": {
+        "activities": [],
+        "vulnerableGroups": []
+      },
+      "context": {
+        "placeTypes": [
+          "一般道路/路口"
+        ]
+      }
+    },
+    "dataQuality": {
+      "verificationStatus": "machine_checked",
+      "eventCountValid": true,
+      "includeInStats": true,
+      "mapEligible": true,
+      "needsHumanReview": true,
+      "fieldStatus": {
+        "deaths": "unknown",
+        "injuries": "checked"
+      },
+      "countBasis": {
+        "deaths": "not_reported",
+        "injuries": "identified_people"
+      },
+      "sourceBodyHash": "e00a39831b3f164c10b7180e972b87b70f39e46f660f44bcf015fdd4260848d1",
+      "understandingVersion": "local-events-v3",
+      "evidence": {
+        "occurredAt": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 128,
+            "quote": "台中市今天（5日）接連發生酒駕事故，西屯區凌晨3時才傳出酒駕撞死超商下班女騎士悲劇，不到2小時，中區又發生酒駕追撞車禍，24歲鄒姓男子駕駛黑色賓士，行經路口時，追撞準備左轉的租賃廂型車，車頭幾乎全毀，警方查出鄒男酒測超標，依公共危險罪嫌移送台中地檢署偵辦。"
+          }
+        ],
+        "city": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 128,
+            "quote": "台中市今天（5日）接連發生酒駕事故，西屯區凌晨3時才傳出酒駕撞死超商下班女騎士悲劇，不到2小時，中區又發生酒駕追撞車禍，24歲鄒姓男子駕駛黑色賓士，行經路口時，追撞準備左轉的租賃廂型車，車頭幾乎全毀，警方查出鄒男酒測超標，依公共危險罪嫌移送台中地檢署偵辦。"
+          }
+        ],
+        "traffic": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 128,
+            "quote": "台中市今天（5日）接連發生酒駕事故，西屯區凌晨3時才傳出酒駕撞死超商下班女騎士悲劇，不到2小時，中區又發生酒駕追撞車禍，24歲鄒姓男子駕駛黑色賓士，行經路口時，追撞準備左轉的租賃廂型車，車頭幾乎全毀，警方查出鄒男酒測超標，依公共危險罪嫌移送台中地檢署偵辦。"
+          },
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 129,
+            "end": 238,
+            "quote": "第一分局清晨5時接獲報案，指台灣大道一段與興中街口發生交通事故，經初步調查，鄒男駕駛賓士車沿台灣大道內側車道往三民路方向直行，38歲吳姓男子則駕駛租賃小客車，同樣沿台灣大道行駛，準備左轉進入興中街，雙方在路口發生碰撞。"
+          },
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 239,
+            "end": 362,
+            "quote": "事故發生後，賓士車車頭嚴重受損，幾乎面目全非，廂型車車尾也遭撞擊，多處毀損，兩名駕駛均未受傷，吳男車上乘客李姓男子則受到輕微擦挫傷，經初步處理並無大礙，警方到場後，立即對雙方駕駛進行酒精濃度測試，結果發現鄒男酒測值超過法定標準，吳男則無酒駕情形。"
+          },
+          {
+            "sentenceId": "title",
+            "field": "title",
+            "start": 0,
+            "end": 28,
+            "quote": "台中連爆酒駕！西屯奪命車禍2小時後 中區賓士追撞車頭撞爛"
+          }
+        ],
+        "driver": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 128,
+            "quote": "台中市今天（5日）接連發生酒駕事故，西屯區凌晨3時才傳出酒駕撞死超商下班女騎士悲劇，不到2小時，中區又發生酒駕追撞車禍，24歲鄒姓男子駕駛黑色賓士，行經路口時，追撞準備左轉的租賃廂型車，車頭幾乎全毀，警方查出鄒男酒測超標，依公共危險罪嫌移送台中地檢署偵辦。"
+          },
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 239,
+            "end": 362,
+            "quote": "事故發生後，賓士車車頭嚴重受損，幾乎面目全非，廂型車車尾也遭撞擊，多處毀損，兩名駕駛均未受傷，吳男車上乘客李姓男子則受到輕微擦挫傷，經初步處理並無大礙，警方到場後，立即對雙方駕駛進行酒精濃度測試，結果發現鄒男酒測值超過法定標準，吳男則無酒駕情形。"
+          },
+          {
+            "sentenceId": "p4s1",
+            "field": "body",
+            "start": 363,
+            "end": 412,
+            "quote": "警方將鄒男依公共危險罪嫌移送台中地檢署偵辦，詳細肇因仍須進一步蒐證，後續將交由鑑定單位或法院釐清；"
+          }
+        ],
+        "alcoholDriving": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 128,
+            "quote": "台中市今天（5日）接連發生酒駕事故，西屯區凌晨3時才傳出酒駕撞死超商下班女騎士悲劇，不到2小時，中區又發生酒駕追撞車禍，24歲鄒姓男子駕駛黑色賓士，行經路口時，追撞準備左轉的租賃廂型車，車頭幾乎全毀，警方查出鄒男酒測超標，依公共危險罪嫌移送台中地檢署偵辦。"
+          }
+        ],
+        "deaths": [],
+        "injuries": [
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 239,
+            "end": 362,
+            "quote": "事故發生後，賓士車車頭嚴重受損，幾乎面目全非，廂型車車尾也遭撞擊，多處毀損，兩名駕駛均未受傷，吳男車上乘客李姓男子則受到輕微擦挫傷，經初步處理並無大礙，警方到場後，立即對雙方駕駛進行酒精濃度測試，結果發現鄒男酒測值超過法定標準，吳男則無酒駕情形。"
+          }
+        ]
+      },
+      "publicationChecks": {
+        "concreteDriving": true,
+        "driverLinked": true,
+        "dateChecked": true,
+        "identityConsistent": true,
+        "driverActorIds": [
+          "person-1"
+        ],
+        "impairmentTypes": [
+          "alcohol"
+        ]
+      },
+      "flags": [
+        "unattributed_outcome:dead",
+        "deaths_not_reported",
+        "deaths_unknown"
+      ]
+    }
+  },
+  {
+    "id": "ltn-89120a1525a4",
+    "title": "桃園男子疑毒駕失控撞進超商 警逮捕送法辦",
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5663892",
+    "source": "LTN",
+    "publishedAt": "2026-12-05",
+    "occurredAt": "2026-12-05",
+    "city": "桃園市",
+    "eventType": "collision",
+    "impairmentTypes": [
+      "drug"
+    ],
+    "deaths": null,
+    "injuries": null,
+    "summary": "桃園市吳姓男子今天上午駕車行經大溪區永昌路時，疑車輛失控撞進路旁超商； 警方表示，吳男唾液毒品快篩呈現第二級毒品安非他命陽性反應，已依法逮捕、移送桃園地檢署偵辦。 桃園市政府警察局大溪分局表示，圳頂派出所上午11時許接獲報案，24歲吳姓男子駕車行經大溪區永昌路時，車輛突然加速、撞進路旁便利商店，造成店家落地窗毀損。 大溪警分局表示，吳男向員警供稱是因為車輛未",
+    "confidence": "machine_checked",
+    "extractedDetails": {
+      "driver": {
+        "age": 24,
+        "ageGroup": "18-24",
+        "gender": "male",
+        "vehicleTypes": [],
+        "allMentionedVehicleTypes": [],
+        "primaryVehicleType": null,
+        "primaryVehicleLabel": null,
+        "vehicleExtractionMethod": "actor_linked_article_text"
+      },
+      "drug": {
+        "keywords": [
+          "安非他命"
+        ],
+        "testMethods": [
+          "唾液快篩/檢測"
+        ],
+        "status": "reported_positive_or_use",
+        "findings": [
+          {
+            "kind": "person_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "substances": [
+              {
+                "name": "安非他命",
+                "raw": "安非他命"
+              }
+            ],
+            "methods": [
+              "唾液快篩/檢測"
+            ],
+            "status": "positive",
+            "timeScope": "current"
+          },
+          {
+            "kind": "person_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "substances": [
+              {
+                "name": "安非他命",
+                "raw": "安非他命"
+              }
+            ],
+            "methods": [
+              "唾液快篩/檢測"
+            ],
+            "status": "positive",
+            "timeScope": "current"
+          }
+        ],
+        "scheduleClassifications": [
+          {
+            "keyword": "安非他命",
+            "schedule": "第二級",
+            "label": "第二級毒品",
+            "confidence": "reported",
+            "basis": "原文記載的級別，未據此確認現行法規"
+          }
+        ],
+        "scheduleLabels": [
+          "第二級毒品"
+        ],
+        "scheduleNeedsReview": true
+      },
+      "alcohol": {
+        "status": "not_supported",
+        "findings": []
+      },
+      "crash": {
+        "scenarioTypes": [
+          "自摔/失控",
+          "碰撞"
+        ]
+      },
+      "victim": {
+        "activities": [],
+        "vulnerableGroups": []
+      },
+      "context": {
+        "placeTypes": []
+      }
+    },
+    "dataQuality": {
+      "verificationStatus": "machine_checked",
+      "eventCountValid": true,
+      "includeInStats": true,
+      "mapEligible": true,
+      "needsHumanReview": true,
+      "fieldStatus": {
+        "deaths": "unknown",
+        "injuries": "unknown"
+      },
+      "countBasis": {
+        "deaths": "not_reported",
+        "injuries": "not_reported"
+      },
+      "sourceBodyHash": "ce25e3251054f9d2131ec50f5b34f78fefc556ba459cd636a0cd44d5984097a5",
+      "understandingVersion": "local-events-v3",
+      "evidence": {
+        "occurredAt": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 35,
+            "quote": "桃園市吳姓男子今天上午駕車行經大溪區永昌路時，疑車輛失控撞進路旁超商；"
+          }
+        ],
+        "city": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 35,
+            "quote": "桃園市吳姓男子今天上午駕車行經大溪區永昌路時，疑車輛失控撞進路旁超商；"
+          }
+        ],
+        "traffic": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 35,
+            "quote": "桃園市吳姓男子今天上午駕車行經大溪區永昌路時，疑車輛失控撞進路旁超商；"
+          },
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 81,
+            "end": 157,
+            "quote": "桃園市政府警察局大溪分局表示，圳頂派出所上午11時許接獲報案，24歲吳姓男子駕車行經大溪區永昌路時，車輛突然加速、撞進路旁便利商店，造成店家落地窗毀損。"
+          },
+          {
+            "sentenceId": "title",
+            "field": "title",
+            "start": 0,
+            "end": 20,
+            "quote": "桃園男子疑毒駕失控撞進超商 警逮捕送法辦"
+          }
+        ],
+        "driver": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 35,
+            "quote": "桃園市吳姓男子今天上午駕車行經大溪區永昌路時，疑車輛失控撞進路旁超商；"
+          },
+          {
+            "sentenceId": "p1s2",
+            "field": "body",
+            "start": 35,
+            "end": 80,
+            "quote": "警方表示，吳男唾液毒品快篩呈現第二級毒品安非他命陽性反應，已依法逮捕、移送桃園地檢署偵辦。"
+          },
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 81,
+            "end": 157,
+            "quote": "桃園市政府警察局大溪分局表示，圳頂派出所上午11時許接獲報案，24歲吳姓男子駕車行經大溪區永昌路時，車輛突然加速、撞進路旁便利商店，造成店家落地窗毀損。"
+          },
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 158,
+            "end": 248,
+            "quote": "大溪警分局表示，吳男向員警供稱是因為車輛未排入P檔，導致車輛向前移動，但經調閱監視器畫面，發現車輛有明顯加速情形，加上吳男當時表情呆滯、眼神渙散、言談有異，員警研判有施用毒品可能。"
+          }
+        ],
+        "drugDriving": [
+          {
+            "sentenceId": "p1s2",
+            "field": "body",
+            "start": 35,
+            "end": 80,
+            "quote": "警方表示，吳男唾液毒品快篩呈現第二級毒品安非他命陽性反應，已依法逮捕、移送桃園地檢署偵辦。"
+          },
+          {
+            "sentenceId": "p4s1",
+            "field": "body",
+            "start": 249,
+            "end": 338,
+            "quote": "警方表示，經對吳男實施唾液毒品快篩，結果呈現第二級毒品安非他命陽性反應，當場依法逮捕，全案依公共危險罪及違反毒品危害防制條例移送地檢署偵辦，另依法查扣肇事車輛，辦理沒入相關程序。"
+          }
+        ],
+        "deaths": [],
+        "injuries": []
+      },
+      "publicationChecks": {
+        "concreteDriving": true,
+        "driverLinked": true,
+        "dateChecked": true,
+        "identityConsistent": true,
+        "driverActorIds": [
+          "person-1"
+        ],
+        "impairmentTypes": [
+          "drug"
+        ]
+      },
+      "flags": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    }
   }
 ]

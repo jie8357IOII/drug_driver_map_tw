@@ -2,6 +2,227 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-8935471476aadde1",
+      "title": "孝女夜班養家 母心碎：夜騎危險 曾勸她辭職",
+      "url": "https://news.ltn.com.tw/news/society/paper/1781222",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-e6486ebf80e7dd4a",
+      "title": "百萬業績房仲酒駕 撞死下班超商女",
+      "url": "https://news.ltn.com.tw/news/society/paper/1781221",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-033750df887d18a4",
+      "title": "酒測值0.95！台中酒駕男逆向撞機車 超商女店員遭拖行40公尺慘死",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663694",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-c94f9d6770ae"
+      ],
+      "city": "臺中市",
+      "issues": [
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-10e84dbc1d8d1b22",
+      "title": "巴菲特不喝水、狂吃垃圾食物為何能活到96歲？原因很現實",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663721",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-1d9212ecfcb23a75",
+      "title": "缺錢買衣？男連闖精品服飾店行竊 第3度上門栽了還毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663831",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-29bd977f4026af7f",
+      "title": "等不到一起回家！台中超商女店員魂斷酒駕 妹妹電話打不通成永別",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663973",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-8a3e153406fb1ccc",
+      "title": "基隆警急迴轉抓酒駕車 還沒攔到先追撞對向越野車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5664031",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "基隆市",
+      "issues": [
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-8ad8d9f755e9d8f1",
+      "title": "桃園男子疑毒駕失控撞進超商 警逮捕送法辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663892",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-89120a1525a4"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-9af969bbe879d395",
+      "title": "未婚孝女夜班養家！下班距家門600公尺遭酒駕拖行慘死 母心碎：早叫她辭職",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663813",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-b3d45503d5480640",
+      "title": "「百萬業績戰將」變酒駕殺手！房仲撞死超商女店員收押",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5664194",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-b46a4d95b6da7c6a",
+      "title": "台中連爆酒駕！西屯奪命車禍2小時後 中區賓士追撞車頭撞爛",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5663735",
+      "source": "LTN",
+      "publishedAt": "2026-12-05",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-bd1e8df3da55"
+      ],
+      "city": "臺中市",
+      "issues": [
+        "unattributed_outcome:dead",
+        "deaths_not_reported",
+        "deaths_unknown"
+      ]
+    },
+    {
       "id": "article-71ea10808d81ba01",
       "title": "吸食依托咪酯毒駕撞死人 新北地院國民法官判他10年徒刑",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5663337",
