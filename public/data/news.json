@@ -2,6 +2,200 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-106f65081c917a44",
+      "title": "運安會推疲勞駕駛評估表 測了再上／44.6萬人領有職業駕照 另一項「疲勞症狀指標」也提供業者參考",
+      "url": "https://news.ltn.com.tw/news/life/paper/1781287",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "unknown_event_date",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-705676afadcab810",
+      "title": "高雄女巡官心情差酒駕遭逮 恐面臨兩大過免職",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665321",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-c78b2c4c01b60f81",
+      "title": "高雄男毒駕遭攔查 車藏大筆現金引警注意",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665146",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-1542dad5ea5640cb",
+      "title": "高雄大寮凌晨車禍機車起火 小貨車駕駛涉毒駕送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5664337",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-8359f1e8e947"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown"
+      ]
+    },
+    {
+      "id": "article-1ea9f9a7345444d7",
+      "title": "職籃賽中「插花」 竹縣警局在攻城獅的主場贏得掌聲",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5664408",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-4ea733dad404e400",
+      "title": "毒駕又落跑！ 花蓮司機11天內二度棄車 貨車被沒入",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5664455",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-e98038e73eaa"
+      ],
+      "city": "花蓮縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-57b82d24b5155d58",
+      "title": "彰化25歲警才當警察2個月遭毒駕撞重傷昏迷23天 警友會募款",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5664651",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "彰化縣",
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-5baadd69e8edab5e",
+      "title": "毒駕險撞警！警匪追逐近15公里 自撞就擒吸食器具外觀是「這個」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5664501",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-8080c4dd4eb17887",
+      "title": "職業駕駛疲勞危機2-1》危險性不輸酒駕 運安會推評估表「上車前檢測」",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5664853",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "unknown_event_date",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-8935471476aadde1",
       "title": "孝女夜班養家 母心碎：夜騎危險 曾勸她辭職",
       "url": "https://news.ltn.com.tw/news/society/paper/1781222",
@@ -17,6 +211,28 @@
       "issues": [
         "possible_duplicate_or_identity_conflict",
         "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-a9a73221932b95db",
+      "title": "車身劇烈搖晃露餡！北市男見警攔檢發抖 騎贓車涉毒駕遭逮",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5664797",
+      "source": "LTN",
+      "publishedAt": "2026-12-06",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-94cae9887311"
+      ],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
       ]
     },
     {
