@@ -2,6 +2,58 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-1a8602d75ba575b9",
+      "title": "第15波緝毒專案 逮2124人 扣毒2869公斤",
+      "url": "https://news.ltn.com.tw/news/society/paper/1781476",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-4eec274fda9c460f",
+      "title": "自由廣場》違停者沒事 繞道者受罰／哪門子交通正義",
+      "url": "https://talk.ltn.com.tw/article/paper/1781457",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-05b1c52a9afcd5cb",
+      "title": "毒駕防制新法上路滿月 新北沒入199輛汽、機車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665525",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
       "id": "article-106f65081c917a44",
       "title": "運安會推疲勞駕駛評估表 測了再上／44.6萬人領有職業駕照 另一項「疲勞症狀指標」也提供業者參考",
       "url": "https://news.ltn.com.tw/news/life/paper/1781287",
@@ -48,6 +100,80 @@
       ]
     },
     {
+      "id": "article-8d20446882bd2110",
+      "title": "沒熄火先斷片！中和男停車抽菸醉倒騎樓 呼呼大睡1小時被逮",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665514",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-17b6c1c547ea"
+      ],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-9f351f59a06743a8",
+      "title": "6大緝毒系統查獲2124嫌、毒品2869公斤 卓榮泰：展現政府全面掃毒決心",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665624",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "unknown_event_date",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "concrete_driving_not_checked",
+        "event_date_not_checked",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-b6d3e237f9cda772",
+      "title": "花蓮警追失竊機車揪2通緝犯 竟當警面前痛毆同伴",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665804",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "花蓮縣",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-c78b2c4c01b60f81",
       "title": "高雄男毒駕遭攔查 車藏大筆現金引警注意",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5665146",
@@ -64,6 +190,54 @@
         "unknown_event_date",
         "deaths_not_reported",
         "injuries_not_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-d02e41c0d3fb1b53",
+      "title": "萬華車禍爆衝突！機車騎士堅持要告 被查出酒測超標送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665898",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-54317e7e760c"
+      ],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-fcc58b8e19b3d297",
+      "title": "高雄警界議論酒駕懲處 基層盼顧生存權給女巡官改過機會",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665825",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
         "event_date_not_checked",
         "deaths_unknown",
         "injuries_unknown",

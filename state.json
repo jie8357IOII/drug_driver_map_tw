@@ -1,11 +1,90 @@
 {
   "version": 1,
-  "throughDate": "2026-12-07",
+  "throughDate": "2026-12-08",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-08T05:00:01.496Z",
-  "lastChangedAt": "2026-12-08T05:00:01.496Z",
-  "dataHash": "2e6cee076916124a941df8a7ea87b97d115c1d55a07e99c273af31032495c052",
+  "lastCheckedAt": "2026-12-09T01:50:51.125Z",
+  "lastChangedAt": "2026-12-09T01:50:51.125Z",
+  "dataHash": "d05ac18667b6c67264f86f1f6f555468c309a6b26e8cc9cb9e3e1e862b9e80ef",
   "articles": [
+    {
+      "id": "article-1a8602d75ba575b9",
+      "title": "第15波緝毒專案 逮2124人 扣毒2869公斤",
+      "url": "https://news.ltn.com.tw/news/society/paper/1781476",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "cc45d9284faddcda870d11bf839bd6b04b650d620b9a818734568035dba3ba40",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-4eec274fda9c460f",
+      "title": "自由廣場》違停者沒事 繞道者受罰／哪門子交通正義",
+      "url": "https://talk.ltn.com.tw/article/paper/1781457",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "a8adf20eb42e468994da664271d873d70fb5d3ef3057f3aa38284f9af98215cc",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-05b1c52a9afcd5cb",
+      "title": "毒駕防制新法上路滿月 新北沒入199輛汽、機車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665525",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "8bf3bed472459afc2f1dc569954c32e16cdea2ca69ea5007d55ac98ea86e4eeb",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-106f65081c917a44",
       "title": "運安會推疲勞駕駛評估表 測了再上／44.6萬人領有職業駕照 另一項「疲勞症狀指標」也提供業者參考",
@@ -88,6 +167,150 @@
       "origin": "confirmed_source"
     },
     {
+      "id": "article-8d20446882bd2110",
+      "title": "沒熄火先斷片！中和男停車抽菸醉倒騎樓 呼呼大睡1小時被逮",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665514",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-17b6c1c547ea"
+      ],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "ad899e7a3338c9c279bdb66a264f4b300820805d71b7f51e3a9afbe014024e99",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-17b6c1c547ea",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-9f351f59a06743a8",
+      "title": "6大緝毒系統查獲2124嫌、毒品2869公斤 卓榮泰：展現政府全面掃毒決心",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665624",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "unknown_event_date",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "concrete_driving_not_checked",
+        "event_date_not_checked",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "e89c4607fe7299d0bfb5741571e00e6ef6e14ebcde76239391ea4fbc5d985dcf",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        },
+        {
+          "localEventId": "event-2",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-b6d3e237f9cda772",
+      "title": "花蓮警追失竊機車揪2通緝犯 竟當警面前痛毆同伴",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665804",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "花蓮縣",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "25aa9918d29a7f3d50490b600d4b254ae52d9d15f243b48acc5ddde0bb5f05f5",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
       "id": "article-c78b2c4c01b60f81",
       "title": "高雄男毒駕遭攔查 車藏大筆現金引警注意",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5665146",
@@ -120,6 +343,91 @@
             "unknown_event_date",
             "deaths_not_reported",
             "injuries_not_reported",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-d02e41c0d3fb1b53",
+      "title": "萬華車禍爆衝突！機車騎士堅持要告 被查出酒測超標送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665898",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-54317e7e760c"
+      ],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "716fac49d6ee3442f900fa3bbbf01efb07fbc73ba0855c72c37bdabd204da233",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-54317e7e760c",
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-fcc58b8e19b3d297",
+      "title": "高雄警界議論酒駕懲處 基層盼顧生存權給女巡官改過機會",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5665825",
+      "source": "LTN",
+      "publishedAt": "2026-12-07",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "49fa81f5dab3949d10626f6c681501676014bb6404827e1c43e310c72a894791",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
             "event_date_not_checked",
             "deaths_unknown",
             "injuries_unknown"
@@ -25767,6 +26075,84 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-17b6c1c547ea",
+      "match": {
+        "date": "2026-12-07",
+        "city": "新北市",
+        "road": "中和區新生街",
+        "actorKeys": [
+          {
+            "surname": "朱",
+            "age": 48,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5665514",
+          "eventId": "event-1",
+          "bodyHash": "ad899e7a3338c9c279bdb66a264f4b300820805d71b7f51e3a9afbe014024e99",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5665514:event-1:ad899e7a3338c9c279bdb66a264f4b300820805d71b7f51e3a9afbe014024e99:local-events-v3",
+          "checkedAt": "2026-12-09T01:50:51.125Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5665514",
+          "eventId": "event-1",
+          "bodyHash": "ad899e7a3338c9c279bdb66a264f4b300820805d71b7f51e3a9afbe014024e99",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-54317e7e760c",
+      "match": {
+        "date": "2026-12-07",
+        "city": null,
+        "road": "西寧南路",
+        "actorKeys": [
+          {
+            "surname": "林",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5665898",
+          "eventId": "event-1",
+          "bodyHash": "716fac49d6ee3442f900fa3bbbf01efb07fbc73ba0855c72c37bdabd204da233",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5665898:event-1:716fac49d6ee3442f900fa3bbbf01efb07fbc73ba0855c72c37bdabd204da233:local-events-v3",
+          "checkedAt": "2026-12-09T01:50:51.125Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5665898",
+          "eventId": "event-1",
+          "bodyHash": "716fac49d6ee3442f900fa3bbbf01efb07fbc73ba0855c72c37bdabd204da233",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -25774,7 +26160,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-07",
+        "to": "2026-12-08",
         "keywords": [
           "拒測",
           "毒駕",
@@ -25782,14 +26168,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-08T05:00:01.496Z"
+        "checkedAt": "2026-12-09T01:50:51.125Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-07",
+      "publishedTo": "2026-12-08",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-06"
+      "occurredTo": "2026-12-07"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -27433,9 +27819,9 @@
       ]
     }
   },
-  "coverageHash": "ba093ed2dcd9e0b61a7923cef465b10812618a98113249247a9fa4c50d1150cf",
+  "coverageHash": "363cb627ca8b2150a76dd7a414b35a66ebe53ecfe695411417fc0dab0aa68cdc",
   "api": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -27450,8 +27836,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-08T05:00:01.496Z",
-    "fetchedAt": "2026-12-08T05:00:01.496Z",
+    "checkedAt": "2026-12-09T01:50:51.125Z",
+    "fetchedAt": "2026-12-09T01:50:51.125Z",
     "status": "current",
     "rows": [
       {
