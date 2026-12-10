@@ -1,11 +1,169 @@
 {
   "version": 1,
-  "throughDate": "2026-12-08",
+  "throughDate": "2026-12-09",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-09T01:50:51.125Z",
-  "lastChangedAt": "2026-12-09T01:50:51.125Z",
-  "dataHash": "d05ac18667b6c67264f86f1f6f555468c309a6b26e8cc9cb9e3e1e862b9e80ef",
+  "lastCheckedAt": "2026-12-10T06:15:25.803Z",
+  "lastChangedAt": "2026-12-10T06:15:25.803Z",
+  "dataHash": "d281f71c29fd044e1b197e3a3b74cfc15fdf0dc9ba0da5cac00e9597c245537d",
   "articles": [
+    {
+      "id": "article-8a52b10563c3c5d4",
+      "title": "通緝男喊肚子痛想脫身 毒品快篩陽性罪加一等",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667339",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "562ab00afd19c974dee8e3ec99da7f04d22cd86117ec85026d71b87dc00e5df1",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-c85eacca5be29ed3",
+      "title": "50噸曳引車待命施工突倒車 淡水大學情侶3秒遇死劫",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667217",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "22bf7339f7f30c82c5245170f4743584304fa7beb1afbdd28a11277c0789b6f9",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-f0d2c3430d4bcdc8",
+      "title": "貨車司機送貨半路打海洛因 被警逮竟辯為「治背痛」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667595",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-3fbcf5641fe5"
+      ],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "a1b18548f313f9ac71aa58fbb7a7733ff87f05595edce91d9f84eaab901e9480",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-3fbcf5641fe5",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-060c4ebcae00a4b7",
+      "title": "國中老師遭酒駕撞死 女兒心碎：永遠失去爸爸",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666783",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-84a191352f80"
+      ],
+      "city": "雲林縣",
+      "issues": [
+        "deaths_conflict",
+        "unresolved_family_reference:父親",
+        "unresolved_family_reference:丈夫",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "7c3604522cd7f4327913565b9c3933bba0035a2f1932d357db0c5fdd2200f927",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-84a191352f80",
+          "possibleEventIds": [],
+          "issues": [
+            "unresolved_family_reference:父親",
+            "unresolved_family_reference:丈夫",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown",
+            "injuries_unknown",
+            "deaths_conflict"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-1a8602d75ba575b9",
       "title": "第15波緝毒專案 逮2124人 扣毒2869公斤",
@@ -50,6 +208,45 @@
       "origin": "confirmed_source"
     },
     {
+      "id": "article-4ac41ecd84fb10dd",
+      "title": "疑天雨路滑 騎士自摔遭砂石車撞上命危",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667006",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "45dcb4d3322ac494d410d0b5377a86755ce765c3309de836887a59671bab667c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
       "id": "article-4eec274fda9c460f",
       "title": "自由廣場》違停者沒事 繞道者受罰／哪門子交通正義",
       "url": "https://talk.ltn.com.tw/article/paper/1781457",
@@ -64,6 +261,129 @@
       "bodyHash": "a8adf20eb42e468994da664271d873d70fb5d3ef3057f3aa38284f9af98215cc",
       "understandingVersion": "local-events-v3",
       "eventLinks": [],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-57e992665bd6dc2a",
+      "title": "剛連任就出包！汐止興福里長騎公務車酒駕自摔 酒測值高達1.36",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666168",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "test_target_unresolved",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "c496087c65906f7fdac486b722f69cfb77115abf4e674415aae608ab4a79350a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "test_target_unresolved",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-5fea6b55efcd7f40",
+      "title": "高雄男派出所外挑釁員警 返回銀行踹門被壓制",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666511",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "ed92c09f54671fcdc48c8084e0db57872bccf97cbf8822952e1d8d1c98b6377c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-df51b4c4c373d45e",
+      "title": "高雄警深夜攔查酒駕 女騎士驚喊為什麼仍遭送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666140",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "bf1b26e0a2a77d45afb92e524a6f131b903ec315a159597a3d347831fcb1805b",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
       "origin": "confirmed_source"
     },
     {
@@ -26153,6 +26473,129 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-84a191352f80",
+      "match": {
+        "date": "2026-12-05",
+        "city": "雲林縣",
+        "road": "得知父親意外第一時間心碎在網路",
+        "actorKeys": [
+          {
+            "surname": "鄭",
+            "age": 45,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          },
+          {
+            "surname": "劉",
+            "age": 62,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5666783",
+          "eventId": "event-1",
+          "bodyHash": "7c3604522cd7f4327913565b9c3933bba0035a2f1932d357db0c5fdd2200f927",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5666783:event-1:7c3604522cd7f4327913565b9c3933bba0035a2f1932d357db0c5fdd2200f927:local-events-v3",
+          "checkedAt": "2026-12-10T06:15:25.803Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5666783",
+          "eventId": "event-1",
+          "bodyHash": "7c3604522cd7f4327913565b9c3933bba0035a2f1932d357db0c5fdd2200f927",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": [
+            "deaths_conflict"
+          ]
+        }
+      ],
+      "conflicts": [
+        {
+          "field": "deaths",
+          "retained": null,
+          "incoming": 2,
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5666783",
+          "eventId": "event-1",
+          "bodyHash": "7c3604522cd7f4327913565b9c3933bba0035a2f1932d357db0c5fdd2200f927",
+          "version": "local-events-v3",
+          "evidence": [
+            {
+              "sentenceId": "p1s1",
+              "field": "body",
+              "start": 0,
+              "end": 56,
+              "quote": "雲林東勢國中劉姓教師12月5日開車要前往古坑爬山途中，遭45歲鄭姓男子酒駕追撞，撞擊力道猛烈，劉男送醫傷重不治。"
+            },
+            {
+              "sentenceId": "p2s1",
+              "field": "body",
+              "start": 153,
+              "end": 280,
+              "quote": "車禍發生時間12月5日上午7點多，在台78線東西向快速道路16.3K元長段，鄭姓男子駕駛轎車由西往東方向行駛，至事故地點追撞同向62歲劉男駕駛的轎車，因撞擊力道猛烈，2輛轎車嚴重扭曲變形，劉男撞擊方向盤昏迷，送醫急救傷重不治，鄭男酒測值0.67mg/l。"
+            },
+            {
+              "sentenceId": "title",
+              "field": "title",
+              "start": 0,
+              "end": 21,
+              "quote": "國中老師遭酒駕撞死 女兒心碎：永遠失去爸爸"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        "deaths_conflict"
+      ]
+    },
+    {
+      "id": "ltn-3fbcf5641fe5",
+      "match": {
+        "date": "2026-12-07",
+        "city": "臺北市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "王",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5667595",
+          "eventId": "event-1",
+          "bodyHash": "a1b18548f313f9ac71aa58fbb7a7733ff87f05595edce91d9f84eaab901e9480",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5667595:event-1:a1b18548f313f9ac71aa58fbb7a7733ff87f05595edce91d9f84eaab901e9480:local-events-v3",
+          "checkedAt": "2026-12-10T06:15:25.803Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5667595",
+          "eventId": "event-1",
+          "bodyHash": "a1b18548f313f9ac71aa58fbb7a7733ff87f05595edce91d9f84eaab901e9480",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -26160,7 +26603,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-08",
+        "to": "2026-12-09",
         "keywords": [
           "拒測",
           "毒駕",
@@ -26168,12 +26611,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-09T01:50:51.125Z"
+        "checkedAt": "2026-12-10T06:15:25.803Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-08",
+      "publishedTo": "2026-12-09",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-07"
     },
@@ -27819,9 +28262,9 @@
       ]
     }
   },
-  "coverageHash": "363cb627ca8b2150a76dd7a414b35a66ebe53ecfe695411417fc0dab0aa68cdc",
+  "coverageHash": "3f5b737bf81ad9a322b0c707e0b0a3b46db4f58b3d445e806edfa6d9e0137280",
   "api": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -27836,8 +28279,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-09T01:50:51.125Z",
-    "fetchedAt": "2026-12-09T01:50:51.125Z",
+    "checkedAt": "2026-12-10T06:15:25.803Z",
+    "fetchedAt": "2026-12-10T06:15:25.803Z",
     "status": "current",
     "rows": [
       {

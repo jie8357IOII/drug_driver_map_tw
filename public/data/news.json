@@ -2,6 +2,96 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-8a52b10563c3c5d4",
+      "title": "通緝男喊肚子痛想脫身 毒品快篩陽性罪加一等",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667339",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-c85eacca5be29ed3",
+      "title": "50噸曳引車待命施工突倒車 淡水大學情侶3秒遇死劫",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667217",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-f0d2c3430d4bcdc8",
+      "title": "貨車司機送貨半路打海洛因 被警逮竟辯為「治背痛」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667595",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-3fbcf5641fe5"
+      ],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-060c4ebcae00a4b7",
+      "title": "國中老師遭酒駕撞死 女兒心碎：永遠失去爸爸",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666783",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-84a191352f80"
+      ],
+      "city": "雲林縣",
+      "issues": [
+        "deaths_conflict",
+        "unresolved_family_reference:父親",
+        "unresolved_family_reference:丈夫",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
       "id": "article-1a8602d75ba575b9",
       "title": "第15波緝毒專案 逮2124人 扣毒2869公斤",
       "url": "https://news.ltn.com.tw/news/society/paper/1781476",
@@ -26,6 +116,28 @@
       ]
     },
     {
+      "id": "article-4ac41ecd84fb10dd",
+      "title": "疑天雨路滑 騎士自摔遭砂石車撞上命危",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667006",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-4eec274fda9c460f",
       "title": "自由廣場》違停者沒事 繞道者受罰／哪門子交通正義",
       "url": "https://talk.ltn.com.tw/article/paper/1781457",
@@ -37,6 +149,75 @@
       "eventIds": [],
       "city": null,
       "issues": []
+    },
+    {
+      "id": "article-57e992665bd6dc2a",
+      "title": "剛連任就出包！汐止興福里長騎公務車酒駕自摔 酒測值高達1.36",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666168",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "test_target_unresolved",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-5fea6b55efcd7f40",
+      "title": "高雄男派出所外挑釁員警 返回銀行踹門被壓制",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666511",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-df51b4c4c373d45e",
+      "title": "高雄警深夜攔查酒駕 女騎士驚喊為什麼仍遭送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5666140",
+      "source": "LTN",
+      "publishedAt": "2026-12-08",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
     },
     {
       "id": "article-05b1c52a9afcd5cb",
