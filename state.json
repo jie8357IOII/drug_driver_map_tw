@@ -1,11 +1,441 @@
 {
   "version": 1,
-  "throughDate": "2026-12-09",
+  "throughDate": "2026-12-10",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-10T06:15:25.803Z",
-  "lastChangedAt": "2026-12-10T06:15:25.803Z",
-  "dataHash": "d281f71c29fd044e1b197e3a3b74cfc15fdf0dc9ba0da5cac00e9597c245537d",
+  "lastCheckedAt": "2026-12-11T08:04:17.025Z",
+  "lastChangedAt": "2026-12-11T08:04:17.025Z",
+  "dataHash": "93287074865cf13e900ff071db52e2e4ad85e9ef4b19b2d6d837326c617a311b",
   "articles": [
+    {
+      "id": "article-012c440975ae8690",
+      "title": "喝茫六親不認！醉漢酒駕撞凹胞弟愛車 再倒車撞斷民宅外牆",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668762",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "alcohol_measurement_incomplete",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "adaa0d1d78a423bff1a6d6e90bab9a72e9215919b448a0008a3e986abc615627",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "alcohol_measurement_incomplete",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-34eefd6d4a011c7a",
+      "title": "毒駕攜毒自製假車牌上路 歪七扭八數字穿幫被依3罪送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668475",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "3ffb5d39dd9e3dbf3e68e3d221f73c0598875c77a52a8c069aacdbfca720f34c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-6553123cadbf1e09",
+      "title": "5案通緝犯頻換住處 桃園大園警方埋伏逮捕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668526",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "5c2a385a254f94aa039de8d5efd69dfde553c0fafa7602b82419faea00580b97",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-6a4d62f1a514df2c",
+      "title": "酒駕被通緝改騎單車躲查緝 「雞婆」警眼尖逮人歸案",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668595",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-b9bbb85fcde1"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "5a5f05117591c1c5475943f7a1a11e75d61332f25587772fee7e8c1cd6507e79",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-b9bbb85fcde1",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-7898b3f05d4e356f",
+      "title": "法操》【刑法小教室】累犯出獄又4度醉騎，法官重判3年刑，什麼是累犯？",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5665269",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "彰化縣",
+      "issues": [
+        "unattributed_outcome:injured",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "follow_up_requires_existing_event_link",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "0992d5ef7a2ab869883744e5a1c39322d68a95e1b058482f81da01a66d3e9f0b",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_lower_bound",
+            "follow_up_requires_existing_event_link",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-afe807922153ee9c",
+      "title": "心虛拒檢狂飆仍難逃警網 騎士藏安毒、唾液快篩驗出3種毒品",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668950",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-de228761f78c"
+      ],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "8eba23a3b041abe7d9ed61f31f2609dca5137e85cd2b275ca30bc0fd34a0877a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-de228761f78c",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-c832d3af2faae1b9",
+      "title": "賣房3000萬沒法過戶！酒駕男繼承持分被查封 房仲掏61萬繳清罰款",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668960",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "e98d29da588a42c3a53477683a4c493978e773023990a89c1bdc1328d4cfa9e5",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-ca4bb730c4003232",
+      "title": "梁軒安高喊「林北單身了」公開徵新歡 蕭淑慎冷回一句耐人尋味",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5668986",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "79e5dccd2b9cce80f9e092b9d8db5311ea7066727e2c2b732bd3fca1c2c75404",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-cefa2317e4d46cb3",
+      "title": "反諷滿點！梁軒安配《勇氣》高喊「林北單身了」 爆粗口嗆蕭淑慎：給妳機會十年了",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5668945",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [],
+      "bodyHash": "bbe30140e984e3d6b2b219a40f87813ab1476268db3c744d00b0bea6a8999829",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-e0cd855e9cf3ae4e",
+      "title": "桃園男酒駕昏睡路中央 尖峰時段車流大回堵",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668958",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-aa75d749a653"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "cb221e82439ee1f1e4c0a6f0c1aacff36d5272e26b05a22003bc5876cf92072c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-aa75d749a653",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-45f49f5eded7a3ef",
+      "title": "女開神A闖紅燈對決廂型車 清水警方出手了",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667738",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-893c0d1d68ba"
+      ],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "deaths_unknown"
+      ],
+      "bodyHash": "f498ed21618b53176406a4d4b34ab29aaabf09f10349d0abb0061be4f5300941",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-893c0d1d68ba",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-8a52b10563c3c5d4",
       "title": "通緝男喊肚子痛想脫身 毒品快篩陽性罪加一等",
@@ -80,6 +510,23 @@
           ]
         }
       ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-d4ce1fcda42d9083",
+      "title": "拒父兄金援！劉致妤選議員燒光300萬落敗 劉尚謙揭「致命敗因」",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5668130",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "b874f8b264f70b20fffdf3d116bf9bec8ce09bd8e41260023c6f2e4ea3fea341",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
       "origin": "confirmed_source"
     },
     {
@@ -26596,6 +27043,172 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-893c0d1d68ba",
+      "match": {
+        "date": "2026-12-09",
+        "city": "臺中市",
+        "road": "梧棲區四維路",
+        "actorKeys": [
+          {
+            "surname": "謝",
+            "age": null,
+            "gender": "female",
+            "vehicleTypes": [
+              "car"
+            ]
+          },
+          {
+            "surname": "蘇",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5667738",
+          "eventId": "event-1",
+          "bodyHash": "f498ed21618b53176406a4d4b34ab29aaabf09f10349d0abb0061be4f5300941",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5667738:event-1:f498ed21618b53176406a4d4b34ab29aaabf09f10349d0abb0061be4f5300941:local-events-v3",
+          "checkedAt": "2026-12-11T08:04:17.025Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5667738",
+          "eventId": "event-1",
+          "bodyHash": "f498ed21618b53176406a4d4b34ab29aaabf09f10349d0abb0061be4f5300941",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-b9bbb85fcde1",
+      "match": {
+        "date": "2026-12-09",
+        "city": "高雄市",
+        "road": "楠梓區加昌路與外環西路口",
+        "actorKeys": [
+          {
+            "surname": "蕭",
+            "age": 36,
+            "gender": "male",
+            "vehicleTypes": [
+              "bicycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5668595",
+          "eventId": "event-1",
+          "bodyHash": "5a5f05117591c1c5475943f7a1a11e75d61332f25587772fee7e8c1cd6507e79",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5668595:event-1:5a5f05117591c1c5475943f7a1a11e75d61332f25587772fee7e8c1cd6507e79:local-events-v3",
+          "checkedAt": "2026-12-11T08:04:17.025Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5668595",
+          "eventId": "event-1",
+          "bodyHash": "5a5f05117591c1c5475943f7a1a11e75d61332f25587772fee7e8c1cd6507e79",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-de228761f78c",
+      "match": {
+        "date": "2026-12-10",
+        "city": "新北市",
+        "road": "三重區自強路二段",
+        "actorKeys": [
+          {
+            "surname": "劉",
+            "age": 35,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5668950",
+          "eventId": "event-1",
+          "bodyHash": "8eba23a3b041abe7d9ed61f31f2609dca5137e85cd2b275ca30bc0fd34a0877a",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5668950:event-1:8eba23a3b041abe7d9ed61f31f2609dca5137e85cd2b275ca30bc0fd34a0877a:local-events-v3",
+          "checkedAt": "2026-12-11T08:04:17.025Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5668950",
+          "eventId": "event-1",
+          "bodyHash": "8eba23a3b041abe7d9ed61f31f2609dca5137e85cd2b275ca30bc0fd34a0877a",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-aa75d749a653",
+      "match": {
+        "date": "2026-12-10",
+        "city": "桃園市",
+        "road": "桃園區國際路",
+        "actorKeys": [
+          {
+            "surname": "陳",
+            "age": 32,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5668958",
+          "eventId": "event-1",
+          "bodyHash": "cb221e82439ee1f1e4c0a6f0c1aacff36d5272e26b05a22003bc5876cf92072c",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5668958:event-1:cb221e82439ee1f1e4c0a6f0c1aacff36d5272e26b05a22003bc5876cf92072c:local-events-v3",
+          "checkedAt": "2026-12-11T08:04:17.025Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5668958",
+          "eventId": "event-1",
+          "bodyHash": "cb221e82439ee1f1e4c0a6f0c1aacff36d5272e26b05a22003bc5876cf92072c",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -26603,7 +27216,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-09",
+        "to": "2026-12-10",
         "keywords": [
           "拒測",
           "毒駕",
@@ -26611,14 +27224,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-10T06:15:25.803Z"
+        "checkedAt": "2026-12-11T08:04:17.025Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-09",
+      "publishedTo": "2026-12-10",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-07"
+      "occurredTo": "2026-12-10"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -28262,9 +28875,9 @@
       ]
     }
   },
-  "coverageHash": "3f5b737bf81ad9a322b0c707e0b0a3b46db4f58b3d445e806edfa6d9e0137280",
+  "coverageHash": "5530b0af2dda6b5698aa3089434817a9fc2229d764755a67c47a857b07c57c93",
   "api": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -28279,8 +28892,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-10T06:15:25.803Z",
-    "fetchedAt": "2026-12-10T06:15:25.803Z",
+    "checkedAt": "2026-12-11T08:04:17.025Z",
+    "fetchedAt": "2026-12-11T08:04:17.025Z",
     "status": "current",
     "rows": [
       {

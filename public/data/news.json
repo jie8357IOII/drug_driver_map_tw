@@ -2,6 +2,241 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-012c440975ae8690",
+      "title": "喝茫六親不認！醉漢酒駕撞凹胞弟愛車 再倒車撞斷民宅外牆",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668762",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "alcohol_measurement_incomplete",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-34eefd6d4a011c7a",
+      "title": "毒駕攜毒自製假車牌上路 歪七扭八數字穿幫被依3罪送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668475",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-6553123cadbf1e09",
+      "title": "5案通緝犯頻換住處 桃園大園警方埋伏逮捕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668526",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-6a4d62f1a514df2c",
+      "title": "酒駕被通緝改騎單車躲查緝 「雞婆」警眼尖逮人歸案",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668595",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-b9bbb85fcde1"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-7898b3f05d4e356f",
+      "title": "法操》【刑法小教室】累犯出獄又4度醉騎，法官重判3年刑，什麼是累犯？",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5665269",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "彰化縣",
+      "issues": [
+        "unattributed_outcome:injured",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "follow_up_requires_existing_event_link",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-afe807922153ee9c",
+      "title": "心虛拒檢狂飆仍難逃警網 騎士藏安毒、唾液快篩驗出3種毒品",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668950",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-de228761f78c"
+      ],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-c832d3af2faae1b9",
+      "title": "賣房3000萬沒法過戶！酒駕男繼承持分被查封 房仲掏61萬繳清罰款",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668960",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-ca4bb730c4003232",
+      "title": "梁軒安高喊「林北單身了」公開徵新歡 蕭淑慎冷回一句耐人尋味",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5668986",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-cefa2317e4d46cb3",
+      "title": "反諷滿點！梁軒安配《勇氣》高喊「林北單身了」 爆粗口嗆蕭淑慎：給妳機會十年了",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5668945",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": []
+    },
+    {
+      "id": "article-e0cd855e9cf3ae4e",
+      "title": "桃園男酒駕昏睡路中央 尖峰時段車流大回堵",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5668958",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-aa75d749a653"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-45f49f5eded7a3ef",
+      "title": "女開神A闖紅燈對決廂型車 清水警方出手了",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5667738",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-893c0d1d68ba"
+      ],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "deaths_unknown"
+      ]
+    },
+    {
       "id": "article-8a52b10563c3c5d4",
       "title": "通緝男喊肚子痛想脫身 毒品快篩陽性罪加一等",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5667339",
@@ -43,6 +278,19 @@
         "injuries_unknown",
         "no_verified_event_link"
       ]
+    },
+    {
+      "id": "article-d4ce1fcda42d9083",
+      "title": "拒父兄金援！劉致妤選議員燒光300萬落敗 劉尚謙揭「致命敗因」",
+      "url": "https://ent.ltn.com.tw/news/breakingnews/5668130",
+      "source": "LTN",
+      "publishedAt": "2026-12-09",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": []
     },
     {
       "id": "article-f0d2c3430d4bcdc8",
