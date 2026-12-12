@@ -2,6 +2,106 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-29c3b3eb7530a6d4",
+      "title": "家人喝酒成癮該怎麼勸 酒癮防治指引納入家庭支持",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5669957",
+      "source": "LTN",
+      "publishedAt": "2026-12-11",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": []
+    },
+    {
+      "id": "article-6eb7ce971d72f7ff",
+      "title": "高雄男酒駕逆向狂飆 停車後竟與乘客換位警識破",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5669639",
+      "source": "LTN",
+      "publishedAt": "2026-12-11",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-f8bca07b5feb"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-8e412fd61b1cd714",
+      "title": "高雄男騎微電車拒毒測 被罰2萬4還扣車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5669615",
+      "source": "LTN",
+      "publishedAt": "2026-12-11",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "drug_denial_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-a71250af1b4eb581",
+      "title": "無照騎車恍惚上路遭逮 騎士毒品快篩陽性、身藏蝴蝶刀",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5669977",
+      "source": "LTN",
+      "publishedAt": "2026-12-11",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-a9afabdc523a9045",
+      "title": "車色不符露餡！警眼尖識破AB牌揪出毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5669636",
+      "source": "LTN",
+      "publishedAt": "2026-12-11",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-6ac66c8ca0c8"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
       "id": "article-012c440975ae8690",
       "title": "喝茫六親不認！醉漢酒駕撞凹胞弟愛車 再倒車撞斷民宅外牆",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5668762",
@@ -20,6 +120,28 @@
         "driver_identity_not_checked",
         "impairment_driver_link_not_checked",
         "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-279810f6e5587c91",
+      "title": "深夜巨響嚇壞住戶！基隆男開車恍神 撞翻路邊整排6輛機車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5669187",
+      "source": "LTN",
+      "publishedAt": "2026-12-10",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-1a5ab0ce18d8"
+      ],
+      "city": "基隆市",
+      "issues": [
+        "deaths_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown"
       ]
     },
     {
