@@ -1,11 +1,92 @@
 {
   "version": 1,
-  "throughDate": "2026-12-11",
+  "throughDate": "2026-12-12",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-12T08:12:48.380Z",
-  "lastChangedAt": "2026-12-12T08:12:48.380Z",
-  "dataHash": "f0a1a76d840d31af0dcb92914a3491e244fe8db09fc3e202c168af03d5f93fdf",
+  "lastCheckedAt": "2026-12-13T06:25:02.947Z",
+  "lastChangedAt": "2026-12-13T06:25:02.947Z",
+  "dataHash": "62babf8e1bd19394a12e1d949fed4c9c255bd57d8a25f9efd61d1956bf9769e7",
   "articles": [
+    {
+      "id": "article-5d52124ff579ae4b",
+      "title": "「不報身分」主動要求帶返派出所查證 警識破車內藏毒與被通緝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670757",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "3379f070ef0d7640ee30d06216eb50cdd1aead6bf1659af90bd62239017653ad",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-e5baea506cce826e",
+      "title": "戒酒癮 女性求助占比增至3成",
+      "url": "https://news.ltn.com.tw/news/life/paper/1781913",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "7f28b362bdf48f176868432fe01072f54c24e4a921bc60abfc0e3360e5ba966a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-29c3b3eb7530a6d4",
       "title": "家人喝酒成癮該怎麼勸 酒癮防治指引納入家庭支持",
@@ -74,6 +155,55 @@
           "issues": [
             "deaths_not_reported",
             "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-89f494cd994007fc",
+      "title": "搶命29天未醒！彰化孝警上班遭毒駕追撞重傷 前署長陳家欽送暖",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670381",
+      "source": "LTN",
+      "publishedAt": "2026-12-11",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unresolved_family_reference:母親",
+        "unresolved_family_reference:父親",
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "067f07b4939ad27f47277c22b155dcb97088d4ddf98065174f679933890bd5c0",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unresolved_family_reference:母親",
+            "unresolved_family_reference:父親",
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
             "deaths_unknown",
             "injuries_unknown"
           ]
@@ -27559,7 +27689,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-11",
+        "to": "2026-12-12",
         "keywords": [
           "拒測",
           "毒駕",
@@ -27567,12 +27697,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-12T08:12:48.380Z"
+        "checkedAt": "2026-12-13T06:25:02.947Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-11",
+      "publishedTo": "2026-12-12",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-10"
     },
@@ -29218,9 +29348,9 @@
       ]
     }
   },
-  "coverageHash": "7c95df5478d0778dd9247aa20704dd72e3f1f33798b7e5cc2ba63aa2c08d4a76",
+  "coverageHash": "a5bbadebf3ee068d7a54ea1c97dcc88c34a039fac33e52dee9875f4e69516527",
   "api": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -29235,8 +29365,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-12T08:12:48.380Z",
-    "fetchedAt": "2026-12-12T08:12:48.380Z",
+    "checkedAt": "2026-12-13T06:25:02.947Z",
+    "fetchedAt": "2026-12-13T06:25:02.947Z",
     "status": "current",
     "rows": [
       {

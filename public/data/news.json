@@ -2,6 +2,45 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-5d52124ff579ae4b",
+      "title": "「不報身分」主動要求帶返派出所查證 警識破車內藏毒與被通緝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670757",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-e5baea506cce826e",
+      "title": "戒酒癮 女性求助占比增至3成",
+      "url": "https://news.ltn.com.tw/news/life/paper/1781913",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
       "id": "article-29c3b3eb7530a6d4",
       "title": "家人喝酒成癮該怎麼勸 酒癮防治指引納入家庭支持",
       "url": "https://health.ltn.com.tw/article/breakingnews/5669957",
@@ -36,6 +75,33 @@
         "injuries_not_reported",
         "deaths_unknown",
         "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-89f494cd994007fc",
+      "title": "搶命29天未醒！彰化孝警上班遭毒駕追撞重傷 前署長陳家欽送暖",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670381",
+      "source": "LTN",
+      "publishedAt": "2026-12-11",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unresolved_family_reference:母親",
+        "unresolved_family_reference:父親",
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
       ]
     },
     {
