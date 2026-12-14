@@ -1,11 +1,221 @@
 {
   "version": 1,
-  "throughDate": "2026-12-12",
+  "throughDate": "2026-12-13",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-13T06:25:02.947Z",
-  "lastChangedAt": "2026-12-13T06:25:02.947Z",
-  "dataHash": "62babf8e1bd19394a12e1d949fed4c9c255bd57d8a25f9efd61d1956bf9769e7",
+  "lastCheckedAt": "2026-12-14T06:25:16.323Z",
+  "lastChangedAt": "2026-12-14T06:25:16.323Z",
+  "dataHash": "4435c4f1768d849224a369e6eae0852c6b0d43063a9e948316ca1a70c5dc4c5e",
   "articles": [
+    {
+      "id": "article-8a93b56f59df8320",
+      "title": "自稱線民求情沒用！毒駕男滿車K味 唾液快篩驗出安毒",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5671444",
+      "source": "LTN",
+      "publishedAt": "2026-12-13",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-b34783bffe40"
+      ],
+      "city": "花蓮縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "2fa7f9b04ae4bb24057c2f062289f32bff87f9ac053c577d3ea79be5192d8046",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-b34783bffe40",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-8ecfb85d8076d3b5",
+      "title": "自由廣場》年度代表字「洋」勝「毒」 背後的政治角力與期待",
+      "url": "https://talk.ltn.com.tw/article/paper/1782025",
+      "source": "LTN",
+      "publishedAt": "2026-12-13",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "19c143b87903b3576acd3c339b709a83f8dcabae6f0693ffdd8ca044b433f2a8",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-d3cc5447102221b3",
+      "title": "12/13各報重點新聞一覽",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5671234",
+      "source": "LTN",
+      "publishedAt": "2026-12-13",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "花蓮縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "085e3d11d72f2a92c3316bc55a430dfc8dc3d9410790a94691963dd2d818c95f",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-1b12af607df2eff4",
+      "title": "刑事局攜手國際獅子會西門町辦反毒反詐熱舞嘉年華 吸引青少年參與",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5670970",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "394536ba83665752bde3963a7d9acb9be97e8283351e11b177480dcdfd496b4a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-2bc6cab98411b35f",
+      "title": "金門「毒駕新制」沒入首例！男子深夜駕車神情怪異 警快篩陽性反應",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5671091",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-1f70da127ad4"
+      ],
+      "city": "金門縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "ca1a5e860fcc5f43c23bd4bc95c6faea08696affffe3dee94c5053361bb4a12b",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-1f70da127ad4",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-52deb7e83808edfa",
+      "title": "高雄男子酒駕失控撞路邊3車遭送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5671079",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-4e5af8a4f6da"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "deaths_unknown"
+      ],
+      "bodyHash": "a17c92c1a37cd5e8a147bf5d10312b93e822faf70c7e3e1690fe26495f00905f",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-4e5af8a4f6da",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-5d52124ff579ae4b",
       "title": "「不報身分」主動要求帶返派出所查證 警識破車內藏毒與被通緝",
@@ -42,6 +252,46 @@
             "driver_identity_unresolved",
             "driver_identity_not_checked",
             "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-7d0490a8df7ad13e",
+      "title": "又是毒駕！新北無照男狂逃拒警攔查 吞35張罰單扣車送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5671198",
+      "source": "LTN",
+      "publishedAt": "2026-12-12",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-3a117ab01ad1"
+      ],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "f139683abc98bfbed1d62f2cb90db8f8baac59308d2c02eb08b42f08e7a33554",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-3a117ab01ad1",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "test_target_unresolved",
             "deaths_unknown",
             "injuries_unknown"
           ]
@@ -27682,6 +27932,162 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-4e5af8a4f6da",
+      "match": {
+        "date": "2026-12-12",
+        "city": "高雄市",
+        "road": "仁武區華興街",
+        "actorKeys": [
+          {
+            "surname": "劉",
+            "age": 34,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671079",
+          "eventId": "event-1",
+          "bodyHash": "a17c92c1a37cd5e8a147bf5d10312b93e822faf70c7e3e1690fe26495f00905f",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5671079:event-1:a17c92c1a37cd5e8a147bf5d10312b93e822faf70c7e3e1690fe26495f00905f:local-events-v3",
+          "checkedAt": "2026-12-14T06:25:16.323Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671079",
+          "eventId": "event-1",
+          "bodyHash": "a17c92c1a37cd5e8a147bf5d10312b93e822faf70c7e3e1690fe26495f00905f",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-1f70da127ad4",
+      "match": {
+        "date": "2026-12-12",
+        "city": "金門縣",
+        "road": "金湖鎮太湖路2段",
+        "actorKeys": [
+          {
+            "surname": "黃",
+            "age": 33,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671091",
+          "eventId": "event-1",
+          "bodyHash": "ca1a5e860fcc5f43c23bd4bc95c6faea08696affffe3dee94c5053361bb4a12b",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5671091:event-1:ca1a5e860fcc5f43c23bd4bc95c6faea08696affffe3dee94c5053361bb4a12b:local-events-v3",
+          "checkedAt": "2026-12-14T06:25:16.323Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671091",
+          "eventId": "event-1",
+          "bodyHash": "ca1a5e860fcc5f43c23bd4bc95c6faea08696affffe3dee94c5053361bb4a12b",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-3a117ab01ad1",
+      "match": {
+        "date": "2026-12-12",
+        "city": "新北市",
+        "road": "延和路",
+        "actorKeys": [
+          {
+            "surname": "陳",
+            "age": 38,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671198",
+          "eventId": "event-1",
+          "bodyHash": "f139683abc98bfbed1d62f2cb90db8f8baac59308d2c02eb08b42f08e7a33554",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5671198:event-1:f139683abc98bfbed1d62f2cb90db8f8baac59308d2c02eb08b42f08e7a33554:local-events-v3",
+          "checkedAt": "2026-12-14T06:25:16.323Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671198",
+          "eventId": "event-1",
+          "bodyHash": "f139683abc98bfbed1d62f2cb90db8f8baac59308d2c02eb08b42f08e7a33554",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-b34783bffe40",
+      "match": {
+        "date": "2026-12-07",
+        "city": "花蓮縣",
+        "road": "吉安鄉自強路與中原路",
+        "actorKeys": [
+          {
+            "surname": "黃",
+            "age": 34,
+            "gender": "male",
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671444",
+          "eventId": "event-1",
+          "bodyHash": "2fa7f9b04ae4bb24057c2f062289f32bff87f9ac053c577d3ea79be5192d8046",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5671444:event-1:2fa7f9b04ae4bb24057c2f062289f32bff87f9ac053c577d3ea79be5192d8046:local-events-v3",
+          "checkedAt": "2026-12-14T06:25:16.323Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5671444",
+          "eventId": "event-1",
+          "bodyHash": "2fa7f9b04ae4bb24057c2f062289f32bff87f9ac053c577d3ea79be5192d8046",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -27689,7 +28095,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-12",
+        "to": "2026-12-13",
         "keywords": [
           "拒測",
           "毒駕",
@@ -27697,14 +28103,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-13T06:25:02.947Z"
+        "checkedAt": "2026-12-14T06:25:16.323Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-12",
+      "publishedTo": "2026-12-13",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-10"
+      "occurredTo": "2026-12-12"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -29348,9 +29754,9 @@
       ]
     }
   },
-  "coverageHash": "a5bbadebf3ee068d7a54ea1c97dcc88c34a039fac33e52dee9875f4e69516527",
+  "coverageHash": "f46fa515c0279386309a554476e1630960554cace1bd262f4febe34b3d711e0e",
   "api": {
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -29365,8 +29771,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-13T06:25:02.947Z",
-    "fetchedAt": "2026-12-13T06:25:02.947Z",
+    "checkedAt": "2026-12-14T06:25:16.323Z",
+    "fetchedAt": "2026-12-14T06:25:16.323Z",
     "status": "current",
     "rows": [
       {
