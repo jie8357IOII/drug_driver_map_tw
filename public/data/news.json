@@ -48,6 +48,28 @@
       ]
     },
     {
+      "id": "article-8275914f7458c11e",
+      "title": "喪屍上身？高雄男毒駕一路惹事 逼車衝撞、捶引擎蓋被逮下場慘",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672749",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-1fe6da6f60bf"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
       "id": "article-93758dd3515a2f1d",
       "title": "神救援！海巡上尉休假買鹹酥雞 路見警匪追逐勇擒嫌犯",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5672001",
