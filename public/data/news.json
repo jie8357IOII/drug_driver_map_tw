@@ -2,6 +2,120 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-5d4233c9082cff05",
+      "title": "毒駕男深夜拒檢竄田間小路 撞進水溝狼狽落網",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672048",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-1996926907d7"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-801e6db69fdf7382",
+      "title": "駕車遇路檢雙眼發紅稱熬夜 警快篩揪出他毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672188",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "drug_denial_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-93758dd3515a2f1d",
+      "title": "神救援！海巡上尉休假買鹹酥雞 路見警匪追逐勇擒嫌犯",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672001",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-a8d94dec7950"
+      ],
+      "city": "彰化縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-ca029eea11967106",
+      "title": "手拿紙箱騎腳踏車又搖晃 警一查竟是酒駕最高罰1萬2",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672140",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-e3a10ccac6af6106",
+      "title": "毒駕釀姊妹1死1傷求交保「要工作賠償」 法官打臉裁定延押2月",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5671941",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unresolved_family_reference:母親",
+        "follow_up_requires_existing_event_link",
+        "event_date_not_checked",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-8a93b56f59df8320",
       "title": "自稱線民求情沒用！毒駕男滿車K味 唾液快篩驗出安毒",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5671444",

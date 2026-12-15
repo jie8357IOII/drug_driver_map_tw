@@ -1,11 +1,212 @@
 {
   "version": 1,
-  "throughDate": "2026-12-13",
+  "throughDate": "2026-12-14",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-14T06:25:16.323Z",
-  "lastChangedAt": "2026-12-14T06:25:16.323Z",
-  "dataHash": "4435c4f1768d849224a369e6eae0852c6b0d43063a9e948316ca1a70c5dc4c5e",
+  "lastCheckedAt": "2026-12-15T12:39:49.901Z",
+  "lastChangedAt": "2026-12-15T12:39:49.901Z",
+  "dataHash": "863d2020df19ca9b3af39a8caea294df4024c1c94c61a53606b491349726eaae",
   "articles": [
+    {
+      "id": "article-5d4233c9082cff05",
+      "title": "毒駕男深夜拒檢竄田間小路 撞進水溝狼狽落網",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672048",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-1996926907d7"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "4b2083f196399c8a2d4a83daa3fb698f7fd191449d7ed48a79588dd29d3df224",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-1996926907d7",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-801e6db69fdf7382",
+      "title": "駕車遇路檢雙眼發紅稱熬夜 警快篩揪出他毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672188",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "drug_denial_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "173c82d768ec6ba61e91a823ce46a1bf9637818248bf3ec6ae8284d76ebb4293",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "drug_denial_reported",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-93758dd3515a2f1d",
+      "title": "神救援！海巡上尉休假買鹹酥雞 路見警匪追逐勇擒嫌犯",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672001",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-a8d94dec7950"
+      ],
+      "city": "彰化縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "72845e5bd35c17d8710cccd53b23a6e5d3f9a6ef9801ed990c2f31305dccbc2c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-a8d94dec7950",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-ca029eea11967106",
+      "title": "手拿紙箱騎腳踏車又搖晃 警一查竟是酒駕最高罰1萬2",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672140",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "e998cc185a4e8117521cafb6747f89eecd503e2ef92b0b1be25bb4c6bee26042",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-e3a10ccac6af6106",
+      "title": "毒駕釀姊妹1死1傷求交保「要工作賠償」 法官打臉裁定延押2月",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5671941",
+      "source": "LTN",
+      "publishedAt": "2026-12-14",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unresolved_family_reference:母親",
+        "follow_up_requires_existing_event_link",
+        "event_date_not_checked",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "7d43eea8bd7cbf9f75f991f5b5aa37386af4ae185eaf71f3976952eee47beaa1",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unresolved_family_reference:母親",
+            "follow_up_requires_existing_event_link",
+            "event_date_not_checked"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-8a93b56f59df8320",
       "title": "自稱線民求情沒用！毒駕男滿車K味 唾液快篩驗出安毒",
@@ -28088,6 +28289,86 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-a8d94dec7950",
+      "match": {
+        "date": "2026-12-12",
+        "city": "彰化縣",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "黃",
+            "age": 44,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672001",
+          "eventId": "event-1",
+          "bodyHash": "72845e5bd35c17d8710cccd53b23a6e5d3f9a6ef9801ed990c2f31305dccbc2c",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5672001:event-1:72845e5bd35c17d8710cccd53b23a6e5d3f9a6ef9801ed990c2f31305dccbc2c:local-events-v3",
+          "checkedAt": "2026-12-15T12:39:49.901Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672001",
+          "eventId": "event-1",
+          "bodyHash": "72845e5bd35c17d8710cccd53b23a6e5d3f9a6ef9801ed990c2f31305dccbc2c",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-1996926907d7",
+      "match": {
+        "date": "2026-12-13",
+        "city": "桃園市",
+        "road": "觀音區中山路",
+        "actorKeys": [
+          {
+            "surname": "羅",
+            "age": 59,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672048",
+          "eventId": "event-1",
+          "bodyHash": "4b2083f196399c8a2d4a83daa3fb698f7fd191449d7ed48a79588dd29d3df224",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5672048:event-1:4b2083f196399c8a2d4a83daa3fb698f7fd191449d7ed48a79588dd29d3df224:local-events-v3",
+          "checkedAt": "2026-12-15T12:39:49.901Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5672048",
+          "eventId": "event-1",
+          "bodyHash": "4b2083f196399c8a2d4a83daa3fb698f7fd191449d7ed48a79588dd29d3df224",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -28095,7 +28376,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-13",
+        "to": "2026-12-14",
         "keywords": [
           "拒測",
           "毒駕",
@@ -28103,14 +28384,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-14T06:25:16.323Z"
+        "checkedAt": "2026-12-15T12:39:49.901Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-13",
+      "publishedTo": "2026-12-14",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-12"
+      "occurredTo": "2026-12-13"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -29754,9 +30035,9 @@
       ]
     }
   },
-  "coverageHash": "f46fa515c0279386309a554476e1630960554cace1bd262f4febe34b3d711e0e",
+  "coverageHash": "2302c90494c9c3725c9607e354292d841ef2f556a035651d3dede19d0c00da28",
   "api": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -29771,8 +30052,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-14T06:25:16.323Z",
-    "fetchedAt": "2026-12-14T06:25:16.323Z",
+    "checkedAt": "2026-12-15T12:39:49.901Z",
+    "fetchedAt": "2026-12-15T12:39:49.901Z",
     "status": "current",
     "rows": [
       {

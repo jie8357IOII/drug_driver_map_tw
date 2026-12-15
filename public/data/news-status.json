@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastCheckedAt": "2026-12-14T06:25:16.323Z",
-  "lastChangedAt": "2026-12-14T06:25:16.323Z",
+  "lastCheckedAt": "2026-12-15T12:39:49.901Z",
+  "lastChangedAt": "2026-12-15T12:39:49.901Z",
   "lastPublishedAt": null,
   "sourceCoverage": [
     "LTN"
   ],
   "status": "success",
-  "pendingCount": 417,
+  "pendingCount": 422,
   "coverage": {
     "searches": [
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-13",
+        "to": "2026-12-14",
         "keywords": [
           "拒測",
           "毒駕",
@@ -21,14 +21,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-14T06:25:16.323Z"
+        "checkedAt": "2026-12-15T12:39:49.901Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-13",
+      "publishedTo": "2026-12-14",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-12"
+      "occurredTo": "2026-12-13"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -1682,8 +1682,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-14T06:25:16.323Z",
-    "fetchedAt": "2026-12-14T06:25:16.323Z",
+    "checkedAt": "2026-12-15T12:39:49.901Z",
+    "fetchedAt": "2026-12-15T12:39:49.901Z",
     "status": "current",
     "rows": [
       {
