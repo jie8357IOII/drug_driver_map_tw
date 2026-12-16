@@ -2,6 +2,187 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-055cc78b40e7a79f",
+      "title": "高雄毒品通緝犯還學不乖 毒駕落網再搜出喪屍煙彈",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5673095",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-079098418b929b24",
+      "title": "高雄大寮連2天奪命車禍 1駕駛毒品快篩陽性",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5673350",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "ambiguous_person:張男",
+        "deaths_lower_bound",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "test_target_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-19f486e7ad81712a",
+      "title": "緩起訴不等於免罰！7旬婦酒駕欠6.75萬 房產被查封",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672881",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-41edc44a05dbd459",
+      "title": "高雄騎士當街持刀斧砍人曾涉拉傷護理師 警建請檢方羈押",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5673379",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "ambiguous_person:張男",
+        "ambiguous_person:張嫌",
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "follow_up_requires_existing_event_link",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-61c4fed2ff830a6f",
+      "title": "無照又毒駕還逆向逃 高雄騎士最高恐罰16.5萬",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5672950",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-0ee849963640"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-6635b7ed3916dccc",
+      "title": "自由開講》停止亞裔仇恨的核心，是「停止敗者自卑」",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5672125",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "基隆市",
+      "issues": []
+    },
+    {
+      "id": "article-7a36e6de55fec3ec",
+      "title": "28歲男開註銷車牌轎車趴趴走 拉Ｋ涉毒駕這下慘了",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5673390",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-c0715c90afcc"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-c94a9713dbfa5685",
+      "title": "滾好幾圈、安全帽掉落 屏科大校內傳外籍、台籍生車禍",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5673386",
+      "source": "LTN",
+      "publishedAt": "2026-12-15",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-7d4e72c8c7e4"
+      ],
+      "city": "屏東縣",
+      "issues": [
+        "deaths_not_reported",
+        "test_target_unresolved",
+        "deaths_unknown"
+      ]
+    },
+    {
       "id": "article-5d4233c9082cff05",
       "title": "毒駕男深夜拒檢竄田間小路 撞進水溝狼狽落網",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5672048",
