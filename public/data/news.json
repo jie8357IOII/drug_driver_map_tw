@@ -2,6 +2,231 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-872e03ee0b3948aa",
+      "title": "陸軍參謀官冒名擅改5公文代價大！法院判罰20萬+記過調地",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675116",
+      "source": "LTN",
+      "publishedAt": "2026-12-17",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-0247f7186e1aedb3",
+      "title": "印尼男騎微型電動車說「只喝一點點」 酒測完突倒地結果曝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674087",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-1eb72e37123389e4",
+      "title": "毒品通緝犯在寧夏夜市逆向毒駕 拔腿就跑卻跑輸女警當場被逮",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674158",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-b4950617c097"
+      ],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-33d308eb007a31f8",
+      "title": "​吸毒騎車衝觀音農地偷挖地瓜 桃園男遭農民抓包 唾液快篩陽性送法辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674328",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "桃園市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-711182a93510ac36",
+      "title": "行人地獄再現！北市駕駛右轉撞傷日籍女竟肇逃 警1小時火速逮人",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674143",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-92929cfb5a9df40a",
+      "title": "花蓮員警酒駕肇事 依涉公共危險罪送辦並擬記過免職",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674787",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "花蓮縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-b49df8f3cb8e5fd8",
+      "title": "休假喝整夜到下午還有0.88 花蓮警酒駕撞車記2大過法辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674869",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "花蓮縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-da0261facde7494d",
+      "title": "邊騎車邊抽菸露餡 高雄男毒測陽性還妨害公務",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674018",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-df4de9330a5148f5",
+      "title": "高雄當街刀斧砍人被依殺人未遂送辦 桃園男子遭羈押",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5674125",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "follow_up_requires_existing_event_link",
+        "concrete_driving_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-e85978c5f7702ef2",
+      "title": "童子賢談AI資安亂象：不能只踩油門不踩煞車",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5674608",
+      "source": "LTN",
+      "publishedAt": "2026-12-16",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-055cc78b40e7a79f",
       "title": "高雄毒品通緝犯還學不乖 毒駕落網再搜出喪屍煙彈",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5673095",
