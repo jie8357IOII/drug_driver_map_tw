@@ -1,11 +1,133 @@
 {
   "version": 1,
-  "throughDate": "2026-12-17",
+  "throughDate": "2026-12-18",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-17T20:33:27.599Z",
-  "lastChangedAt": "2026-12-17T20:33:27.599Z",
-  "dataHash": "76a446edb7f1a8893aef92e956c6d5e2bcb95eaedadba67c546dca729b11cd6a",
+  "lastCheckedAt": "2026-12-18T20:31:05.360Z",
+  "lastChangedAt": "2026-12-18T20:31:05.360Z",
+  "dataHash": "c1726bb674abaa320dd58819cba54666a33481618f51e3882af6aebf925ee888",
   "articles": [
+    {
+      "id": "article-247868a8b1740b14",
+      "title": "酒駕自撞受傷酒測值高達1.06毫克 重判1年2月",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676127",
+      "source": "LTN",
+      "publishedAt": "2026-12-17",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "屏東縣",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "follow_up_requires_existing_event_link",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "6ecbdcc4aaf51e116b28dfee950b59e22b6f2c009894b2d5f484272cd46c23aa",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "alcohol_measurement_incomplete",
+            "follow_up_requires_existing_event_link",
+            "event_date_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-3a7294e29d0d4079",
+      "title": "沙鹿台灣大道疑視線死角釀車禍 3人擦挫傷送醫",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675282",
+      "source": "LTN",
+      "publishedAt": "2026-12-17",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "conflicting_alcohol_evidence",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "188ccf2a85e5c0964530a45abb65b7cac37a0e3f68178aa37455450362d7e014",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "conflicting_alcohol_evidence",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-589a8fa3f092d73e",
+      "title": "全國僅2人！ 優良酒後代駕「金安獎」 台中包辦",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5675771",
+      "source": "LTN",
+      "publishedAt": "2026-12-17",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "f33f6536ccda3ddcd396bd76d2875669cbf616a6e3c81eb730547aa8497e680b",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-872e03ee0b3948aa",
       "title": "陸軍參謀官冒名擅改5公文代價大！法院判罰20萬+記過調地",
@@ -35,6 +157,132 @@
             "driver_identity_not_checked",
             "impairment_driver_link_not_checked",
             "concrete_driving_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-c0d71997658b025f",
+      "title": "西門町反毒反詐活動登場 警民攜手守護青少年",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5675603",
+      "source": "LTN",
+      "publishedAt": "2026-12-17",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "881cd41ac090b24dedacc1c34b8a823fbfe4e7bfe6083cf06cf1fa0266b79801",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-dbad7a760f815e59",
+      "title": "高雄街頭隨機砍騎士毀容 惡煞羈押",
+      "url": "https://news.ltn.com.tw/news/society/paper/1782571",
+      "source": "LTN",
+      "publishedAt": "2026-12-17",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "follow_up_requires_existing_event_link",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "7c82972ba3bc21fd761d02b7b66ad339addcb4bf8b5d0c760914c13d30fbfde6",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "follow_up_requires_existing_event_link",
+            "event_date_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-df6289d07fa8a0f7",
+      "title": "林口男沿路失控撞3車踩油門想逃 2警破窗拉人遭揮拳毆傷",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676252",
+      "source": "LTN",
+      "publishedAt": "2026-12-17",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "2cef22f7dc3a140c68b68661c859b41b3b8506240dddf5ab7d0ac54ded933f2c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
             "deaths_unknown",
             "injuries_unknown"
           ]
@@ -29361,7 +29609,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-17",
+        "to": "2026-12-18",
         "keywords": [
           "拒測",
           "毒駕",
@@ -29369,7 +29617,7 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-17T20:33:27.599Z"
+        "checkedAt": "2026-12-18T20:31:05.360Z"
       }
     ],
     "recordDates": {
@@ -31020,9 +31268,9 @@
       ]
     }
   },
-  "coverageHash": "5aee736e1abe85ba590f4389de578e0b74796f5cdae703794651f2d3df04682b",
+  "coverageHash": "c4516e9a532f98d646477e1933f99f1b26c8ddfb56d1a7deb542560b38dc2f07",
   "api": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -31037,8 +31285,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-17T20:33:27.599Z",
-    "fetchedAt": "2026-12-17T20:33:27.599Z",
+    "checkedAt": "2026-12-18T20:31:05.360Z",
+    "fetchedAt": "2026-12-18T20:31:05.360Z",
     "status": "current",
     "rows": [
       {
