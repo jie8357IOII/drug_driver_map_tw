@@ -2,6 +2,175 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-00e09175ee7b224d",
+      "title": "北市公車車尾突亮燈「SOS幫報警」！ 公運處回應了",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5676902",
+      "source": "LTN",
+      "publishedAt": "2026-12-18",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-430057b0f913358b",
+      "title": "眼神渙散！高雄男騎改色機車遇警攔查 毒測陽性遭送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676964",
+      "source": "LTN",
+      "publishedAt": "2026-12-18",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-6c0e16403f279239",
+      "title": "法操》【刑法小教室】喪屍菸彈氾濫！毒駕危害安全，什麼情況下可以預防性羈押？",
+      "url": "https://talk.ltn.com.tw/article/breakingnews/5670963",
+      "source": "LTN",
+      "publishedAt": "2026-12-18",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "彰化縣",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "follow_up_requires_existing_event_link",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-7f7f70ae2790ffd5",
+      "title": "24瓶啤酒下肚！ 3度酒駕肇事累犯撞死人重判徒刑8年",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677116",
+      "source": "LTN",
+      "publishedAt": "2026-12-18",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unattributed_outcome:dead",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "follow_up_requires_existing_event_link",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-8f5b369fb7702808",
+      "title": "酒後駕車撞死老婦….肇事前狠踩剎車仍釀悲劇 法院輕判1年半",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677148",
+      "source": "LTN",
+      "publishedAt": "2026-12-18",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-c34fc6757af9"
+      ],
+      "city": null,
+      "issues": [
+        "unattributed_outcome:dead",
+        "deaths_lower_bound",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-d88faf99362ecf12",
+      "title": "中和景新街路口連環撞 小貨車追撞左轉貨車波及4機車釀6傷",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676960",
+      "source": "LTN",
+      "publishedAt": "2026-12-18",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "conflicting_alcohol_evidence",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-fd7ee6fe392c8d8c",
+      "title": "酒駕撞8車還肇逃 男棄車搭捷運返家遭逮",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5676564",
+      "source": "LTN",
+      "publishedAt": "2026-12-18",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-247868a8b1740b14",
       "title": "酒駕自撞受傷酒測值高達1.06毫克 重判1年2月",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5676127",

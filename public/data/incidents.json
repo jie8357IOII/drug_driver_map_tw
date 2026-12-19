@@ -45369,5 +45369,303 @@
         "injuries_unknown"
       ]
     }
+  },
+  {
+    "id": "ltn-c34fc6757af9",
+    "title": "酒後駕車撞死老婦….肇事前狠踩剎車仍釀悲劇 法院輕判1年半",
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5677148",
+    "source": "LTN",
+    "publishedAt": "2026-12-18",
+    "occurredAt": "2025-04-17",
+    "city": "",
+    "eventType": "collision",
+    "impairmentTypes": [
+      "alcohol"
+    ],
+    "deaths": null,
+    "injuries": null,
+    "summary": "羅姓男子去年4月間在新北市新店區飲酒後，騎乘機車返家途中，撞死正在闖紅燈穿越斑馬線的黃姓老婦，酒測值高達0.91毫克。 台北地院國民法官法庭考量，羅男自首且已與黃婦家屬達成調解，並履行完畢等情形，今依酒駕致死罪判處羅1年6月徒刑。 可上訴。 判決指出，羅男去年4月17日凌晨1時許至5時許，先後在新店區民族路的小吃店及超商飲用啤酒； 羅男還沒等到酒退，就騎乘機",
+    "confidence": "machine_checked",
+    "extractedDetails": {
+      "driver": {
+        "age": null,
+        "ageGroup": null,
+        "gender": "male",
+        "vehicleTypes": [
+          "機車"
+        ],
+        "allMentionedVehicleTypes": [
+          "機車"
+        ],
+        "primaryVehicleType": "機車",
+        "primaryVehicleLabel": "機車",
+        "vehicleExtractionMethod": "actor_linked_article_text"
+      },
+      "drug": {
+        "keywords": [],
+        "testMethods": [],
+        "status": "not_supported",
+        "findings": [],
+        "scheduleClassifications": [],
+        "scheduleLabels": [],
+        "scheduleNeedsReview": true
+      },
+      "alcohol": {
+        "status": "reported_positive_or_use",
+        "findings": [
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-2"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": 0.91,
+            "unit": null,
+            "rawUnit": "毫克",
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [
+              "person-2"
+            ],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_test",
+            "actorIds": [
+              "person-1"
+            ],
+            "methods": [
+              "酒精檢測（檢體未明）"
+            ],
+            "value": 0.91,
+            "unit": "mg/L",
+            "rawUnit": "毫克",
+            "specimen": null,
+            "approximate": false,
+            "status": "positive",
+            "timeScope": "current"
+          },
+          {
+            "kind": "alcohol_consumption",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "refused",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          },
+          {
+            "kind": "reported_alcohol_driving",
+            "actorIds": [],
+            "methods": [],
+            "value": null,
+            "unit": null,
+            "rawUnit": null,
+            "specimen": null,
+            "approximate": false,
+            "status": "reported",
+            "timeScope": "current"
+          }
+        ]
+      },
+      "crash": {
+        "scenarioTypes": [
+          "逆向",
+          "闖紅燈",
+          "碰撞"
+        ]
+      },
+      "victim": {
+        "activities": [
+          "行人/過馬路"
+        ],
+        "vulnerableGroups": []
+      },
+      "context": {
+        "placeTypes": [
+          "一般道路/路口"
+        ]
+      }
+    },
+    "dataQuality": {
+      "verificationStatus": "machine_checked",
+      "eventCountValid": true,
+      "includeInStats": true,
+      "mapEligible": false,
+      "needsHumanReview": true,
+      "fieldStatus": {
+        "deaths": "unknown",
+        "injuries": "unknown"
+      },
+      "countBasis": {
+        "deaths": "lower_bound",
+        "injuries": "not_reported"
+      },
+      "sourceBodyHash": "5d39f3f2616f3a2b8f3443e75cfe9d61f5e451abcc99cb1c09f8267efd926cc6",
+      "understandingVersion": "local-events-v3",
+      "evidence": {
+        "occurredAt": [
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 119,
+            "end": 164,
+            "quote": "判決指出，羅男去年4月17日凌晨1時許至5時許，先後在新店區民族路的小吃店及超商飲用啤酒；"
+          }
+        ],
+        "city": [],
+        "traffic": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 59,
+            "quote": "羅姓男子去年4月間在新北市新店區飲酒後，騎乘機車返家途中，撞死正在闖紅燈穿越斑馬線的黃姓老婦，酒測值高達0.91毫克。"
+          },
+          {
+            "sentenceId": "p2s2",
+            "field": "body",
+            "start": 164,
+            "end": 237,
+            "quote": "羅男還沒等到酒退，就騎乘機車準備返家，同日清晨5時41分許，行經央北一路、中央路95巷口時，未注意到正在闖紅燈穿越斑馬線的黃姓老婦，直接將人撞倒。"
+          },
+          {
+            "sentenceId": "p4s2",
+            "field": "body",
+            "start": 383,
+            "end": 411,
+            "quote": "至於羅男是否有逆向行駛，國民法官認為證據不足，無法認定。"
+          },
+          {
+            "sentenceId": "title",
+            "field": "title",
+            "start": 0,
+            "end": 29,
+            "quote": "酒後駕車撞死老婦….肇事前狠踩剎車仍釀悲劇 法院輕判1年半"
+          }
+        ],
+        "driver": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 59,
+            "quote": "羅姓男子去年4月間在新北市新店區飲酒後，騎乘機車返家途中，撞死正在闖紅燈穿越斑馬線的黃姓老婦，酒測值高達0.91毫克。"
+          },
+          {
+            "sentenceId": "p1s2",
+            "field": "body",
+            "start": 59,
+            "end": 114,
+            "quote": "台北地院國民法官法庭考量，羅男自首且已與黃婦家屬達成調解，並履行完畢等情形，今依酒駕致死罪判處羅1年6月徒刑。"
+          },
+          {
+            "sentenceId": "p2s1",
+            "field": "body",
+            "start": 119,
+            "end": 164,
+            "quote": "判決指出，羅男去年4月17日凌晨1時許至5時許，先後在新店區民族路的小吃店及超商飲用啤酒；"
+          },
+          {
+            "sentenceId": "p2s2",
+            "field": "body",
+            "start": 164,
+            "end": 237,
+            "quote": "羅男還沒等到酒退，就騎乘機車準備返家，同日清晨5時41分許，行經央北一路、中央路95巷口時，未注意到正在闖紅燈穿越斑馬線的黃姓老婦，直接將人撞倒。"
+          }
+        ],
+        "alcoholDriving": [
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 238,
+            "end": 297,
+            "quote": "黃婦送醫搶救仍不治，警方到場後，羅男主動坦承是肇事者，同日上午6時14分許對羅實施酒測，酒測值高達每公升0.91毫克。"
+          }
+        ],
+        "deaths": [
+          {
+            "sentenceId": "p1s1",
+            "field": "body",
+            "start": 0,
+            "end": 59,
+            "quote": "羅姓男子去年4月間在新北市新店區飲酒後，騎乘機車返家途中，撞死正在闖紅燈穿越斑馬線的黃姓老婦，酒測值高達0.91毫克。"
+          },
+          {
+            "sentenceId": "p3s1",
+            "field": "body",
+            "start": 238,
+            "end": 297,
+            "quote": "黃婦送醫搶救仍不治，警方到場後，羅男主動坦承是肇事者，同日上午6時14分許對羅實施酒測，酒測值高達每公升0.91毫克。"
+          }
+        ],
+        "injuries": []
+      },
+      "publicationChecks": {
+        "concreteDriving": true,
+        "driverLinked": true,
+        "dateChecked": true,
+        "identityConsistent": true,
+        "driverActorIds": [
+          "person-1"
+        ],
+        "impairmentTypes": [
+          "alcohol"
+        ]
+      },
+      "flags": [
+        "unattributed_outcome:dead",
+        "deaths_lower_bound",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    }
   }
 ]
