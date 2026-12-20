@@ -2,6 +2,70 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-1a4b95c613dc4805",
+      "title": "桃園21歲男酒駕失控 連撞腳踏車與機車釀2傷",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677809",
+      "source": "LTN",
+      "publishedAt": "2026-12-19",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-798c7804ca21"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown"
+      ]
+    },
+    {
+      "id": "article-7ef0a5c6fa3de968",
+      "title": "高雄6旬男清晨倒臥人行道草叢 酒駕卻稱低血糖仍被識破",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677528",
+      "source": "LTN",
+      "publishedAt": "2026-12-19",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-6c943c33be7a"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-fa6be2b422af9a83",
+      "title": "清水路口機車撞小貨車 外送員彈飛骨折送醫",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677545",
+      "source": "LTN",
+      "publishedAt": "2026-12-19",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-12041cae4caf"
+      ],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "deaths_unknown"
+      ]
+    },
+    {
       "id": "article-00e09175ee7b224d",
       "title": "北市公車車尾突亮燈「SOS幫報警」！ 公運處回應了",
       "url": "https://news.ltn.com.tw/news/life/breakingnews/5676902",

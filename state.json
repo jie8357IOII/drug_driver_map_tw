@@ -1,11 +1,121 @@
 {
   "version": 1,
-  "throughDate": "2026-12-19",
+  "throughDate": "2026-12-20",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-19T19:49:36.449Z",
-  "lastChangedAt": "2026-12-19T19:49:36.449Z",
-  "dataHash": "f0f54694e0028a0bdd6b209448a116bc97a1dc424be7d9da57de86208fa5ae4b",
+  "lastCheckedAt": "2026-12-20T20:02:10.584Z",
+  "lastChangedAt": "2026-12-20T20:02:10.584Z",
+  "dataHash": "eeebfe5148d61899e8e615cc7bbfbc1702fdb404554c9db5a1887af8c0a2860d",
   "articles": [
+    {
+      "id": "article-1a4b95c613dc4805",
+      "title": "桃園21歲男酒駕失控 連撞腳踏車與機車釀2傷",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677809",
+      "source": "LTN",
+      "publishedAt": "2026-12-19",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-798c7804ca21"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown"
+      ],
+      "bodyHash": "71278dee8902496e5c1c9e12fa90cfa925a3dd9cb82cc786b9e7a515dbb3d84b",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-798c7804ca21",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-7ef0a5c6fa3de968",
+      "title": "高雄6旬男清晨倒臥人行道草叢 酒駕卻稱低血糖仍被識破",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677528",
+      "source": "LTN",
+      "publishedAt": "2026-12-19",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-6c943c33be7a"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "bb676376e746600a8cff2c5ecd484a003fb6d56a11e449cc212cccd2c0b68c1a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-6c943c33be7a",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-fa6be2b422af9a83",
+      "title": "清水路口機車撞小貨車 外送員彈飛骨折送醫",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5677545",
+      "source": "LTN",
+      "publishedAt": "2026-12-19",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-12041cae4caf"
+      ],
+      "city": "臺中市",
+      "issues": [
+        "deaths_not_reported",
+        "deaths_unknown"
+      ],
+      "bodyHash": "0ce8cc54fd74447c2afd02f9fb4515d9e10d472d8d02c75bc8acce3327fc845c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-12041cae4caf",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-00e09175ee7b224d",
       "title": "北市公車車尾突亮燈「SOS幫報警」！ 公運處回應了",
@@ -29943,6 +30053,126 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-6c943c33be7a",
+      "match": {
+        "date": "2026-12-18",
+        "city": "高雄市",
+        "road": "鹽埕區七賢三路與五福四路口",
+        "actorKeys": [
+          {
+            "surname": "王",
+            "age": 60,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677528",
+          "eventId": "event-1",
+          "bodyHash": "bb676376e746600a8cff2c5ecd484a003fb6d56a11e449cc212cccd2c0b68c1a",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5677528:event-1:bb676376e746600a8cff2c5ecd484a003fb6d56a11e449cc212cccd2c0b68c1a:local-events-v3",
+          "checkedAt": "2026-12-20T20:02:10.584Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677528",
+          "eventId": "event-1",
+          "bodyHash": "bb676376e746600a8cff2c5ecd484a003fb6d56a11e449cc212cccd2c0b68c1a",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-12041cae4caf",
+      "match": {
+        "date": "2026-12-18",
+        "city": "臺中市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "王",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677545",
+          "eventId": "event-1",
+          "bodyHash": "0ce8cc54fd74447c2afd02f9fb4515d9e10d472d8d02c75bc8acce3327fc845c",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5677545:event-1:0ce8cc54fd74447c2afd02f9fb4515d9e10d472d8d02c75bc8acce3327fc845c:local-events-v3",
+          "checkedAt": "2026-12-20T20:02:10.584Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677545",
+          "eventId": "event-1",
+          "bodyHash": "0ce8cc54fd74447c2afd02f9fb4515d9e10d472d8d02c75bc8acce3327fc845c",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-798c7804ca21",
+      "match": {
+        "date": "2026-12-19",
+        "city": "桃園市",
+        "road": "桃園區中山路",
+        "actorKeys": [
+          {
+            "surname": "陳",
+            "age": 21,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677809",
+          "eventId": "event-1",
+          "bodyHash": "71278dee8902496e5c1c9e12fa90cfa925a3dd9cb82cc786b9e7a515dbb3d84b",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5677809:event-1:71278dee8902496e5c1c9e12fa90cfa925a3dd9cb82cc786b9e7a515dbb3d84b:local-events-v3",
+          "checkedAt": "2026-12-20T20:02:10.584Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5677809",
+          "eventId": "event-1",
+          "bodyHash": "71278dee8902496e5c1c9e12fa90cfa925a3dd9cb82cc786b9e7a515dbb3d84b",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -29950,7 +30180,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-19",
+        "to": "2026-12-20",
         "keywords": [
           "拒測",
           "毒駕",
@@ -29958,14 +30188,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-19T19:49:36.449Z"
+        "checkedAt": "2026-12-20T20:02:10.584Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-18",
+      "publishedTo": "2026-12-19",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-15"
+      "occurredTo": "2026-12-19"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -31609,9 +31839,9 @@
       ]
     }
   },
-  "coverageHash": "9734011d7605a52bf4dbd31521e4795d38d81095afeed300e7b6addeffacb63b",
+  "coverageHash": "56032401bd754f01780ac44add4963724e2796915e087de620c30cf08da26c61",
   "api": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -31626,8 +31856,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-19T19:49:36.449Z",
-    "fetchedAt": "2026-12-19T19:49:36.449Z",
+    "checkedAt": "2026-12-20T20:02:10.584Z",
+    "fetchedAt": "2026-12-20T20:02:10.584Z",
     "status": "current",
     "rows": [
       {

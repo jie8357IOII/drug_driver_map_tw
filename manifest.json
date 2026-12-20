@@ -1,16 +1,16 @@
 {
   "version": 1,
   "status": "ready",
-  "createdAt": "2026-12-19T19:49:36.449Z",
+  "createdAt": "2026-12-20T20:02:10.584Z",
   "mode": "live",
   "inputs": {
-    "baseSha256": "5fff48031dbbcf4b8eee967845eb7a61e132cdd84e48f70909d87aa42e8f6d31",
-    "stateSha256": "3cdfe0f7e39241179e702b4e4847b9f5e44fdbded8ceff6e49cb6f7a71dac85a"
+    "baseSha256": "8ffde4c2dc63bafd0cd71273448067c81b76b15bd0fec579bd73111169633320",
+    "stateSha256": "312fc25be42597cdcd323bce9c9ff08c139ae22efe053a53840266fab1e112e1"
   },
   "files": {
-    "public/data/incidents.json": "8ffde4c2dc63bafd0cd71273448067c81b76b15bd0fec579bd73111169633320",
-    "public/data/news.json": "289890718acb1a95b87584afb331dcaff356c3487365c1a4ff7bd1d109c4e072",
-    "public/data/news-status.json": "12eb54267036fb1c0b628dfe420919e2d656f0bbbbda0062c4c388b17f7a06eb",
-    "state.json": "312fc25be42597cdcd323bce9c9ff08c139ae22efe053a53840266fab1e112e1"
+    "public/data/incidents.json": "c459edf06ebfbd054c1aa419c92551a14839069b3b89336b1d04afa126b4ebfe",
+    "public/data/news.json": "800ed02b8803a7f85e97019e05f51b3466042200cd049c1af84d96f1a509c2b2",
+    "public/data/news-status.json": "97a2da11fef4a556e33468a027f337c50df79831397006058a52def725631bd4",
+    "state.json": "97f7a01bf47d12139dc6bfe616f1274ce423c3668d517d2719082b37023823ee"
   }
 }
