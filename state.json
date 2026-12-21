@@ -1,11 +1,165 @@
 {
   "version": 1,
-  "throughDate": "2026-12-20",
+  "throughDate": "2026-12-21",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-20T20:02:10.584Z",
-  "lastChangedAt": "2026-12-20T20:02:10.584Z",
-  "dataHash": "eeebfe5148d61899e8e615cc7bbfbc1702fdb404554c9db5a1887af8c0a2860d",
+  "lastCheckedAt": "2026-12-21T23:00:26.379Z",
+  "lastChangedAt": "2026-12-21T23:00:26.379Z",
+  "dataHash": "d1a8028c32be165c2d986802b9505037fa7198dd5ce6bba41d3dcc30bed27062",
   "articles": [
+    {
+      "id": "article-2d539a2faa3d4227",
+      "title": "毒駕載友遇攔查加速逃2.5公里 警拔槍令下車搜出K盤",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678329",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-97cd867aa97a"
+      ],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "7b1ab0cb3bcd46cd7eb7fe31b7a427f396aa95d257a42863c55f4b8c11dc41f5",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-97cd867aa97a",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-523b631c1087638a",
+      "title": "保溫杯夾層藏海洛因、安毒又毒駕 毒蟲拒檢衝撞員警被壓制送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678512",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-d296e4b72932"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "c8bbba0ab029cfabadca598df6e3edac9577c18bf6419270a433b318b718e652",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-d296e4b72932",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-b012f0b8b2fe40da",
+      "title": "天雨路滑衝出車道撞護欄 後車司機驚險閃過影像曝光",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678603",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "deaths_not_reported",
+        "conflicting_alcohol_evidence",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "0a97fef426e762586d46b1910f3b6c55c183673586997333470d2a180386f080",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "deaths_not_reported",
+            "conflicting_alcohol_evidence",
+            "alcohol_measurement_incomplete",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-f523a0ba526ebe31",
+      "title": "吃個烤魚「被擊落」！轎車失控撞進桃園餐廳 顧客掛彩送醫",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678349",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "conflicting_alcohol_evidence",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "94a905ce325c579dd591352073aec3b440476fbd78e637d55694c61618bf7a26",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "conflicting_alcohol_evidence",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-1a4b95c613dc4805",
       "title": "桃園21歲男酒駕失控 連撞腳踏車與機車釀2傷",
@@ -30173,6 +30327,90 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-97cd867aa97a",
+      "match": {
+        "date": "2026-12-20",
+        "city": "新北市",
+        "road": "中和區興南路二段",
+        "actorKeys": [
+          {
+            "surname": "張",
+            "age": null,
+            "gender": "male",
+            "vehicleTypes": []
+          },
+          {
+            "surname": "高",
+            "age": 23,
+            "gender": null,
+            "vehicleTypes": []
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678329",
+          "eventId": "event-1",
+          "bodyHash": "7b1ab0cb3bcd46cd7eb7fe31b7a427f396aa95d257a42863c55f4b8c11dc41f5",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5678329:event-1:7b1ab0cb3bcd46cd7eb7fe31b7a427f396aa95d257a42863c55f4b8c11dc41f5:local-events-v3",
+          "checkedAt": "2026-12-21T23:00:26.379Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678329",
+          "eventId": "event-1",
+          "bodyHash": "7b1ab0cb3bcd46cd7eb7fe31b7a427f396aa95d257a42863c55f4b8c11dc41f5",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-d296e4b72932",
+      "match": {
+        "date": "2026-12-20",
+        "city": "桃園市",
+        "road": "萬壽路與三民路口",
+        "actorKeys": [
+          {
+            "surname": "蘇",
+            "age": 49,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678512",
+          "eventId": "event-1",
+          "bodyHash": "c8bbba0ab029cfabadca598df6e3edac9577c18bf6419270a433b318b718e652",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5678512:event-1:c8bbba0ab029cfabadca598df6e3edac9577c18bf6419270a433b318b718e652:local-events-v3",
+          "checkedAt": "2026-12-21T23:00:26.379Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5678512",
+          "eventId": "event-1",
+          "bodyHash": "c8bbba0ab029cfabadca598df6e3edac9577c18bf6419270a433b318b718e652",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -30180,7 +30418,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-20",
+        "to": "2026-12-21",
         "keywords": [
           "拒測",
           "毒駕",
@@ -30188,14 +30426,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-20T20:02:10.584Z"
+        "checkedAt": "2026-12-21T23:00:26.379Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-19",
+      "publishedTo": "2026-12-20",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-19"
+      "occurredTo": "2026-12-20"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -31839,9 +32077,9 @@
       ]
     }
   },
-  "coverageHash": "56032401bd754f01780ac44add4963724e2796915e087de620c30cf08da26c61",
+  "coverageHash": "c977f13a421a6cb59fb55f6f1f1f2146fa16df93b4a6920c22c7a3e79f6d7dbd",
   "api": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -31856,8 +32094,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-20T20:02:10.584Z",
-    "fetchedAt": "2026-12-20T20:02:10.584Z",
+    "checkedAt": "2026-12-21T23:00:26.379Z",
+    "fetchedAt": "2026-12-21T23:00:26.379Z",
     "status": "current",
     "rows": [
       {

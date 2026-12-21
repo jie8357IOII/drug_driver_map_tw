@@ -2,6 +2,94 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-2d539a2faa3d4227",
+      "title": "毒駕載友遇攔查加速逃2.5公里 警拔槍令下車搜出K盤",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678329",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-97cd867aa97a"
+      ],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-523b631c1087638a",
+      "title": "保溫杯夾層藏海洛因、安毒又毒駕 毒蟲拒檢衝撞員警被壓制送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678512",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-d296e4b72932"
+      ],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-b012f0b8b2fe40da",
+      "title": "天雨路滑衝出車道撞護欄 後車司機驚險閃過影像曝光",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678603",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "deaths_not_reported",
+        "conflicting_alcohol_evidence",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-f523a0ba526ebe31",
+      "title": "吃個烤魚「被擊落」！轎車失控撞進桃園餐廳 顧客掛彩送醫",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678349",
+      "source": "LTN",
+      "publishedAt": "2026-12-20",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "conflicting_alcohol_evidence",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-1a4b95c613dc4805",
       "title": "桃園21歲男酒駕失控 連撞腳踏車與機車釀2傷",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5677809",
