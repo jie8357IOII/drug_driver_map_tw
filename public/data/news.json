@@ -2,6 +2,103 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-1d408378d169b589",
+      "title": "3度酒駕欠18萬不繳！ 高雄男千萬透天店面遭查封",
+      "url": "https://estate.ltn.com.tw/article/29725",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-454d7cbf80ae81f4",
+      "title": "員林BMW撞車還踩油門燒胎狂冒白煙！警破窗逮人 酒測高達1.21",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5679373",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-d603be2faab9"
+      ],
+      "city": "彰化縣",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown"
+      ]
+    },
+    {
+      "id": "article-6a458db47c38db2b",
+      "title": "涉酒駕擦撞路旁車輛持續踩油門 彰警破窗強制拉出送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5679141",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "彰化縣",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "test_target_unresolved",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-735ae4c2615b1e13",
+      "title": "拒檢襲警原來無照毒駕還藏毒 被壓制送辦罪加一等",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678900",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "屏東縣",
+      "issues": [
+        "unattributed_outcome:injured",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-2d539a2faa3d4227",
       "title": "毒駕載友遇攔查加速逃2.5公里 警拔槍令下車搜出K盤",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5678329",

@@ -1,11 +1,183 @@
 {
   "version": 1,
-  "throughDate": "2026-12-21",
+  "throughDate": "2026-12-22",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-21T23:00:26.379Z",
-  "lastChangedAt": "2026-12-21T23:00:26.379Z",
-  "dataHash": "d1a8028c32be165c2d986802b9505037fa7198dd5ce6bba41d3dcc30bed27062",
+  "lastCheckedAt": "2026-12-22T21:27:23.394Z",
+  "lastChangedAt": "2026-12-22T21:27:23.394Z",
+  "dataHash": "b03cb3fd9eebec2ebb8d1891d754d7bd13af7ccc83fb4eea639f7c3781a25d28",
   "articles": [
+    {
+      "id": "article-1d408378d169b589",
+      "title": "3度酒駕欠18萬不繳！ 高雄男千萬透天店面遭查封",
+      "url": "https://estate.ltn.com.tw/article/29725",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "bf6418ab5d7d23e210690b35b08d8919b4a96ec0bd045a8fde4c2948a46757b3",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-454d7cbf80ae81f4",
+      "title": "員林BMW撞車還踩油門燒胎狂冒白煙！警破窗逮人 酒測高達1.21",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5679373",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-d603be2faab9"
+      ],
+      "city": "彰化縣",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "deaths_unknown"
+      ],
+      "bodyHash": "466aa7e27c0e0401b9408b5dbffeb055fbd14f7de2dfab45bf3fbd15791e08b1",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-d603be2faab9",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "alcohol_measurement_incomplete",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-6a458db47c38db2b",
+      "title": "涉酒駕擦撞路旁車輛持續踩油門 彰警破窗強制拉出送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5679141",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "彰化縣",
+      "issues": [
+        "deaths_not_reported",
+        "alcohol_measurement_incomplete",
+        "test_target_unresolved",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "9efb0bf24e89d523c22c0eb1947659bb001a5bc176c0ee6b4e707916a681402f",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "alcohol_measurement_incomplete",
+            "test_target_unresolved",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-735ae4c2615b1e13",
+      "title": "拒檢襲警原來無照毒駕還藏毒 被壓制送辦罪加一等",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5678900",
+      "source": "LTN",
+      "publishedAt": "2026-12-21",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "屏東縣",
+      "issues": [
+        "unattributed_outcome:injured",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "b75a1f1268a90638de68332768a4733b5be86b2365c7ba6c1e1aa59891c6aa49",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-2d539a2faa3d4227",
       "title": "毒駕載友遇攔查加速逃2.5公里 警拔槍令下車搜出K盤",
@@ -30411,6 +30583,46 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-d603be2faab9",
+      "match": {
+        "date": "2026-12-20",
+        "city": "彰化縣",
+        "road": "民生路",
+        "actorKeys": [
+          {
+            "surname": "張",
+            "age": 61,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5679373",
+          "eventId": "event-1",
+          "bodyHash": "466aa7e27c0e0401b9408b5dbffeb055fbd14f7de2dfab45bf3fbd15791e08b1",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5679373:event-1:466aa7e27c0e0401b9408b5dbffeb055fbd14f7de2dfab45bf3fbd15791e08b1:local-events-v3",
+          "checkedAt": "2026-12-22T21:27:23.394Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5679373",
+          "eventId": "event-1",
+          "bodyHash": "466aa7e27c0e0401b9408b5dbffeb055fbd14f7de2dfab45bf3fbd15791e08b1",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -30418,7 +30630,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-21",
+        "to": "2026-12-22",
         "keywords": [
           "拒測",
           "毒駕",
@@ -30426,12 +30638,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-21T23:00:26.379Z"
+        "checkedAt": "2026-12-22T21:27:23.394Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-20",
+      "publishedTo": "2026-12-21",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-20"
     },
@@ -32077,9 +32289,9 @@
       ]
     }
   },
-  "coverageHash": "c977f13a421a6cb59fb55f6f1f1f2146fa16df93b4a6920c22c7a3e79f6d7dbd",
+  "coverageHash": "71a32e7ff9a2963ed4e46e36a54920ed980bd0e542f1a1d4b88a3ea1da7799f1",
   "api": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -32094,8 +32306,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-21T23:00:26.379Z",
-    "fetchedAt": "2026-12-21T23:00:26.379Z",
+    "checkedAt": "2026-12-22T21:27:23.394Z",
+    "fetchedAt": "2026-12-22T21:27:23.394Z",
     "status": "current",
     "rows": [
       {
