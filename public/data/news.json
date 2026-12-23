@@ -2,6 +2,178 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-36922a757eeecff2",
+      "title": "前「300壯士」營運長酒駕毆警 一審判決出爐",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680199",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unresolved_family_reference:母親",
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "follow_up_requires_existing_event_link",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-49e73aaeb5b8f84c",
+      "title": "歲末尾牙狂歡別酒駕！竹縣警動員逾百警力 設14處路檢點",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680046",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新竹縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-5c9a6da7ca1006e4",
+      "title": "陸海空軍刑法協商 對敵效忠生軍事不利益最重關7年",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680846",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-6381ed9c3c152e27",
+      "title": "冬至暖胃又暖心 基警分局長備熱湯圓慰勞同仁",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5680921",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "基隆市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-6621c36e3f6b9322",
+      "title": "陸海空軍刑法修法協商通過 對敵人表示效忠、且生軍事不利者最重關7年",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680706",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-743a4da0b08a37f9",
+      "title": "行憲紀念日連假車多 高雄市公布交通管制資訊",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680439",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-7732ce30e6a73b9c",
+      "title": "毒駕判3個月確定 檢察官不准易科罰金！仍要發監服刑",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680072",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "屏東縣",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-a6237a89715c8f8c",
+      "title": "神似李到晛！桃園帥警夜店臨檢 秒變粉絲見面會 他害羞比「噓」示意安靜",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680899",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-1d408378d169b589",
       "title": "3度酒駕欠18萬不繳！ 高雄男千萬透天店面遭查封",
       "url": "https://estate.ltn.com.tw/article/29725",

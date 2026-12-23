@@ -1,11 +1,324 @@
 {
   "version": 1,
-  "throughDate": "2026-12-22",
+  "throughDate": "2026-12-23",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-22T21:27:23.394Z",
-  "lastChangedAt": "2026-12-22T21:27:23.394Z",
-  "dataHash": "b03cb3fd9eebec2ebb8d1891d754d7bd13af7ccc83fb4eea639f7c3781a25d28",
+  "lastCheckedAt": "2026-12-23T21:18:54.522Z",
+  "lastChangedAt": "2026-12-23T21:18:54.522Z",
+  "dataHash": "d130ce7488b593591b28c50b2016c2dbeb548272596da1f4c377c93a634d59d4",
   "articles": [
+    {
+      "id": "article-36922a757eeecff2",
+      "title": "前「300壯士」營運長酒駕毆警 一審判決出爐",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680199",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unresolved_family_reference:母親",
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "alcohol_measurement_incomplete",
+        "follow_up_requires_existing_event_link",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "58f2260d012081427f3268e05c6a7ecce5384c0c4e2d5f3eaf09041022a06268",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unresolved_family_reference:母親",
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "alcohol_measurement_incomplete",
+            "follow_up_requires_existing_event_link",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-49e73aaeb5b8f84c",
+      "title": "歲末尾牙狂歡別酒駕！竹縣警動員逾百警力 設14處路檢點",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680046",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新竹縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "defdae2b8185b493a36c482415bd838baf5d9ffbd14002cb835245c7495fa80f",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-5c9a6da7ca1006e4",
+      "title": "陸海空軍刑法協商 對敵效忠生軍事不利益最重關7年",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680846",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "7e5890da39af37c385aa05ff6b4af64998c28e02e471d6c96e4911bc9045baaf",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "unknown_city",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-6381ed9c3c152e27",
+      "title": "冬至暖胃又暖心 基警分局長備熱湯圓慰勞同仁",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5680921",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "基隆市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "760e8a939fef9d6d13a4f29949765ecf8f6b6e42a372d80911524c47073adbf1",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-6621c36e3f6b9322",
+      "title": "陸海空軍刑法修法協商通過 對敵人表示效忠、且生軍事不利者最重關7年",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5680706",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "20a0b7adf10c59afcc75185e4890c2409ee118ad7a65192c9be1becfd0afab47",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-743a4da0b08a37f9",
+      "title": "行憲紀念日連假車多 高雄市公布交通管制資訊",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680439",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "高雄市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "bb8dae84bcc8ec43ec5a8ff190d64f612270a111db2042635373e0e12a929e70",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-7732ce30e6a73b9c",
+      "title": "毒駕判3個月確定 檢察官不准易科罰金！仍要發監服刑",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680072",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "屏東縣",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "bc0746c27057b77aeba11743b5e269bade65cc507b08533d843d12a5c4e58ca2",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-a6237a89715c8f8c",
+      "title": "神似李到晛！桃園帥警夜店臨檢 秒變粉絲見面會 他害羞比「噓」示意安靜",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5680899",
+      "source": "LTN",
+      "publishedAt": "2026-12-22",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "6dbf1668a855cc661c159f4e48ec6c853cc620387ffff9d6f2a6ba1d775371a3",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-1d408378d169b589",
       "title": "3度酒駕欠18萬不繳！ 高雄男千萬透天店面遭查封",
@@ -30630,7 +30943,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-22",
+        "to": "2026-12-23",
         "keywords": [
           "拒測",
           "毒駕",
@@ -30638,12 +30951,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-22T21:27:23.394Z"
+        "checkedAt": "2026-12-23T21:18:54.522Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-21",
+      "publishedTo": "2026-12-22",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-20"
     },
@@ -32289,9 +32602,9 @@
       ]
     }
   },
-  "coverageHash": "71a32e7ff9a2963ed4e46e36a54920ed980bd0e542f1a1d4b88a3ea1da7799f1",
+  "coverageHash": "a15d36233b2d2869fccf767ce5d05f0d045f5a8118a2de393bc47e0889e377dc",
   "api": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -32306,8 +32619,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-22T21:27:23.394Z",
-    "fetchedAt": "2026-12-22T21:27:23.394Z",
+    "checkedAt": "2026-12-23T21:18:54.522Z",
+    "fetchedAt": "2026-12-23T21:18:54.522Z",
     "status": "current",
     "rows": [
       {
