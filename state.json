@@ -1,11 +1,54 @@
 {
   "version": 1,
-  "throughDate": "2026-12-26",
+  "throughDate": "2026-12-27",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-27T05:56:29.761Z",
-  "lastChangedAt": "2026-12-27T05:56:29.761Z",
-  "dataHash": "a73db6d9de36d085982f37c71c8f81c583d6c3631a8c382730ac266b0b4b308f",
+  "lastCheckedAt": "2026-12-27T20:39:12.989Z",
+  "lastChangedAt": "2026-12-27T20:39:12.989Z",
+  "dataHash": "adaf5cb0fe9270d6506779cafd2a925d02edda8cfd484b3578e5cdc3a8180fdb",
   "articles": [
+    {
+      "id": "article-3680a831d9e160c6",
+      "title": "人妻載「乾弟」夜遊拒酒測噴18萬 還害公公的賓士冰2年",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684704",
+      "source": "LTN",
+      "publishedAt": "2026-12-26",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "bad518799f03597eb22d62397df19c50cf2653cd3c66edb32dbf1802c94ceeca",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-0420dba850ace8e2",
       "title": "男開小貨車屏東長治撞柵欄 母受困副駕骨折送醫",
@@ -31857,7 +31900,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-26",
+        "to": "2026-12-27",
         "keywords": [
           "拒測",
           "毒駕",
@@ -31865,12 +31908,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-27T05:56:29.761Z"
+        "checkedAt": "2026-12-27T20:39:12.989Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-25",
+      "publishedTo": "2026-12-26",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-23"
     },
@@ -33516,7 +33559,7 @@
       ]
     }
   },
-  "coverageHash": "2e974de1473b324d1a3f1f66e7c9dd998944b1f3fcbcd4f8a38c09651f6ea915",
+  "coverageHash": "2f33c1c15aef28b612a5e5189281e7943b02dbc0638d71950f503e9a89c9a721",
   "api": {
     "date": "2026-12-27",
     "runRequests": 0,
@@ -33533,8 +33576,8 @@
     "toMonth": "2026-09",
     "sourceUpdatedAt": "2026-11-30",
     "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-27T05:56:29.761Z",
-    "fetchedAt": "2026-12-27T05:56:29.761Z",
+    "checkedAt": "2026-12-27T20:39:12.989Z",
+    "fetchedAt": "2026-12-27T20:39:12.989Z",
     "status": "current",
     "rows": [
       {

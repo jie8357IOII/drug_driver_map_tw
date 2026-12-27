@@ -2,6 +2,30 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-3680a831d9e160c6",
+      "title": "人妻載「乾弟」夜遊拒酒測噴18萬 還害公公的賓士冰2年",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684704",
+      "source": "LTN",
+      "publishedAt": "2026-12-26",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-0420dba850ace8e2",
       "title": "男開小貨車屏東長治撞柵欄 母受困副駕骨折送醫",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5684014",
