@@ -2,6 +2,172 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-065c5273c5904d54",
+      "title": "部屬下班危險駕駛 所長連坐拔官／現行連坐懲處超嚴格",
+      "url": "https://news.ltn.com.tw/news/society/paper/1783916",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unattributed_outcome:injured",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-9e2ea3f5ca05f98b",
+      "title": "台北市聯結車疑疏於注意路況 3車連環撞還導致滿地「蛋蛋的哀傷」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5685736",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-aff2a298e49b5e55",
+      "title": "警界連坐罰擬鬆綁 主官無法管考可免責",
+      "url": "https://news.ltn.com.tw/news/society/paper/1783915",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-f9b1d9cfb494ca23",
+      "title": "男大生撞警車亡 交通部：聽到鳴笛速度務必放慢",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5685853",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unattributed_outcome:dead",
+        "unknown_event_date",
+        "deaths_lower_bound",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-50111e5a18d989e4",
+      "title": "失智、恍神? 八旬翁逆向騎車遭小黃撞上身亡",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684852",
+      "source": "LTN",
+      "publishedAt": "2026-12-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "injuries_not_reported",
+        "conflicting_alcohol_evidence",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-6644c2146f34e306",
+      "title": "中和巷內連撞7車害2傷秒落跑 毒駕男躲友人家2小時遭逮",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5685260",
+      "source": "LTN",
+      "publishedAt": "2026-12-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "driver_identity_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-fd81e2a99c366944",
+      "title": "警界連坐罰2-2》避免過度課責！ 警政署已提修正草案 主官無法管考將免責",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684808",
+      "source": "LTN",
+      "publishedAt": "2026-12-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-3680a831d9e160c6",
       "title": "人妻載「乾弟」夜遊拒酒測噴18萬 還害公公的賓士冰2年",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5684704",

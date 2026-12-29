@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "lastCheckedAt": "2026-12-27T20:39:12.989Z",
-  "lastChangedAt": "2026-12-27T20:39:12.989Z",
+  "lastCheckedAt": "2026-12-29T07:19:49.313Z",
+  "lastChangedAt": "2026-12-29T07:19:49.313Z",
   "lastPublishedAt": null,
   "sourceCoverage": [
     "LTN"
   ],
   "status": "success",
-  "pendingCount": 488,
+  "pendingCount": 495,
   "coverage": {
     "searches": [
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-27",
+        "to": "2026-12-28",
         "keywords": [
           "拒測",
           "毒駕",
@@ -21,12 +21,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-27T20:39:12.989Z"
+        "checkedAt": "2026-12-29T07:19:49.313Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-26",
+      "publishedTo": "2026-12-28",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-23"
     },
@@ -1679,11 +1679,11 @@
     "sourceUrl": "https://roadsafety.tw/AccAgeI26CauseOrder?type=肇因分析",
     "scope": "第一當事者事故肇因，分車種、全國、全年齡",
     "fromMonth": "2023-01",
-    "toMonth": "2026-09",
-    "sourceUpdatedAt": "2026-11-30",
-    "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-27T20:39:12.989Z",
-    "fetchedAt": "2026-12-27T20:39:12.989Z",
+    "toMonth": "2026-10",
+    "sourceUpdatedAt": "2026-12-28",
+    "notice": "112-114年、115年1-10月查詢結果為初估值",
+    "checkedAt": "2026-12-29T07:19:49.313Z",
+    "fetchedAt": "2026-12-29T07:19:49.313Z",
     "status": "current",
     "rows": [
       {
@@ -1821,46 +1821,46 @@
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 0,
         "vehicle": "機車",
-        "alcoholCases": 1471,
-        "drugCases": 98,
+        "alcoholCases": 1654,
+        "drugCases": 106,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=0",
-        "sourceSha256": "65646c59e03058e2056bee6843aa46bf5890abc0e82f990622c63127c91b48ea"
+        "sourceSha256": "36272ffb727c633f380e1220b0be736c69e7e214b742684e7facc3063f484a24"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 1,
         "vehicle": "小型車",
-        "alcoholCases": 651,
-        "drugCases": 214,
+        "alcoholCases": 728,
+        "drugCases": 229,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=1",
-        "sourceSha256": "48cb03950316a94f3b96abae96d45b37379cecd46c14102c7da7e33efe500a4a"
+        "sourceSha256": "e8c8260db03fbc8d9c18ee6045ae85c6082caffad95863056d81d5ce2608eb64"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 4,
         "vehicle": "大型車",
-        "alcoholCases": 8,
+        "alcoholCases": 10,
         "drugCases": 10,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=4",
-        "sourceSha256": "d801f4287dedb1b6f524dc66a9b25a919ab93083339cafb02e23f187d042df35"
+        "sourceSha256": "44425728a848ec6a805127c641fd88ee68c3de76155729cf2e7924b5d6154daf"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 2,
         "vehicle": "自行車(含電自、電輔)",
-        "alcoholCases": 337,
-        "drugCases": 2,
+        "alcoholCases": 376,
+        "drugCases": 3,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=2",
-        "sourceSha256": "6716c76118b55e290b0d5b4ded4c44e0a6a6f7a62b26429fdd15964df91c0e9c"
+        "sourceSha256": "2ac35e909b25784b9a90c63c3e04ff7d9db780a08e702e5c60f922031a4c9a9d"
       }
     ]
   }

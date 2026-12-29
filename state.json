@@ -1,11 +1,308 @@
 {
   "version": 1,
-  "throughDate": "2026-12-27",
+  "throughDate": "2026-12-28",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-27T20:39:12.989Z",
-  "lastChangedAt": "2026-12-27T20:39:12.989Z",
-  "dataHash": "adaf5cb0fe9270d6506779cafd2a925d02edda8cfd484b3578e5cdc3a8180fdb",
+  "lastCheckedAt": "2026-12-29T07:19:49.313Z",
+  "lastChangedAt": "2026-12-29T07:19:49.313Z",
+  "dataHash": "58cf5e8eed8247151e721c854e46f3fb04a72ee70049197b5e4466dc483b41cd",
   "articles": [
+    {
+      "id": "article-065c5273c5904d54",
+      "title": "部屬下班危險駕駛 所長連坐拔官／現行連坐懲處超嚴格",
+      "url": "https://news.ltn.com.tw/news/society/paper/1783916",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unattributed_outcome:injured",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "300209531821219c3f9e28f826cadb52c1bd5cefcc71159990315b6bdea9ba63",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-9e2ea3f5ca05f98b",
+      "title": "台北市聯結車疑疏於注意路況 3車連環撞還導致滿地「蛋蛋的哀傷」",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5685736",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "65a3877a4f50caa7e40ad963ba8dafd075a577b4b10b888ac1645be37b896695",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-aff2a298e49b5e55",
+      "title": "警界連坐罰擬鬆綁 主官無法管考可免責",
+      "url": "https://news.ltn.com.tw/news/society/paper/1783915",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "918a1658c15d53a9078b1a4387e50e5a637270a920d0b8b768881e71b4c3d6ec",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-f9b1d9cfb494ca23",
+      "title": "男大生撞警車亡 交通部：聽到鳴笛速度務必放慢",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5685853",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "unattributed_outcome:dead",
+        "unknown_event_date",
+        "deaths_lower_bound",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "565bc368a6a93c528560ec880a27141950b95b538d85b23001a95a55856e94c7",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:dead",
+            "unknown_event_date",
+            "deaths_lower_bound",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-50111e5a18d989e4",
+      "title": "失智、恍神? 八旬翁逆向騎車遭小黃撞上身亡",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684852",
+      "source": "LTN",
+      "publishedAt": "2026-12-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "injuries_not_reported",
+        "conflicting_alcohol_evidence",
+        "alcohol_measurement_incomplete",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "a72a41a09c00860b03bf47926349985af70d77641f6cd06b08a8e9ced1e9c596",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "injuries_not_reported",
+            "conflicting_alcohol_evidence",
+            "alcohol_measurement_incomplete",
+            "impairment_driver_link_not_checked",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-6644c2146f34e306",
+      "title": "中和巷內連撞7車害2傷秒落跑 毒駕男躲友人家2小時遭逮",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5685260",
+      "source": "LTN",
+      "publishedAt": "2026-12-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "新北市",
+      "issues": [
+        "deaths_not_reported",
+        "driver_identity_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "049df885682f07ebf24ccfea2e4caf4d82b46f3450377a31295af43600ab7e9e",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "driver_identity_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-fd81e2a99c366944",
+      "title": "警界連坐罰2-2》避免過度課責！ 警政署已提修正草案 主官無法管考將免責",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5684808",
+      "source": "LTN",
+      "publishedAt": "2026-12-27",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "unknown_city",
+        "unknown_event_date",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "event_date_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "92acf7cbbb10125d93627ad100630f208c305f1de51e80a1f889a936312b447b",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "unknown_event_date",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "event_date_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-3680a831d9e160c6",
       "title": "人妻載「乾弟」夜遊拒酒測噴18萬 還害公公的賓士冰2年",
@@ -31900,7 +32197,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-27",
+        "to": "2026-12-28",
         "keywords": [
           "拒測",
           "毒駕",
@@ -31908,12 +32205,12 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-27T20:39:12.989Z"
+        "checkedAt": "2026-12-29T07:19:49.313Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-26",
+      "publishedTo": "2026-12-28",
       "occurredFrom": "2021-11-21",
       "occurredTo": "2026-12-23"
     },
@@ -33559,9 +33856,9 @@
       ]
     }
   },
-  "coverageHash": "2f33c1c15aef28b612a5e5189281e7943b02dbc0638d71950f503e9a89c9a721",
+  "coverageHash": "bc70102010b87b7a55971880fe0647f0366a5a6e62096ce598f40650e2692727",
   "api": {
-    "date": "2026-12-27",
+    "date": "2026-12-29",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -33573,11 +33870,11 @@
     "sourceUrl": "https://roadsafety.tw/AccAgeI26CauseOrder?type=肇因分析",
     "scope": "第一當事者事故肇因，分車種、全國、全年齡",
     "fromMonth": "2023-01",
-    "toMonth": "2026-09",
-    "sourceUpdatedAt": "2026-11-30",
-    "notice": "112-114年、115年1-9月查詢結果為初估值",
-    "checkedAt": "2026-12-27T20:39:12.989Z",
-    "fetchedAt": "2026-12-27T20:39:12.989Z",
+    "toMonth": "2026-10",
+    "sourceUpdatedAt": "2026-12-28",
+    "notice": "112-114年、115年1-10月查詢結果為初估值",
+    "checkedAt": "2026-12-29T07:19:49.313Z",
+    "fetchedAt": "2026-12-29T07:19:49.313Z",
     "status": "current",
     "rows": [
       {
@@ -33715,46 +34012,46 @@
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 0,
         "vehicle": "機車",
-        "alcoholCases": 1471,
-        "drugCases": 98,
+        "alcoholCases": 1654,
+        "drugCases": 106,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=0",
-        "sourceSha256": "65646c59e03058e2056bee6843aa46bf5890abc0e82f990622c63127c91b48ea"
+        "sourceSha256": "36272ffb727c633f380e1220b0be736c69e7e214b742684e7facc3063f484a24"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 1,
         "vehicle": "小型車",
-        "alcoholCases": 651,
-        "drugCases": 214,
+        "alcoholCases": 728,
+        "drugCases": 229,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=1",
-        "sourceSha256": "48cb03950316a94f3b96abae96d45b37379cecd46c14102c7da7e33efe500a4a"
+        "sourceSha256": "e8c8260db03fbc8d9c18ee6045ae85c6082caffad95863056d81d5ce2608eb64"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 4,
         "vehicle": "大型車",
-        "alcoholCases": 8,
+        "alcoholCases": 10,
         "drugCases": 10,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=4",
-        "sourceSha256": "d801f4287dedb1b6f524dc66a9b25a919ab93083339cafb02e23f187d042df35"
+        "sourceSha256": "44425728a848ec6a805127c641fd88ee68c3de76155729cf2e7924b5d6154daf"
       },
       {
         "year": 2026,
         "fromMonth": "2026-01",
-        "toMonth": "2026-09",
+        "toMonth": "2026-10",
         "vehicleType": 2,
         "vehicle": "自行車(含電自、電輔)",
-        "alcoholCases": 337,
-        "drugCases": 2,
+        "alcoholCases": 376,
+        "drugCases": 3,
         "sourceUrl": "https://roadsafety.tw/api/AccAgeI26CauseOrderAjax/GetResult?Cyear=115&CityKeyid=0&AreaKeyid=0&OrderType=1&Age=0&I26type=2",
-        "sourceSha256": "6716c76118b55e290b0d5b4ded4c44e0a6a6f7a62b26429fdd15964df91c0e9c"
+        "sourceSha256": "2ac35e909b25784b9a90c63c3e04ff7d9db780a08e702e5c60f922031a4c9a9d"
       }
     ]
   }
