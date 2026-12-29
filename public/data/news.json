@@ -2,6 +2,19 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-05ad1c9ce4385328",
+      "title": "今年1至10月道路安全統計出爐 高齡者死亡比去年增24人",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5685848",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "statistics",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
       "id": "article-065c5273c5904d54",
       "title": "部屬下班危險駕駛 所長連坐拔官／現行連坐懲處超嚴格",
       "url": "https://news.ltn.com.tw/news/society/paper/1783916",
@@ -27,6 +40,19 @@
         "injuries_unknown",
         "no_verified_event_link"
       ]
+    },
+    {
+      "id": "article-1e12e04d7c845d13",
+      "title": "檢調搜索鄭正鈐辦公室 藍委急退群組",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686107",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": []
     },
     {
       "id": "article-9e2ea3f5ca05f98b",
@@ -70,6 +96,28 @@
         "event_date_not_checked",
         "deaths_unknown",
         "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-c9306077dab4423b",
+      "title": "北市文山區多車碰撞車禍 1死1傷14車損",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5686233",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unattributed_outcome:dead",
+        "unattributed_outcome:injured",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
         "no_verified_event_link"
       ]
     },

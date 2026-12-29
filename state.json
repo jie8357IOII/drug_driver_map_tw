@@ -1,11 +1,28 @@
 {
   "version": 1,
-  "throughDate": "2026-12-28",
+  "throughDate": "2026-12-29",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-29T07:19:49.313Z",
-  "lastChangedAt": "2026-12-29T07:19:49.313Z",
-  "dataHash": "58cf5e8eed8247151e721c854e46f3fb04a72ee70049197b5e4466dc483b41cd",
+  "lastCheckedAt": "2026-12-29T22:12:31.990Z",
+  "lastChangedAt": "2026-12-29T22:12:31.990Z",
+  "dataHash": "5f6a488370a328c10a56835bf287afa8c2a21405c9067fa10488ed112f44d94b",
   "articles": [
+    {
+      "id": "article-05ad1c9ce4385328",
+      "title": "今年1至10月道路安全統計出爐 高齡者死亡比去年增24人",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5685848",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "statistics",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "66ba071809bdcfd458cb10e80582ffd5d6cf52e3883df48917f9592474de532a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-065c5273c5904d54",
       "title": "部屬下班危險駕駛 所長連坐拔官／現行連坐懲處超嚴格",
@@ -53,6 +70,23 @@
           ]
         }
       ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-1e12e04d7c845d13",
+      "title": "檢調搜索鄭正鈐辦公室 藍委急退群組",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686107",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "51d8eb8bbc5485369f72a54394860b7b4f484bfc41cd5c11e1e0cca84e867377",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
       "origin": "confirmed_source"
     },
     {
@@ -130,6 +164,44 @@
             "event_date_not_checked",
             "deaths_unknown",
             "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-c9306077dab4423b",
+      "title": "北市文山區多車碰撞車禍 1死1傷14車損",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5686233",
+      "source": "LTN",
+      "publishedAt": "2026-12-28",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "unattributed_outcome:dead",
+        "unattributed_outcome:injured",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "b6672b6ceaf19f0aa3f417cb6978365a8ba479bd690970c5bef337534349ee0c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:dead",
+            "unattributed_outcome:injured",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
           ]
         }
       ],
@@ -32197,7 +32269,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-28",
+        "to": "2026-12-29",
         "keywords": [
           "拒測",
           "毒駕",
@@ -32205,7 +32277,7 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-29T07:19:49.313Z"
+        "checkedAt": "2026-12-29T22:12:31.990Z"
       }
     ],
     "recordDates": {
@@ -33856,7 +33928,7 @@
       ]
     }
   },
-  "coverageHash": "bc70102010b87b7a55971880fe0647f0366a5a6e62096ce598f40650e2692727",
+  "coverageHash": "ed2450ff981b92e42d21a4435819948c91f0412c9c232d2c3f9530ed01d14a61",
   "api": {
     "date": "2026-12-29",
     "runRequests": 0,
@@ -33873,8 +33945,8 @@
     "toMonth": "2026-10",
     "sourceUpdatedAt": "2026-12-28",
     "notice": "112-114年、115年1-10月查詢結果為初估值",
-    "checkedAt": "2026-12-29T07:19:49.313Z",
-    "fetchedAt": "2026-12-29T07:19:49.313Z",
+    "checkedAt": "2026-12-29T22:12:31.990Z",
+    "fetchedAt": "2026-12-29T22:12:31.990Z",
     "status": "current",
     "rows": [
       {
