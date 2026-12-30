@@ -1,11 +1,381 @@
 {
   "version": 1,
-  "throughDate": "2026-12-29",
+  "throughDate": "2026-12-30",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-29T22:12:31.990Z",
-  "lastChangedAt": "2026-12-29T22:12:31.990Z",
-  "dataHash": "5f6a488370a328c10a56835bf287afa8c2a21405c9067fa10488ed112f44d94b",
+  "lastCheckedAt": "2026-12-30T22:04:41.629Z",
+  "lastChangedAt": "2026-12-30T22:04:41.629Z",
+  "dataHash": "432de7d8ec8af6055709799d4b85bad473b3065e21ec347591901e94a99aab82",
   "articles": [
+    {
+      "id": "article-0b2950c8b4708596",
+      "title": "防止酒駕再犯 行政執行署轉介酒癮治療571件",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5687296",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "2c7f6be2cc227ced148a05c991d748a25c869e26ce96bf14cbf8e2cd30bb0dcd",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unknown_city",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "concrete_driving_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-0fd50345a2072fbd",
+      "title": "偷走小貨車還撞警車逃逸 桃園男逃竄落網被揪出毒駕",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5686505",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "桃園市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "1ae1e3443760a563c0627c0cf388adc3959a0cdd96d18b67e4b4f7a5f2154d62",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-1784d69496a37f70",
+      "title": "土城死亡車禍！變換車道遭2大車追撞 60歲女騎士遭輾斃",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5686974",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-737e64beed8d"
+      ],
+      "city": "新北市",
+      "issues": [
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "injuries_unknown"
+      ],
+      "bodyHash": "3a5e40ba576b7f6e6dfb9e7ab846f4d142eb28bc4c4e9a30ff8cb3300c3f7b6d",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-737e64beed8d",
+          "possibleEventIds": [],
+          "issues": [
+            "injuries_not_reported",
+            "test_target_unresolved",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-6a893bef27988955",
+      "title": "賴瑞隆首度主持道安會報 鎖定3大事故落實防制",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5686527",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "policy",
+      "status": "verified",
+      "impairmentTypes": [],
+      "eventIds": [],
+      "city": null,
+      "issues": [],
+      "bodyHash": "f05d79c062838c54314ae863f2d83cb9ceff1e92c6185fe4bb21219a880358a0",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-7cc509e92f912c53",
+      "title": "驚險一瞬曝光！屏南工業區曳引車互撞 1車頭「折甘蔗」1車噴飛側翻",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5687278",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "屏東縣",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "ae36e39195cbb16e4f3d8b01a758aa24c979413cc25a6535d3369f8f6ff6b2df",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-80b31b612b8db018",
+      "title": "SHINee溫流領軍花蓮跨年開唱 花警31日下午交管",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5686633",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol",
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "花蓮縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "4b12c0e61cd63eecb60bb127c24df45d90d3ecd65a5d7b4c09b9bceef65b08c7",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-82a5addddfe5c4f7",
+      "title": "11起重大刑案家屬陳情提5大訴求 司法院：憲判8並未廢除死刑",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5686731",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "deaths_conflicting",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_conflict",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "ad162e2a49cea3d3490e6037c4aa6ed141ce0142df060b145ed2f339ad03439e",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_conflicting",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_conflict",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-c8e2daeed2dc36df",
+      "title": "酒後騎腳踏車也會被罰！南投警揭4大最常誤觸酒駕迷思",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5686935",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "南投縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "9129a19065736f404b922681dc41d4c9f9e4ee89d91edb1ddf6f5e92f898c271",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-e74d2ae03d7c6a0c",
+      "title": "台中公車自撞22乘客傷 業者先致傷者3千元慰問金並負擔醫藥費",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5686954",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": "臺中市",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_lower_bound",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "4e609d86a9a1f4af6e688f25851630fb1a81171f9c6462ddb032979aee82b7a6",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_lower_bound",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-ef9b6a14db9d9ffc",
+      "title": "隔夜酒沒退！騎士撞倒推輪椅晨運婦人 酒測值0.30送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5686820",
+      "source": "LTN",
+      "publishedAt": "2026-12-29",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [
+        "ltn-680e58a72cc6"
+      ],
+      "city": "花蓮縣",
+      "issues": [
+        "deaths_not_reported",
+        "deaths_unknown"
+      ],
+      "bodyHash": "8aea38b3dfca8963b9e8df12c635f3b88ad68fefddd341fe9b59b2376b1a0b7e",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-680e58a72cc6",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-05ad1c9ce4385328",
       "title": "今年1至10月道路安全統計出爐 高齡者死亡比去年增24人",
@@ -32262,6 +32632,87 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-680e58a72cc6",
+      "match": {
+        "date": "2026-12-25",
+        "city": "花蓮縣",
+        "road": "中正路與中順街口",
+        "actorKeys": [
+          {
+            "surname": "曾",
+            "age": 44,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5686820",
+          "eventId": "event-1",
+          "bodyHash": "8aea38b3dfca8963b9e8df12c635f3b88ad68fefddd341fe9b59b2376b1a0b7e",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5686820:event-1:8aea38b3dfca8963b9e8df12c635f3b88ad68fefddd341fe9b59b2376b1a0b7e:local-events-v3",
+          "checkedAt": "2026-12-30T22:04:41.629Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5686820",
+          "eventId": "event-1",
+          "bodyHash": "8aea38b3dfca8963b9e8df12c635f3b88ad68fefddd341fe9b59b2376b1a0b7e",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-737e64beed8d",
+      "match": {
+        "date": "2026-12-29",
+        "city": "新北市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "羅",
+            "age": 60,
+            "gender": "female",
+            "vehicleTypes": [
+              "large_truck",
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5686974",
+          "eventId": "event-1",
+          "bodyHash": "3a5e40ba576b7f6e6dfb9e7ab846f4d142eb28bc4c4e9a30ff8cb3300c3f7b6d",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5686974:event-1:3a5e40ba576b7f6e6dfb9e7ab846f4d142eb28bc4c4e9a30ff8cb3300c3f7b6d:local-events-v3",
+          "checkedAt": "2026-12-30T22:04:41.629Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5686974",
+          "eventId": "event-1",
+          "bodyHash": "3a5e40ba576b7f6e6dfb9e7ab846f4d142eb28bc4c4e9a30ff8cb3300c3f7b6d",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -32269,7 +32720,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-29",
+        "to": "2026-12-30",
         "keywords": [
           "拒測",
           "毒駕",
@@ -32277,14 +32728,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-29T22:12:31.990Z"
+        "checkedAt": "2026-12-30T22:04:41.629Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-28",
+      "publishedTo": "2026-12-29",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-23"
+      "occurredTo": "2026-12-29"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -33928,9 +34379,9 @@
       ]
     }
   },
-  "coverageHash": "ed2450ff981b92e42d21a4435819948c91f0412c9c232d2c3f9530ed01d14a61",
+  "coverageHash": "28976d484c411a944a1927304967a749ae071f46a28e60f58f2e2c837371c86d",
   "api": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -33945,8 +34396,8 @@
     "toMonth": "2026-10",
     "sourceUpdatedAt": "2026-12-28",
     "notice": "112-114年、115年1-10月查詢結果為初估值",
-    "checkedAt": "2026-12-29T22:12:31.990Z",
-    "fetchedAt": "2026-12-29T22:12:31.990Z",
+    "checkedAt": "2026-12-30T22:04:41.629Z",
+    "fetchedAt": "2026-12-30T22:04:41.629Z",
     "status": "current",
     "rows": [
       {
