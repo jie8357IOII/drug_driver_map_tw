@@ -2,6 +2,159 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-2a74e136c406404a",
+      "title": "殺警犯重度酒癮成免死考量 白委許忠信自曝：我連菸癮都會鬧事",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687861",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺南市",
+      "issues": []
+    },
+    {
+      "id": "article-3de3434bbbde92e8",
+      "title": "高雄男今年第三度毒駕遭逮 竟下跪求饒仍遭送辦",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5687552",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-91636c84c4a9"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "drug_denial_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-67bae4ba3a92f62f",
+      "title": "桃園今年查獲2709件毒駕 新制上路近2月沒入412輛車",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5687925",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "other",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "multiple_events_unresolved"
+      ]
+    },
+    {
+      "id": "article-6fa7b1aa9491ad17",
+      "title": "重複酒駕增一成 酒駕參與酒癮治療轉介擬擴大但去年卻僅2人參加",
+      "url": "https://health.ltn.com.tw/article/breakingnews/5687881",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺東縣",
+      "issues": []
+    },
+    {
+      "id": "article-7e2c8ec7882f78b5",
+      "title": "中職》4年前選秀前7輪全選投手 兄弟該屆投手剩3人在陣",
+      "url": "https://sports.ltn.com.tw/news/breakingnews/5688176",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-846997e3e66c96de",
+      "title": "內湖康樂街死亡車禍！遭左轉小貨車撞上 過馬路79歲翁送醫不治",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688350",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "injuries_not_reported",
+        "test_target_unresolved",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-b1ca3d6db28afb47",
+      "title": "卓榮泰主持道安會報 明年目標行人死亡人數下降30%",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5688455",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "other",
+      "status": "verified",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": []
+    },
+    {
+      "id": "article-fa0c10ae1ea3d423",
+      "title": "北市內湖死亡車禍 老翁受困車底送醫不治",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688211",
+      "source": "LTN",
+      "publishedAt": "2026-12-30",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺北市",
+      "issues": [
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
       "id": "article-0b2950c8b4708596",
       "title": "防止酒駕再犯 行政執行署轉介酒癮治療571件",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5687296",
