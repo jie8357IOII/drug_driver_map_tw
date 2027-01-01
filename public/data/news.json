@@ -2,6 +2,155 @@
   "version": 1,
   "articles": [
     {
+      "id": "article-0c976cce9c2340d0",
+      "title": "連江工務處長酒駕自撞 拔官",
+      "url": "https://news.ltn.com.tw/news/society/paper/1784453",
+      "source": "LTN",
+      "publishedAt": "2027-01-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "連江縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-459267297e8e3e99",
+      "title": "面交逃跑鎖死車門！基隆警包抄警棍破窗 車手落網再搜出毒品",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5689232",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-e95a1ae96365"
+      ],
+      "city": "基隆市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
+      "id": "article-5cd18ce7abb8b5eb",
+      "title": "裝潢小開開車吸「喪屍煙彈」釀1死2傷 二審維持判8年半",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688648",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-60541c7a5f94cdad",
+      "title": "毒駕撞死男大生 新北男二審仍判8年6月",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688713",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "follow_up_requires_existing_event_link",
+        "impairment_driver_link_not_checked",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-661ed7503ec0de84",
+      "title": "獨家》噴辣椒水打傷人「執法過當」？南警：他違停渾身酒氣還遭通緝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5689150",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺南市",
+      "issues": [
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-a0dff2eeb8df4fd2",
+      "title": "連江縣工務處長酒駕自撞 王忠銘震怒：記1大過調非主管職",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5689104",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "連江縣",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ]
+    },
+    {
+      "id": "article-c27489f89660b148",
+      "title": "高雄男機車毒駕被逮 妻子被載也連坐開罰",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688599",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-dd1053571085"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "unresolved_family_reference:妻子",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ]
+    },
+    {
       "id": "article-2a74e136c406404a",
       "title": "殺警犯重度酒癮成免死考量 白委許忠信自曝：我連菸癮都會鬧事",
       "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687861",
@@ -417,7 +566,7 @@
     },
     {
       "id": "article-9e2ea3f5ca05f98b",
-      "title": "台北市聯結車疑疏於注意路況 3車連環撞還導致滿地「蛋蛋的哀傷」",
+      "title": "台北市聯結車疑疏於注意路況 4車連環撞還導致滿地「蛋蛋的哀傷」",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5685736",
       "source": "LTN",
       "publishedAt": "2026-12-28",

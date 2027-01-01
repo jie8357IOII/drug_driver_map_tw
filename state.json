@@ -1,11 +1,274 @@
 {
   "version": 1,
-  "throughDate": "2026-12-31",
+  "throughDate": "2027-01-01",
   "rejectedUrls": [],
-  "lastCheckedAt": "2026-12-31T21:51:45.395Z",
-  "lastChangedAt": "2026-12-31T21:51:45.395Z",
-  "dataHash": "2a5909d8399fbb198f080d8687c890ad78887d4a254631fdee916e4e16c76a1b",
+  "lastCheckedAt": "2027-01-01T22:14:40.791Z",
+  "lastChangedAt": "2027-01-01T22:14:40.791Z",
+  "dataHash": "75409d729aa556bc91303e592b7f0189c6d0c884bf804a329ffdda5262242caf",
   "articles": [
+    {
+      "id": "article-0c976cce9c2340d0",
+      "title": "連江工務處長酒駕自撞 拔官",
+      "url": "https://news.ltn.com.tw/news/society/paper/1784453",
+      "source": "LTN",
+      "publishedAt": "2027-01-01",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "連江縣",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "driver_identity_unresolved",
+        "driver_identity_not_checked",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "2c4f04c36c23f75f1caea20496714acd3179aa3b93610418bb25b3f27e7eb565",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "driver_identity_unresolved",
+            "driver_identity_not_checked",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-459267297e8e3e99",
+      "title": "面交逃跑鎖死車門！基隆警包抄警棍破窗 車手落網再搜出毒品",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5689232",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-e95a1ae96365"
+      ],
+      "city": "基隆市",
+      "issues": [
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "25becae9465c8e32e1a4c5e7f5e0bfc8808e189ce2f9f004dfed6bd1d328df62",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-e95a1ae96365",
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-5cd18ce7abb8b5eb",
+      "title": "裝潢小開開車吸「喪屍煙彈」釀1死2傷 二審維持判8年半",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688648",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "possible_duplicate_or_identity_conflict",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "b15eb37a1614bebace3a28836758752650dc3ae93ee968ab5570dc31a5ad525a",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [
+            "ltn-ffa689148e20"
+          ],
+          "issues": [
+            "possible_duplicate_or_identity_conflict"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-60541c7a5f94cdad",
+      "title": "毒駕撞死男大生 新北男二審仍判8年6月",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688713",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "judicial",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [],
+      "city": null,
+      "issues": [
+        "follow_up_requires_existing_event_link",
+        "impairment_driver_link_not_checked",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "509fcb6a0fced2993e9ff629bb912bffb7399e0282e6b8bb43ecbb4888471798",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "follow_up_requires_existing_event_link",
+            "impairment_driver_link_not_checked"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-661ed7503ec0de84",
+      "title": "獨家》噴辣椒水打傷人「執法過當」？南警：他違停渾身酒氣還遭通緝",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5689150",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "臺南市",
+      "issues": [
+        "deaths_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "9f4c54f37c30e42d3da854d46f96b9f56be882ed43a07f30b067aa7bb97e602c",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "deaths_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-a0dff2eeb8df4fd2",
+      "title": "連江縣工務處長酒駕自撞 王忠銘震怒：記1大過調非主管職",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5689104",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "alcohol"
+      ],
+      "eventIds": [],
+      "city": "連江縣",
+      "issues": [
+        "unattributed_outcome:injured",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "impairment_driver_link_not_checked",
+        "deaths_unknown",
+        "injuries_unknown",
+        "no_verified_event_link"
+      ],
+      "bodyHash": "d3d24fd9745e389c97522bb8f9522e9bf59b31ac128951a863bcc1efa336ecdf",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": null,
+          "possibleEventIds": [],
+          "issues": [
+            "unattributed_outcome:injured",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "impairment_driver_link_not_checked",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
+    {
+      "id": "article-c27489f89660b148",
+      "title": "高雄男機車毒駕被逮 妻子被載也連坐開罰",
+      "url": "https://news.ltn.com.tw/news/society/breakingnews/5688599",
+      "source": "LTN",
+      "publishedAt": "2026-12-31",
+      "kind": "incident",
+      "status": "needs_clarification",
+      "impairmentTypes": [
+        "drug"
+      ],
+      "eventIds": [
+        "ltn-dd1053571085"
+      ],
+      "city": "高雄市",
+      "issues": [
+        "unresolved_family_reference:妻子",
+        "deaths_not_reported",
+        "injuries_not_reported",
+        "deaths_unknown",
+        "injuries_unknown"
+      ],
+      "bodyHash": "338baccd51fdc0db4b17708a3e518d0c3b56699080b31fd53c1ce8b392e7032e",
+      "understandingVersion": "local-events-v3",
+      "eventLinks": [
+        {
+          "localEventId": "event-1",
+          "eventId": "ltn-dd1053571085",
+          "possibleEventIds": [],
+          "issues": [
+            "unresolved_family_reference:妻子",
+            "deaths_not_reported",
+            "injuries_not_reported",
+            "deaths_unknown",
+            "injuries_unknown"
+          ]
+        }
+      ],
+      "origin": "confirmed_source"
+    },
     {
       "id": "article-2a74e136c406404a",
       "title": "殺警犯重度酒癮成免死考量 白委許忠信自曝：我連菸癮都會鬧事",
@@ -750,7 +1013,7 @@
     },
     {
       "id": "article-9e2ea3f5ca05f98b",
-      "title": "台北市聯結車疑疏於注意路況 3車連環撞還導致滿地「蛋蛋的哀傷」",
+      "title": "台北市聯結車疑疏於注意路況 4車連環撞還導致滿地「蛋蛋的哀傷」",
       "url": "https://news.ltn.com.tw/news/society/breakingnews/5685736",
       "source": "LTN",
       "publishedAt": "2026-12-28",
@@ -27083,7 +27346,9 @@
         }
       ],
       "conflicts": [],
-      "issues": []
+      "issues": [
+        "possible_duplicate_or_identity_conflict:https://news.ltn.com.tw/news/society/breakingnews/5688648"
+      ]
     },
     {
       "id": "ltn-820288218253",
@@ -33042,6 +33307,86 @@
       ],
       "conflicts": [],
       "issues": []
+    },
+    {
+      "id": "ltn-dd1053571085",
+      "match": {
+        "date": "2026-12-30",
+        "city": "高雄市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "邱",
+            "age": 50,
+            "gender": "male",
+            "vehicleTypes": [
+              "motorcycle"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5688599",
+          "eventId": "event-1",
+          "bodyHash": "338baccd51fdc0db4b17708a3e518d0c3b56699080b31fd53c1ce8b392e7032e",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5688599:event-1:338baccd51fdc0db4b17708a3e518d0c3b56699080b31fd53c1ce8b392e7032e:local-events-v3",
+          "checkedAt": "2027-01-01T22:14:40.791Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5688599",
+          "eventId": "event-1",
+          "bodyHash": "338baccd51fdc0db4b17708a3e518d0c3b56699080b31fd53c1ce8b392e7032e",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
+    },
+    {
+      "id": "ltn-e95a1ae96365",
+      "match": {
+        "date": "2026-12-31",
+        "city": "基隆市",
+        "road": null,
+        "actorKeys": [
+          {
+            "surname": "何",
+            "age": 31,
+            "gender": "male",
+            "vehicleTypes": [
+              "car"
+            ]
+          }
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5689232",
+          "eventId": "event-1",
+          "bodyHash": "25becae9465c8e32e1a4c5e7f5e0bfc8808e189ce2f9f004dfed6bd1d328df62",
+          "version": "local-events-v3"
+        }
+      ],
+      "history": [
+        {
+          "versionKey": "https://news.ltn.com.tw/news/society/breakingnews/5689232:event-1:25becae9465c8e32e1a4c5e7f5e0bfc8808e189ce2f9f004dfed6bd1d328df62:local-events-v3",
+          "checkedAt": "2027-01-01T22:14:40.791Z",
+          "url": "https://news.ltn.com.tw/news/society/breakingnews/5689232",
+          "eventId": "event-1",
+          "bodyHash": "25becae9465c8e32e1a4c5e7f5e0bfc8808e189ce2f9f004dfed6bd1d328df62",
+          "version": "local-events-v3",
+          "changes": [],
+          "issues": []
+        }
+      ],
+      "conflicts": [],
+      "issues": []
     }
   ],
   "coverage": {
@@ -33049,7 +33394,7 @@
       {
         "source": "LTN",
         "from": "2026-10-27",
-        "to": "2026-12-31",
+        "to": "2027-01-01",
         "keywords": [
           "拒測",
           "毒駕",
@@ -33057,14 +33402,14 @@
           "酒測",
           "酒駕"
         ],
-        "checkedAt": "2026-12-31T21:51:45.395Z"
+        "checkedAt": "2027-01-01T22:14:40.791Z"
       }
     ],
     "recordDates": {
       "publishedFrom": "2024-05-05",
-      "publishedTo": "2026-12-30",
+      "publishedTo": "2027-01-01",
       "occurredFrom": "2021-11-21",
-      "occurredTo": "2026-12-29"
+      "occurredTo": "2026-12-31"
     },
     "historyReview": {
       "checkedAt": "2026-11-03T10:12:37.138Z",
@@ -34708,9 +35053,9 @@
       ]
     }
   },
-  "coverageHash": "3f659200bb79dc9a7b36a48ee8e61e60c82b73202720c447c5478ccc515e168c",
+  "coverageHash": "76abb71a397bd0370dad817c813e1bf3404b9a41eb8b3b4eed402c46659a9180",
   "api": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "runRequests": 0,
     "requests": 0,
     "cache": {}
@@ -34725,8 +35070,8 @@
     "toMonth": "2026-10",
     "sourceUpdatedAt": "2026-12-28",
     "notice": "112-114年、115年1-10月查詢結果為初估值",
-    "checkedAt": "2026-12-31T21:51:45.395Z",
-    "fetchedAt": "2026-12-31T21:51:45.395Z",
+    "checkedAt": "2027-01-01T22:14:40.791Z",
+    "fetchedAt": "2027-01-01T22:14:40.791Z",
     "status": "current",
     "rows": [
       {
