@@ -1,13 +1,13 @@
 {
   "version": 1,
   "codeSha": "7b687be265ae80c1545895513137e4774fc0ec30",
-  "snapshotId": "54412d37b6b32dc7e235c71c33685b3e50dd33c694774af1771d3d57e56690a0",
+  "snapshotId": "af0a907bc4affea35f3b7a42b15be7dadd83c0c2ab3485f0bbfcf907cf7f3a18",
   "files": {
-    "public/data/incidents.json": "5952ee11ffffbf498a47175f2670d3a28a45767f1955771d97ba31a546a05061",
-    "public/data/news.json": "acd4bd562af7c499015e83a2b641b8dc6a9ab8276813f75c5b9a767adacec27c",
-    "public/data/news-status.json": "305a463edb55055c9940a0648701b232cdc00f16a185f06f7007a21b8b3e8070"
+    "public/data/incidents.json": "5192ea310ba2be88606a9fe07c26a079aab7f43b25667b1fd36dab32ac26d329",
+    "public/data/news.json": "eac8c05c266c04db7785191626d79fa409570c737d8f31b4d554a83271a263b3",
+    "public/data/news-status.json": "451eb7e5e5b77e5d4a16bd0c38c131065c3c3d37ae9d47f16965d6c59daca5d8"
   },
-  "publishedAt": "2026-12-31T21:56:23.123Z",
+  "publishedAt": "2027-01-01T22:19:19.757Z",
   "pageUrl": "https://jie8357ioii.github.io/drug_driver_map_tw/",
-  "runId": "53044016198"
+  "runId": "53207758581"
 }
